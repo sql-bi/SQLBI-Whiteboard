@@ -6,6 +6,7 @@ using System.Windows.Media;
 using System.Windows.Threading;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -156,8 +157,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         GridButton.ToolTip = on
-            ? "Hide the grid behind the board"
-            : "Show a faint grid behind the board";
+            ? UiStrings.Get("Code_SessionChrome_HideTheGridBehindTheBoard")
+            : UiStrings.Get("Code_SessionChrome_ShowAFaintGridBehindThe");
     }
 
     /// <summary>
@@ -178,8 +179,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         ShowFramesButton.ToolTip = on
-            ? "Hide the frames and their titles"
-            : "Show the frames and their titles";
+            ? UiStrings.Get("Code_SessionChrome_HideTheFramesAndTheirTitles")
+            : UiStrings.Get("Code_SessionChrome_ShowTheFramesAndTheirTitles");
     }
 
     /// <summary>
@@ -200,8 +201,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         DesignModeButton.ToolTip = on
-            ? "Put the design tools away and go back to " + returnsTo
-            : "Turn on the design tools";
+            ? UiStrings.Format("Code_SessionChrome_PutTheDesignToolsAwayAnd", returnsTo)
+            : UiStrings.Get("Code_SessionChrome_TurnOnTheDesignTools");
     }
 
     /// <summary>
@@ -247,8 +248,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         InsertPaletteButton.ToolTip = on
-            ? "Put these tools back on this row"
-            : "Keep these tools on a palette you can move";
+            ? UiStrings.Get("Code_SessionChrome_PutTheseToolsBackOnThis")
+            : UiStrings.Get("Code_SessionChrome_KeepTheseToolsOnAPalette");
     }
 
     public void SetLiveViewCommands(bool selected, bool hasTarget, bool frozen)
@@ -262,10 +263,10 @@ public partial class SessionChrome : UserControl
         DisconnectLiveViewButton.IsEnabled = selected && hasTarget;
         ReconnectLiveViewButton.IsEnabled = selected;
         var resume = hasTarget && frozen;
-        FreezeLiveViewLabel.Text = resume ? "Resume" : "Freeze";
+        FreezeLiveViewLabel.Text = resume ? UiStrings.Get("Code_SessionChrome_Resume") : UiStrings.Get("Code_SessionChrome_Freeze");
         FreezeLiveViewButton.ToolTip = resume
-            ? "Resume the selected LiveView"
-            : "Freeze the selected LiveView";
+            ? UiStrings.Get("Code_SessionChrome_ResumeTheSelectedLiveview")
+            : UiStrings.Get("Code_SessionChrome_FreezeTheSelectedLiveview");
         FreezeLiveViewIcon.Data = resume
             ? (Geometry)FindResource("PlayGeometry")
             : (Geometry)FindResource("PauseGeometry");
@@ -533,7 +534,7 @@ public partial class SessionChrome : UserControl
     public void ShowUpdateNotice(string version)
     {
         _offeredUpdateVersion = version;
-        UpdateNoticeText.Text = "SQLBI Whiteboard " + version + " is available.";
+        UpdateNoticeText.Text = UiStrings.Format("Updates_Available", version);
         UpdateNotice.Visibility = Visibility.Visible;
     }
 

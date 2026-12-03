@@ -172,9 +172,20 @@ public enum LiveViewShortcut
     ControlAltJ = 2,
 }
 
+public enum UiLanguage
+{
+    Automatic,
+    Russian,
+    English,
+}
+
 public sealed class AppSettings
 {
     public int Version { get; set; } = AppSettingsSerializer.CurrentVersion;
+
+    [JsonConverter(typeof(UiLanguageConverter))]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public UiLanguage? InterfaceLanguage { get; set; }
 
     public BoardMode Mode { get; set; } = BoardMode.Design;
 
@@ -338,6 +349,27 @@ public sealed class AppSettings
     public string? LastDismissedVersion { get; set; }
 
     public string? UpdateCheckETag { get; set; }
+}
+
+internal sealed class UiLanguageConverter : JsonConverter<UiLanguage?>
+{
+    public override UiLanguage? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+    {
+        if (reader.TokenType == JsonTokenType.String &&
+            Enum.TryParse<UiLanguage>(reader.GetString(), ignoreCase: true, out var language) &&
+            Enum.IsDefined(language))
+        {
+            return language;
+        }
+
+        // Keep the remaining preferences when a hand-edited or newer settings file
+        // contains a language choice that this build does not know.
+        reader.Skip();
+        return null;
+    }
+
+    public override void Write(Utf8JsonWriter writer, UiLanguage? value, JsonSerializerOptions options) =>
+        writer.WriteStringValue(value?.ToString());
 }
 
 public static class AppSettingsSerializer

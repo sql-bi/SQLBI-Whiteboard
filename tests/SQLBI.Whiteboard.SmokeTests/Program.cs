@@ -1,5 +1,6 @@
 using System.IO;
 using System.Diagnostics;
+using System.Globalization;
 using System.IO.Compression;
 using System.Text;
 using System.Windows;
@@ -11,6 +12,9 @@ using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
 using SQLBI.Whiteboard.Export;
 
+// The inherited text assertions describe the neutral resources. Localized cases set their own culture.
+CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.CurrentUICulture;
 if (args.Contains("--liveview-navigation-only") || args.Contains("--liveview-navigation-capture"))
 {
     SQLBI.Whiteboard.SmokeTests.LiveViewNavigationSmokeTests.Run(args.Contains("--liveview-navigation-capture"));

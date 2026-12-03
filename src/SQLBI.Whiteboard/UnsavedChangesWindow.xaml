@@ -1,7 +1,8 @@
 <Window x:Class="SQLBI.Whiteboard.UnsavedChangesWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Unsaved changes"
+        xmlns:loc="clr-namespace:SQLBI.Whiteboard.Localization"
+        Title="{loc:Text Xaml_UnsavedChangesWindow_UnsavedChanges}"
         Width="470"
         SizeToContent="Height"
         ResizeMode="NoResize"
@@ -43,7 +44,7 @@
 
         <Button x:Name="SaveButton" Style="{StaticResource AnswerButton}" Click="SaveButton_Click">
             <StackPanel>
-                <TextBlock Style="{StaticResource AnswerTitle}" Text="Save" />
+                <TextBlock Style="{StaticResource AnswerTitle}" Text="{loc:Text Xaml_UnsavedChangesWindow_Save}" />
                 <TextBlock x:Name="SaveDetail" Style="{StaticResource AnswerDetail}" />
             </StackPanel>
         </Button>
@@ -56,17 +57,17 @@
                 IsDefault="True"
                 Click="KeepButton_Click">
             <StackPanel>
-                <TextBlock Style="{StaticResource AnswerTitle}" Text="Keep for next time" />
+                <TextBlock Style="{StaticResource AnswerTitle}" Text="{loc:Text Xaml_UnsavedChangesWindow_KeepForNextTime}" />
                 <TextBlock Style="{StaticResource AnswerDetail}"
-                           Text="Leave the file alone. This board comes back the next time you start." />
+                           Text="{loc:Text Xaml_UnsavedChangesWindow_LeaveTheFileAloneThisBoardComes}" />
             </StackPanel>
         </Button>
 
         <Button x:Name="DiscardButton" Style="{StaticResource AnswerButton}" Click="DiscardButton_Click">
             <StackPanel>
-                <TextBlock Style="{StaticResource AnswerTitle}" Text="Discard changes" />
+                <TextBlock Style="{StaticResource AnswerTitle}" Text="{loc:Text Xaml_UnsavedChangesWindow_DiscardChanges}" />
                 <TextBlock Style="{StaticResource AnswerDetail}"
-                           Text="Throw them away and keep the file as it was last saved." />
+                           Text="{loc:Text Xaml_UnsavedChangesWindow_ThrowThemAwayAndKeepTheFile}" />
             </StackPanel>
         </Button>
 
@@ -75,7 +76,7 @@
                 Margin="0"
                 IsCancel="True">
             <StackPanel>
-                <TextBlock Style="{StaticResource AnswerTitle}" Text="Cancel" />
+                <TextBlock Style="{StaticResource AnswerTitle}" Text="{loc:Text Xaml_UnsavedChangesWindow_Cancel}" />
                 <TextBlock x:Name="CancelDetail" Style="{StaticResource AnswerDetail}" />
             </StackPanel>
         </Button>

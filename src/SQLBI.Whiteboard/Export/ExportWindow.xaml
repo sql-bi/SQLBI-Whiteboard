@@ -1,7 +1,8 @@
 <Window x:Class="SQLBI.Whiteboard.Export.ExportWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Export"
+        xmlns:loc="clr-namespace:SQLBI.Whiteboard.Localization"
+        Title="{loc:Text Xaml_ExportWindow_Export}"
         Width="1000"
         SizeToContent="Height"
         MinWidth="760"
@@ -50,6 +51,10 @@
         </Style>
         <Style x:Key="ExportSwitchLabel"
                TargetType="TextBlock">
+            <Setter Property="TextWrapping"
+                    Value="Wrap" />
+            <Setter Property="Margin"
+                    Value="0,0,8,0" />
             <Setter Property="FontFamily"
                     Value="Segoe UI" />
             <Setter Property="FontSize"
@@ -88,7 +93,7 @@
                                Style="{StaticResource ExportHint}"
                                HorizontalAlignment="Center"
                                VerticalAlignment="Center"
-                               Text="Preparing the preview" />
+                               Text="{loc:Text Xaml_ExportWindow_PreparingThePreview}" />
                 </Grid>
             </Border>
 
@@ -100,7 +105,7 @@
                             Margin="0,0,12,0">
                     <TextBlock Style="{StaticResource ExportLabel}"
                                Margin="0,0,0,4"
-                               Text="Format" />
+                               Text="{loc:Text Xaml_ExportWindow_Format}" />
                     <ComboBox x:Name="FormatCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
@@ -108,14 +113,14 @@
 
                     <TextBlock x:Name="PageModelLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Slides" />
+                               Text="{loc:Text Xaml_ExportWindow_Slides}" />
                     <ComboBox x:Name="PageModelCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
                               SelectionChanged="Option_Changed" />
 
                     <TextBlock Style="{StaticResource ExportLabel}"
-                               Text="Order" />
+                               Text="{loc:Text Xaml_ExportWindow_Order}" />
                     <ComboBox x:Name="OrderCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
@@ -128,7 +133,7 @@
                         </Grid.ColumnDefinitions>
                         <TextBlock Style="{StaticResource ExportLabel}"
                                    Margin="0"
-                                   Text="Gap between areas" />
+                                   Text="{loc:Text Xaml_ExportWindow_GapBetweenAreas}" />
                         <TextBlock x:Name="GapValue"
                                    Grid.Column="1"
                                    Style="{StaticResource SettingsValueLabel}" />
@@ -141,26 +146,26 @@
                             LargeChange="40"
                             TickFrequency="10"
                             IsSnapToTickEnabled="True"
-                            ToolTip="Empty space this wide, in screen pixels at zoom 1, separates two areas."
+                            ToolTip="{loc:Text Xaml_ExportWindow_EmptySpaceThisWideInScreenPixels}"
                             ValueChanged="GapSlider_ValueChanged" />
                     <TextBlock Style="{StaticResource ExportHint}"
                                Margin="0"
-                               Text="Empty space this wide, at zoom 1, splits areas." />
+                               Text="{loc:Text Xaml_ExportWindow_EmptySpaceThisWideAtZoom1}" />
 
                     <TextBlock x:Name="SmallestTextLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Smallest text on a slide" />
+                               Text="{loc:Text Xaml_ExportWindow_SmallestTextOnASlide}" />
                     <ComboBox x:Name="SmallestTextCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
-                              ToolTip="Areas are cut until their text reads at this size. One that cannot be cut is shrunk and marked."
+                              ToolTip="{loc:Text Xaml_ExportWindow_AreasAreCutUntilTheirTextReads}"
                               SelectionChanged="Option_Changed" />
                     <TextBlock Style="{StaticResource ExportHint}"
-                               Text="Cut until text reads this large; else shrunk and marked." />
+                               Text="{loc:Text Xaml_ExportWindow_CutUntilTextReadsThisLargeElse}" />
 
                     <TextBlock x:Name="AspectLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Slide size" />
+                               Text="{loc:Text Xaml_ExportWindow_SlideSize}" />
                     <ComboBox x:Name="AspectCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
@@ -168,31 +173,31 @@
 
                     <TextBlock x:Name="ContentLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Slide content" />
+                               Text="{loc:Text Xaml_ExportWindow_SlideContent}" />
                     <ComboBox x:Name="ContentCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
-                              ToolTip="Picture is exact. Editable puts images and text containers on the slide as objects, with the ink as one picture over them."
+                              ToolTip="{loc:Text Xaml_ExportWindow_PictureIsExactEditablePutsImagesAnd}"
                               SelectionChanged="Option_Changed" />
                     <TextBlock x:Name="ContentHint"
                                Style="{StaticResource ExportHint}"
-                               Text="Editable: images and text as objects, ink on top." />
+                               Text="{loc:Text Xaml_ExportWindow_EditableImagesAndTextAsObjectsInk}" />
 
                     <TextBlock x:Name="PageContentLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Page content" />
+                               Text="{loc:Text Xaml_ExportWindow_PageContent}" />
                     <ComboBox x:Name="PageContentCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
-                              ToolTip="Picture is exact. Vector draws the ink as paths and the text as selectable text, sharp at any zoom."
+                              ToolTip="{loc:Text Xaml_ExportWindow_PictureIsExactVectorDrawsTheInk}"
                               SelectionChanged="Option_Changed" />
                     <TextBlock x:Name="PageContentHint"
                                Style="{StaticResource ExportHint}"
-                               Text="Vector: ink as paths, text selectable, sharp at any zoom." />
+                               Text="{loc:Text Xaml_ExportWindow_VectorInkAsPathsTextSelectableSharp}" />
 
                     <TextBlock x:Name="PageSizeLabel"
                                Style="{StaticResource ExportLabel}"
-                               Text="Page size" />
+                               Text="{loc:Text Xaml_ExportWindow_PageSize}" />
                     <ComboBox x:Name="PageSizeCombo"
                               Style="{StaticResource SettingsComboBox}"
                               ItemContainerStyle="{StaticResource SettingsComboBoxItem}"
@@ -206,7 +211,7 @@
                         </Grid.ColumnDefinitions>
                         <TextBlock x:Name="OverviewLabel"
                                    Style="{StaticResource ExportSwitchLabel}"
-                                   Text="Overview slide first" />
+                                   Text="{loc:Text Xaml_ExportWindow_OverviewSlideFirst}" />
                         <ToggleButton x:Name="OverviewSwitch"
                                       Grid.Column="1"
                                       Style="{StaticResource SettingsSwitch}"
@@ -220,7 +225,7 @@
                             <ColumnDefinition Width="Auto" />
                         </Grid.ColumnDefinitions>
                         <TextBlock Style="{StaticResource ExportSwitchLabel}"
-                                   Text="Text containers in the notes" />
+                                   Text="{loc:Text Xaml_ExportWindow_TextContainersInTheNotes}" />
                         <ToggleButton x:Name="NotesSwitch"
                                       Grid.Column="1"
                                       Style="{StaticResource SettingsSwitch}"
@@ -234,7 +239,7 @@
                             <ColumnDefinition Width="Auto" />
                         </Grid.ColumnDefinitions>
                         <TextBlock Style="{StaticResource ExportSwitchLabel}"
-                                   Text="Footer: board name, date, page" />
+                                   Text="{loc:Text Xaml_ExportWindow_FooterBoardNameDatePage}" />
                         <ToggleButton x:Name="FooterSwitch"
                                       Grid.Column="1"
                                       Style="{StaticResource SettingsSwitch}"
@@ -270,7 +275,7 @@
                     Height="32"
                     Margin="12,0,0,0"
                     IsDefault="True"
-                    Content="Export…"
+                    Content="{loc:Text Xaml_ExportWindow_Export_02e95a1b}"
                     Click="ExportButton_Click" />
             <Button x:Name="CancelButton"
                     Grid.Column="2"
@@ -278,7 +283,7 @@
                     Height="32"
                     Margin="8,0,0,0"
                     IsCancel="True"
-                    Content="Cancel"
+                    Content="{loc:Text Xaml_ExportWindow_Cancel}"
                     Click="CancelButton_Click" />
         </Grid>
     </Grid>

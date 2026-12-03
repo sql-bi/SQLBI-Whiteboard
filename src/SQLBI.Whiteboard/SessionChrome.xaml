@@ -1,6 +1,7 @@
 <UserControl x:Class="SQLBI.Whiteboard.SessionChrome"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:SQLBI.Whiteboard.Localization"
              Background="{StaticResource ToolbarBackgroundBrush}"
              BorderBrush="{StaticResource ToolbarBorderBrush}"
              BorderThickness="0,0,0,1"
@@ -12,27 +13,27 @@
             <ToggleButton x:Name="FileTab"
                           Style="{StaticResource SessionTabButton}"
                           Click="Tab_Click">
-                <AccessText Text="_File" />
+                <AccessText Text="{loc:Text Xaml_SessionChrome_File}" />
             </ToggleButton>
             <ToggleButton x:Name="EditTab"
                           Style="{StaticResource SessionTabButton}"
                           Click="Tab_Click">
-                <AccessText Text="_Edit" />
+                <AccessText Text="{loc:Text Xaml_SessionChrome_Edit}" />
             </ToggleButton>
             <ToggleButton x:Name="ViewTab"
                           Style="{StaticResource SessionTabButton}"
                           Click="Tab_Click">
-                <AccessText Text="_View" />
+                <AccessText Text="{loc:Text Xaml_SessionChrome_View}" />
             </ToggleButton>
             <ToggleButton x:Name="InsertTab"
                           Style="{StaticResource SessionTabButton}"
                           Click="Tab_Click">
-                <AccessText Text="_Insert" />
+                <AccessText Text="{loc:Text Xaml_SessionChrome_Insert}" />
             </ToggleButton>
             <ToggleButton x:Name="HelpTab"
                           Style="{StaticResource SessionTabButton}"
                           Click="Tab_Click">
-                <AccessText Text="_Help" />
+                <AccessText Text="{loc:Text Xaml_SessionChrome_Help}" />
             </ToggleButton>
         </StackPanel>
 
@@ -42,12 +43,15 @@
                 BorderThickness="0,0,0,1"
                 Padding="8,4,8,6"
                 Visibility="Collapsed">
+            <ScrollViewer HorizontalScrollBarVisibility="Auto"
+                          VerticalScrollBarVisibility="Disabled"
+                          Focusable="False">
                 <Grid>
                     <StackPanel x:Name="FileRow"
                                 Orientation="Horizontal"
                                 Visibility="Collapsed">
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="New"
+                                ToolTip="{loc:Text Xaml_SessionChrome_New}"
                                 Tag="New"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -58,13 +62,13 @@
                                       Data="{StaticResource DocumentGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="New" />
+                                           Text="{loc:Text Xaml_SessionChrome_New}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="N" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Open (Ctrl+O)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_OpenCtrlO}"
                                 Tag="Open"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -75,13 +79,13 @@
                                       Data="{StaticResource FolderOpenGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Open" />
+                                           Text="{loc:Text Xaml_SessionChrome_Open}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+O" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Save (Ctrl+S)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SaveCtrlS}"
                                 Tag="Save"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -92,13 +96,13 @@
                                       Data="{StaticResource SaveGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Save" />
+                                           Text="{loc:Text Xaml_SessionChrome_Save}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+S" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Save As (Shift+F12)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SaveAsShiftF12}"
                                 Tag="SaveAs"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -109,13 +113,13 @@
                                       Data="{StaticResource SaveGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Save As" />
+                                           Text="{loc:Text Xaml_SessionChrome_SaveAs}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Shift+F12" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Add a PowerPoint deck, an image, or a .wimport recipe to this board"
+                                ToolTip="{loc:Text Xaml_SessionChrome_AddAPowerPointDeckAnImageOr}"
                                 Tag="Import"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -126,13 +130,13 @@
                                       Data="{StaticResource ImportGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Import" />
+                                           Text="{loc:Text Xaml_SessionChrome_Import}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="I" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Export to PowerPoint or PDF (Ctrl+E)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE}"
                                 Tag="Export"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -143,7 +147,7 @@
                                       Data="{StaticResource ExportGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Export" />
+                                           Text="{loc:Text Xaml_SessionChrome_Export}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+E" />
                             </StackPanel>
@@ -154,7 +158,7 @@
                                 Visibility="Collapsed">
                         <Button x:Name="UndoButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Undo (Ctrl+Z)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_UndoCtrlZ}"
                                 Tag="Undo"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -165,14 +169,14 @@
                                       Data="{StaticResource UndoGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Undo" />
+                                           Text="{loc:Text Xaml_SessionChrome_Undo}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+Z" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="RedoButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Redo (Ctrl+Y)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_RedoCtrlY}"
                                 Tag="Redo"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -183,13 +187,13 @@
                                       Data="{StaticResource RedoGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Redo" />
+                                           Text="{loc:Text Xaml_SessionChrome_Redo}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+Y" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Copy (Ctrl+C)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_CopyCtrlC}"
                                 Tag="Copy"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -200,13 +204,13 @@
                                       Data="{StaticResource CopyGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Copy" />
+                                           Text="{loc:Text Xaml_SessionChrome_Copy}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+C" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Paste (Ctrl+V)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_PasteCtrlV}"
                                 Tag="Paste"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -217,14 +221,14 @@
                                       Data="{StaticResource PasteGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Paste" />
+                                           Text="{loc:Text Xaml_SessionChrome_Paste}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+V" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="ClearStrokesButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Remove every ink stroke from the board"
+                                ToolTip="{loc:Text Xaml_SessionChrome_RemoveEveryInkStrokeFromTheBoard}"
                                 Tag="ClearStrokes"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -235,7 +239,7 @@
                                       Data="{StaticResource EraserGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Clear strokes" />
+                                           Text="{loc:Text Xaml_SessionChrome_ClearStrokes}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="S" />
                             </StackPanel>
@@ -245,7 +249,7 @@
                                 Orientation="Horizontal"
                                 Visibility="Collapsed">
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Full screen (F11)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_FullScreenF11}"
                                 Tag="FullScreen"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -256,13 +260,13 @@
                                       Data="{StaticResource FullScreenGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Full screen" />
+                                           Text="{loc:Text Xaml_SessionChrome_FullScreen}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="F11" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Hide title and tabs, keep this window size (Ctrl+F11)"
+                                ToolTip="{loc:Text Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow}"
                                 Tag="CanvasOnly"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -273,14 +277,14 @@
                                       Data="{StaticResource WindowGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Canvas only" />
+                                           Text="{loc:Text Xaml_SessionChrome_CanvasOnly}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="Ctrl+F11" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="GridButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Show a faint grid behind the board"
+                                ToolTip="{loc:Text Xaml_SessionChrome_ShowAFaintGridBehindTheBoard}"
                                 Tag="ToggleGrid"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -291,14 +295,14 @@
                                       Data="{StaticResource GridGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Grid" />
+                                           Text="{loc:Text Xaml_SessionChrome_Grid}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="G" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="DesignModeButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Turn on the design tools"
+                                ToolTip="{loc:Text Xaml_SessionChrome_TurnOnTheDesignTools}"
                                 Tag="ToggleDesignMode"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -309,7 +313,7 @@
                                       Data="{StaticResource DesignModeGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Design" />
+                                           Text="{loc:Text Xaml_SessionChrome_Design}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="E" />
                             </StackPanel>
@@ -317,7 +321,7 @@
                         <Border Style="{StaticResource SessionCommandSeparator}" />
                         <Button x:Name="BringToFrontButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Bring the selected container to the front"
+                                ToolTip="{loc:Text Xaml_SessionChrome_BringTheSelectedContainerToTheFront}"
                                 Tag="BringToFront"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -328,14 +332,14 @@
                                       Data="{StaticResource BringToFrontGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Bring to front" />
+                                           Text="{loc:Text Xaml_SessionChrome_BringToFront}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="B" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="SendToBackButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Send the selected container to the back"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SendTheSelectedContainerToTheBack}"
                                 Tag="SendToBack"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -346,14 +350,14 @@
                                       Data="{StaticResource SendToBackGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Send to back" />
+                                           Text="{loc:Text Xaml_SessionChrome_SendToBack}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="S" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="BringForwardButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Bring the selection one step forward"
+                                ToolTip="{loc:Text Xaml_SessionChrome_BringTheSelectionOneStepForward}"
                                 Tag="BringForward"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -364,14 +368,14 @@
                                       Data="{StaticResource BringForwardGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Bring forward" />
+                                           Text="{loc:Text Xaml_SessionChrome_BringForward}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="W" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="SendBackwardButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Send the selection one step back"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SendTheSelectionOneStepBack}"
                                 Tag="SendBackward"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -382,14 +386,14 @@
                                       Data="{StaticResource SendBackwardGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Send backward" />
+                                           Text="{loc:Text Xaml_SessionChrome_SendBackward}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="K" />
                             </StackPanel>
                         </Button>
                         <Border Style="{StaticResource SessionCommandSeparator}" />
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Add a frame: a slide drawn on the board, which Export uses as it is"
+                                ToolTip="{loc:Text Xaml_SessionChrome_AddAFrameASlideDrawnOn}"
                                 Tag="AddFrame"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -400,12 +404,12 @@
                                       Data="{StaticResource FrameGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Frame" />
+                                           Text="{loc:Text Xaml_SessionChrome_Frame}" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="ShowFramesButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Hide the frames and their titles"
+                                ToolTip="{loc:Text Xaml_SessionChrome_HideTheFramesAndTheirTitles}"
                                 Tag="ToggleFrames"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -416,13 +420,13 @@
                                       Data="{StaticResource FrameGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Show frames" />
+                                           Text="{loc:Text Xaml_SessionChrome_ShowFrames}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="H" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Add LiveView"
+                                ToolTip="{loc:Text Xaml_SessionChrome_AddLiveView}"
                                 Tag="AddLiveView"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -433,12 +437,12 @@
                                       Data="{StaticResource LiveGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="LiveView" />
+                                           Text="{loc:Text Xaml_SessionChrome_LiveView}" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="FreezeLiveViewButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Freeze or resume the selected LiveView"
+                                ToolTip="{loc:Text Xaml_SessionChrome_FreezeOrResumeTheSelectedLiveView}"
                                 Tag="FreezeLiveView"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -451,12 +455,12 @@
                                 <TextBlock x:Name="FreezeLiveViewLabel"
                                            Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Freeze" />
+                                           Text="{loc:Text Xaml_SessionChrome_Freeze}" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="DisconnectLiveViewButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Disconnect the selected LiveView. The last frame stays; Reconnect restores a live feed."
+                                ToolTip="{loc:Text Xaml_SessionChrome_DisconnectTheSelectedLiveViewTheLastFrame}"
                                 Tag="DisconnectLiveView"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -468,12 +472,12 @@
                                       Data="{StaticResource DisconnectGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Disconnect" />
+                                           Text="{loc:Text Xaml_SessionChrome_Disconnect}" />
                             </StackPanel>
                         </Button>
                         <Button x:Name="ReconnectLiveViewButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Reconnect the selected LiveView"
+                                ToolTip="{loc:Text Xaml_SessionChrome_ReconnectTheSelectedLiveView}"
                                 Tag="ReconnectLiveView"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -485,7 +489,7 @@
                                       Data="{StaticResource SyncGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Reconnect" />
+                                           Text="{loc:Text Xaml_SessionChrome_Reconnect}" />
                             </StackPanel>
                         </Button>
                     </StackPanel>
@@ -497,7 +501,7 @@
                                 Orientation="Horizontal"
                                 Visibility="Collapsed">
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a rectangle"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA}"
                                 Tag="Rectangle"
                                 Click="Shape_Click">
                             <!-- Top rather than centred, so a label that
@@ -513,11 +517,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Rectangle" />
+                                           Text="{loc:Text Xaml_SessionChrome_Rectangle}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a rounded rectangle"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_86a8280f}"
                                 Tag="RoundedRectangle"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -531,11 +535,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Rounded" />
+                                           Text="{loc:Text Xaml_SessionChrome_Rounded}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a ellipse"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_f3571df6}"
                                 Tag="Ellipse"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -549,11 +553,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Ellipse" />
+                                           Text="{loc:Text Xaml_SessionChrome_Ellipse}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a triangle"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_095582a9}"
                                 Tag="Triangle"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -567,11 +571,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Triangle" />
+                                           Text="{loc:Text Xaml_SessionChrome_Triangle}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a pentagon"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_4214569f}"
                                 Tag="Pentagon"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -585,11 +589,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Pentagon" />
+                                           Text="{loc:Text Xaml_SessionChrome_Pentagon}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a block arrow"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_df3c05ae}"
                                 Tag="BlockArrow"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -603,11 +607,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Arrow" />
+                                           Text="{loc:Text Xaml_SessionChrome_BlockArrow}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a parallelogram"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_57bb0fef}"
                                 Tag="Parallelogram"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -621,11 +625,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Parallelogram" />
+                                           Text="{loc:Text Xaml_SessionChrome_Parallelogram}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a diamond"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_7f46695a}"
                                 Tag="Diamond"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -639,11 +643,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Diamond" />
+                                           Text="{loc:Text Xaml_SessionChrome_Diamond}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a stadium"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_1d9063e1}"
                                 Tag="Stadium"
                                 Click="Shape_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -657,12 +661,12 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Stadium" />
+                                           Text="{loc:Text Xaml_SessionChrome_Stadium}" />
                             </StackPanel>
                         </Button>
                         <Border Style="{StaticResource SessionCommandSeparator}" />
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a line"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_b853f77a}"
                                 Tag="Line"
                                 Click="Connector_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -676,11 +680,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Line" />
+                                           Text="{loc:Text Xaml_SessionChrome_Line}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw an arrow"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawAn}"
                                 Tag="Arrow"
                                 Click="Connector_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -694,11 +698,11 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Arrow" />
+                                           Text="{loc:Text Xaml_SessionChrome_Arrow}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Drag on the board to draw a curved arrow"
+                                ToolTip="{loc:Text Xaml_SessionChrome_DragOnTheBoardToDrawA_dc19d614}"
                                 Tag="CurvedArrow"
                                 Click="Connector_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -712,12 +716,12 @@
                                            HorizontalAlignment="Center"
                                            TextAlignment="Center"
                                            TextWrapping="Wrap"
-                                           Text="Curved" />
+                                           Text="{loc:Text Xaml_SessionChrome_Curved}" />
                             </StackPanel>
                         </Button>
                         <Border Style="{StaticResource SessionCommandSeparator}" />
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Click on the board to type a label"
+                                ToolTip="{loc:Text Xaml_SessionChrome_ClickOnTheBoardToTypeA}"
                                 Tag="InsertText"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -729,7 +733,7 @@
                                       Data="{StaticResource TextGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Text" />
+                                           Text="{loc:Text Xaml_SessionChrome_Text}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="T" />
                             </StackPanel>
@@ -737,7 +741,7 @@
                         <Border Style="{StaticResource SessionCommandSeparator}" />
                         <Button x:Name="InsertPaletteButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Keep these tools on a palette you can move"
+                                ToolTip="{loc:Text Xaml_SessionChrome_KeepTheseToolsOnAPaletteYou}"
                                 Tag="ToggleInsertPalette"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center"
@@ -750,7 +754,7 @@
                                       Data="{StaticResource PinGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Palette" />
+                                           Text="{loc:Text Xaml_SessionChrome_Palette}" />
                                 <TextBlock Style="{StaticResource SessionShortcutHint}"
                                            Text="P" />
                             </StackPanel>
@@ -760,7 +764,7 @@
                                 Orientation="Horizontal"
                                 Visibility="Collapsed">
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="Preferences"
+                                ToolTip="{loc:Text Xaml_SessionChrome_Preferences}"
                                 Tag="Preferences"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -771,11 +775,11 @@
                                       Data="{StaticResource SettingsGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="Preferences" />
+                                           Text="{loc:Text Xaml_SessionChrome_Preferences}" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="About SQLBI Whiteboard"
+                                ToolTip="{loc:Text Xaml_SessionChrome_AboutSQLBIWhiteboard}"
                                 Tag="About"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -786,11 +790,12 @@
                                       Data="{StaticResource InfoGeometry}" />
                                 <TextBlock Margin="0,4,0,0"
                                            HorizontalAlignment="Center"
-                                           Text="About" />
+                                           Text="{loc:Text Xaml_SessionChrome_About}" />
                             </StackPanel>
                         </Button>
                     </StackPanel>
                 </Grid>
+            </ScrollViewer>
         </Border>
 
         <Border x:Name="UpdateNotice"
@@ -813,7 +818,7 @@
                             Foreground="{StaticResource ToolbarAccentBrush}"
                             Cursor="Hand"
                             Click="UpdateDownloadButton_Click"
-                            Content="Download" />
+                            Content="{loc:Text Xaml_SessionChrome_Download}" />
                     <Button Padding="10,4"
                             Margin="4,0,0,0"
                             Background="Transparent"
@@ -823,14 +828,14 @@
                             Foreground="#FF4B5563"
                             Cursor="Hand"
                             Click="UpdateDismissButton_Click"
-                            Content="Not now" />
+                            Content="{loc:Text Xaml_SessionChrome_NotNow}" />
                 </StackPanel>
                 <TextBlock x:Name="UpdateNoticeText"
                            VerticalAlignment="Center"
                            FontFamily="Segoe UI"
                            FontSize="13"
                            Foreground="#FF1F2937"
-                           TextTrimming="CharacterEllipsis" />
+                           TextWrapping="Wrap" />
             </DockPanel>
         </Border>
     </StackPanel>

@@ -10,6 +10,7 @@ using System.Windows.Shapes;
 using System.Windows.Threading;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -94,7 +95,7 @@ public partial class PreferencesWindow : Window
             var button = new ToggleButton
             {
                 Style = (Style)FindResource("SettingsCategoryButton"),
-                Content = category,
+                Content = SettingsCatalog.CategoryTitle(category),
                 Tag = category,
                 IsChecked = category == _selectedCategory,
             };
@@ -138,7 +139,7 @@ public partial class PreferencesWindow : Window
                     var heading = new TextBlock
                     {
                         Style = (Style)FindResource("SettingsHeading"),
-                        Text = setting.Category.ToUpperInvariant(),
+                        Text = SettingsCatalog.CategoryTitle(setting.Category).ToUpperInvariant(),
                     };
                     if (firstHeading)
                     {
@@ -175,7 +176,7 @@ public partial class PreferencesWindow : Window
 
         var highlight = (Brush)FindResource("SettingsHighlightBrush");
         var start = 0;
-        while (text.IndexOf(term, start, StringComparison.OrdinalIgnoreCase) is var hit && hit >= 0)
+        while (SettingsCatalog.MatchIndex(text, term, start) is var hit && hit >= 0)
         {
             if (hit > start)
             {
@@ -232,9 +233,9 @@ public partial class PreferencesWindow : Window
         var disclosure = new ToggleButton
         {
             Style = (Style)FindResource("SettingsDisclosure"),
-            ToolTip = $"More about {setting.Title}",
+            ToolTip = UiStrings.Format("Settings_PreferencesWindow_More", setting.Title),
         };
-        AutomationProperties.SetName(disclosure, $"More about {setting.Title}");
+        AutomationProperties.SetName(disclosure, UiStrings.Format("Settings_PreferencesWindow_More", setting.Title));
         disclosure.Checked += (_, _) => detail.Visibility = Visibility.Visible;
         disclosure.Unchecked += (_, _) => detail.Visibility = Visibility.Collapsed;
 
@@ -879,12 +880,12 @@ public partial class PreferencesWindow : Window
             var from = index;
             var up = CreateOrderButton(
                 "ChevronUpGeometry",
-                "Move up",
+                UiStrings.Get("Settings_PreferencesWindow_MoveUp"),
                 enabled: from > 0,
                 () => MoveSnippetFormat(from, from - 1, host));
             var down = CreateOrderButton(
                 "ChevronDownGeometry",
-                "Move down",
+                UiStrings.Get("Settings_PreferencesWindow_MoveDown"),
                 enabled: from < order.Count - 1,
                 () => MoveSnippetFormat(from, from + 1, host));
             Grid.SetColumn(up, 1);
@@ -912,6 +913,7 @@ public partial class PreferencesWindow : Window
                 Data = (System.Windows.Media.Geometry)FindResource(geometryKey),
             },
         };
+        AutomationProperties.SetName(button, toolTip);
         button.Click += (_, _) =>
         {
             if (!_suppressChange)
@@ -959,7 +961,7 @@ public partial class PreferencesWindow : Window
             SettingsCatalog.Ids.LaserHoldSeconds => _settings.Laser.HoldSeconds,
             SettingsCatalog.Ids.ImportHorizontalSpacing => _settings.Import.HorizontalSpacing,
             SettingsCatalog.Ids.ImportVerticalSpacing => _settings.Import.VerticalSpacing,
-            _ => throw new ArgumentException("Unknown range setting.", nameof(setting)),
+            _ => throw new ArgumentException(UiStrings.Get("Settings_PreferencesWindow_UnknownRange"), nameof(setting)),
         };
         var slider = new Slider
         {
@@ -983,6 +985,7 @@ public partial class PreferencesWindow : Window
         {
             Style = (Style)FindResource("SettingsComboBox"),
         };
+        AutomationProperties.SetName(combo, setting.Title);
         foreach (var choice in setting.Choices)
         {
             combo.Items.Add(choice);
@@ -1023,12 +1026,12 @@ public partial class PreferencesWindow : Window
             new()
             {
                 Kind = StartupMonitorKind.WacomIfPresent,
-                Title = "Wacom / Cintiq if present",
+                Title = UiStrings.Get("Settings_PreferencesWindow_WacomMonitor"),
             },
             new()
             {
                 Kind = StartupMonitorKind.Primary,
-                Title = "Primary monitor",
+                Title = UiStrings.Get("Settings_PreferencesWindow_PrimaryMonitor"),
             },
         };
 
@@ -1058,7 +1061,7 @@ public partial class PreferencesWindow : Window
             {
                 Kind = StartupMonitorKind.Named,
                 Name = _settings.StartupMonitorName,
-                Title = $"{_settings.StartupMonitorName} (not connected)",
+                Title = UiStrings.Format("Settings_PreferencesWindow_MonitorDisconnected", _settings.StartupMonitorName),
                 IsAvailable = false,
             });
         }
@@ -1137,6 +1140,7 @@ public partial class PreferencesWindow : Window
     private string CurrentEnumId(SettingDescriptor setting) =>
         setting.Id switch
         {
+            SettingsCatalog.Ids.UiLanguage => UiLanguageSelection.EffectivePreference(_settings.InterfaceLanguage).ToString(),
             SettingsCatalog.Ids.Mode => _settings.Mode.ToString(),
             SettingsCatalog.Ids.LaserHoldMode => _settings.Laser.HoldMode.ToString(),
             SettingsCatalog.Ids.LaserTrailWeight => _settings.Laser.TrailWeight.ToString(),
@@ -1269,6 +1273,10 @@ public partial class PreferencesWindow : Window
 
         switch (setting.Id)
         {
+            case SettingsCatalog.Ids.UiLanguage
+                when Enum.TryParse<UiLanguage>(id, out var language):
+                _settings.InterfaceLanguage = language;
+                break;
             case SettingsCatalog.Ids.Mode
                 when Enum.TryParse<BoardMode>(id, out var mode):
                 _settings.Mode = mode;

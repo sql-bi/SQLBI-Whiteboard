@@ -3,6 +3,7 @@ using DocumentFormat.OpenXml;
 using DocumentFormat.OpenXml.Packaging;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 using A = DocumentFormat.OpenXml.Drawing;
 using P = DocumentFormat.OpenXml.Presentation;
 
@@ -109,7 +110,7 @@ public static class PptxDeckWriter
     {
         if (page.PixelWidth <= 0 || page.PixelHeight <= 0)
         {
-            throw new ArgumentException($"Page '{page.Title}' has no pixel size.", nameof(page));
+            throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_Page0HasNoPixelSize", page.Title), nameof(page));
         }
 
         var slidePart = presentationPart.AddNewPart<SlidePart>();
@@ -172,7 +173,7 @@ public static class PptxDeckWriter
         SlideShapeElement shape => GeometryShape(id, shape, fit),
         SlideLabelElement label => LabelShape(id, label, fit),
         SlideConnectorElement connector => ConnectorShape(id, connector, fit, shapeIds),
-        _ => throw new ArgumentException($"Unsupported slide element {element.GetType().Name}.", nameof(element)),
+        _ => throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_UnsupportedSlideElement0", element.GetType().Name), nameof(element)),
     };
 
     /// <summary>

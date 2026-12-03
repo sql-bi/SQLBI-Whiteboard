@@ -1,5 +1,6 @@
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Import;
 
@@ -74,7 +75,7 @@ public static class SlideDeckLayout
     /// </summary>
     public static string FrameTitle(int number, string? title) =>
         string.IsNullOrWhiteSpace(title)
-            ? $"{number}. Slide {number}"
+            ? UiStrings.Format("Code_SlideDeckLayout_0Slide1", number, number)
             : $"{number}. {CollapseWhitespace(title)}";
 
     private static string CollapseWhitespace(string text) =>

@@ -2,6 +2,7 @@ using System.ComponentModel;
 using System.Runtime.InteropServices;
 using System.Windows.Interop;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.LiveView;
 
@@ -18,7 +19,7 @@ internal sealed class LiveViewHotkey : IDisposable
 
     public LiveViewHotkey(nint window, Action pressed)
     {
-        _source = HwndSource.FromHwnd(window) ?? throw new InvalidOperationException("Whiteboard has no window handle.");
+        _source = HwndSource.FromHwnd(window) ?? throw new InvalidOperationException(UiStrings.Get("LiveView_NoWindowHandle"));
         _pressed = pressed;
         _source.AddHook(WindowMessage);
     }
@@ -51,7 +52,7 @@ internal sealed class LiveViewHotkey : IDisposable
         if (_registered == (modifiers, key)) return;
         Unregister();
         if (!RegisterHotKey(_source.Handle, HotkeyId, modifiers | NoRepeat, key))
-            throw new Win32Exception(Marshal.GetLastWin32Error(), $"{label} is already in use. Release that shortcut in the other application, or choose another one in Preferences.");
+            throw new Win32Exception(Marshal.GetLastWin32Error(), UiStrings.Format("Code_LiveViewHotkey_0IsAlreadyInUseRelease", label));
         _registered = (modifiers, key);
     }
 

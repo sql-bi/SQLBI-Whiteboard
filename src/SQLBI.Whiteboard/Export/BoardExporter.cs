@@ -5,6 +5,7 @@ using SQLBI.Whiteboard.Core.Export;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Export;
 
@@ -70,11 +71,10 @@ internal static class BoardExporter
         var total = areas.Count + (overview ? 1 : 0);
         var pdf = settings.Format == ExportFormat.Pdf;
         var poster = pdf && settings.PageModel == ExportPageModel.WholeBoard;
-        var unit = pdf ? "page" : "slide";
 
         if (overview && document.ContentBounds is { } content)
         {
-            progress.Report(new ExportProgress(0, total, "Rendering the overview"));
+            progress.Report(new ExportProgress(0, total, UiStrings.Get("Code_BoardExporter_RenderingTheOverview")));
             await Task.Yield();
             pages.Add(RenderOverview(document, content, areas, liveViewImageSourceProvider));
         }
@@ -85,7 +85,7 @@ internal static class BoardExporter
             progress.Report(new ExportProgress(
                 pages.Count,
                 total,
-                $"Rendering {unit} {pages.Count + 1} of {total}"));
+                UiStrings.Format(pdf ? "Export_RenderingPage" : "Export_RenderingSlide", pages.Count + 1, total)));
             await Task.Yield();
             pages.Add(RenderArea(
                 document,
@@ -98,7 +98,7 @@ internal static class BoardExporter
                 poster ? PosterBoxEdge : PageBoxHeight));
         }
 
-        progress.Report(new ExportProgress(total, total, "Writing the file"));
+        progress.Report(new ExportProgress(total, total, UiStrings.Get("Code_BoardExporter_WritingTheFile")));
         Action<Stream> write = pdf
             ? stream => PdfDocumentWriter.Write(stream, pages, new PdfOptions(
                 settings.PageSize == ExportPageSize.Letter ? PdfPageSize.Letter : PdfPageSize.A4,
@@ -112,7 +112,7 @@ internal static class BoardExporter
     }
 
     public static string PageTitle(ExportArea area, string? singlePageTitle) =>
-        area.Title ?? singlePageTitle ?? $"Area {area.Number}";
+        area.Title ?? singlePageTitle ?? UiStrings.Format("Code_BoardExporter_Area0", area.Number);
 
     private static ExportPage RenderOverview(
         BoardDocument document,
@@ -136,7 +136,7 @@ internal static class BoardExporter
             notes.Append(area.Number).Append(". ").AppendLine(PageTitle(area, null));
         }
 
-        return new ExportPage("Overview", notes.ToString().TrimEnd(), WpfImageCodec.EncodePng(bitmap), width, height);
+        return new ExportPage(UiStrings.Get("Code_BoardExporter_Overview"), notes.ToString().TrimEnd(), WpfImageCodec.EncodePng(bitmap), width, height);
     }
 
     private static ExportPage RenderArea(

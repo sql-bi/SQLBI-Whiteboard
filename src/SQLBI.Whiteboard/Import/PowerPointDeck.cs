@@ -3,6 +3,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Runtime.InteropServices;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Import;
 
@@ -170,7 +171,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
     private DeckInfo Open(string path, IProgress<OpenProgress>? progress)
     {
         _startedPowerPoint = Process.GetProcessesByName("POWERPNT").Length == 0;
-        progress?.Report(new OpenProgress(_startedPowerPoint ? "Starting PowerPoint" : "Connecting to PowerPoint", 0, 0));
+        progress?.Report(new OpenProgress(_startedPowerPoint ? UiStrings.Get("Code_PowerPointDeck_StartingPowerpoint") : UiStrings.Get("Code_PowerPointDeck_ConnectingToPowerpoint"), 0, 0));
         var type = Type.GetTypeFromProgID("PowerPoint.Application")
             ?? throw new InvalidOperationException(NotInstalledMessage);
         _application = Activator.CreateInstance(type)
@@ -197,7 +198,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
 
         if (_presentation is null)
         {
-            progress?.Report(new OpenProgress("Opening the deck", 0, 0));
+            progress?.Report(new OpenProgress(UiStrings.Get("Code_PowerPointDeck_OpeningTheDeck"), 0, 0));
             _presentation = _application.Presentations.Open(path, MsoTrue, MsoFalse, MsoFalse);
             _openedPresentation = true;
         }
@@ -214,7 +215,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
         int slideCount = _presentation.Slides.Count;
         for (var number = 1; number <= slideCount; number++)
         {
-            progress?.Report(new OpenProgress("Reading the slides", number - 1, slideCount));
+            progress?.Report(new OpenProgress(UiStrings.Get("Code_PowerPointDeck_ReadingTheSlides"), number - 1, slideCount));
             dynamic slide = _presentation.Slides[number];
             slides.Add(new DeckSlide(
                 number,
@@ -285,8 +286,8 @@ internal sealed class PowerPointDeck : IAsyncDisposable
         }
     }
 
-    public const string NotInstalledMessage =
-        "Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.";
+    public static string NotInstalledMessage =>
+        UiStrings.Get("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
 
     /// <summary>
     /// One thread, set up for COM, that runs whatever it is handed in order. PowerPoint's

@@ -3,6 +3,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 using Windows.Graphics.Capture;
 using WinRT;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.LiveView;
 
@@ -99,7 +100,7 @@ internal sealed record LiveViewWindowTarget(nint Handle, uint ProcessId, string 
 
     public GraphicsCaptureItem CreateCaptureItem()
     {
-        if (!IsAvailable) throw new InvalidOperationException("The selected window has closed. Choose another window.");
+        if (!IsAvailable) throw new InvalidOperationException(UiStrings.Get("Code_LiveViewWindowTarget_TheSelectedWindowHasClosedChoose"));
         var interop = GraphicsCaptureItem.As<IGraphicsCaptureItemInterop>();
         var iid = new Guid("79C3F95B-31F7-4EC2-A464-632EF5D30760");
         nint pointer = interop.CreateForWindow(Handle, ref iid);

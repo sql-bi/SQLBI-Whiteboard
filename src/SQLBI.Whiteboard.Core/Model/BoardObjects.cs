@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Model;
 
@@ -124,7 +125,7 @@ public sealed record InkStrokeObject(
         var pointList = points.ToArray();
         if (pointList.Length == 0)
         {
-            throw new ArgumentException("A stroke needs at least one point.", nameof(points));
+            throw new ArgumentException(UiStrings.Get("Board_StrokeNeedsPoint"), nameof(points));
         }
 
         var maximumThickness = PenStyleMetrics.MaximumThickness(style);

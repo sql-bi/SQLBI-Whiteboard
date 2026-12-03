@@ -5,6 +5,7 @@ using System.Text.Json;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Import;
 
@@ -217,7 +218,7 @@ public sealed partial class MicrosoftWhiteboardExport
     {
         using var archive = ZipFile.OpenRead(path);
         var (page, comments) = FindPage(archive) ??
-            throw new InvalidDataException($"{Path.GetFileName(path)} is not a Microsoft Whiteboard export.");
+            throw new InvalidDataException(UiStrings.Format("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(path)));
         using var pageReader = new StreamReader(page.Open(), Encoding.UTF8);
         var html = pageReader.ReadToEnd();
         using var commentsReader = new StreamReader(comments.Open(), Encoding.UTF8);
@@ -230,7 +231,7 @@ public sealed partial class MicrosoftWhiteboardExport
         var start = html.IndexOf(CanvasMarker, StringComparison.Ordinal);
         if (start < 0)
         {
-            throw new InvalidDataException("The page does not contain a Microsoft Whiteboard canvas.");
+            throw new InvalidDataException(UiStrings.Get("Code_MicrosoftWhiteboardExport_ThePageDoesNotContainA"));
         }
 
         var threads = ReadCommentThreads(commentsJson);
@@ -1390,7 +1391,7 @@ public sealed partial class MicrosoftWhiteboardExport
             anchor.ToCanvas(anchor.Centered ? new PointD(-width / 2, -height / 2) : default),
             width * anchor.Scale,
             LoopTitle,
-            string.IsNullOrWhiteSpace(url) ? "Loop component" : $"[Loop component]({url})");
+            string.IsNullOrWhiteSpace(url) ? UiStrings.Get("Code_MicrosoftWhiteboardExport_LoopComponent") : UiStrings.Format("Code_MicrosoftWhiteboardExport_LoopComponent0", url));
     }
 
     /// <summary>
@@ -1419,7 +1420,7 @@ public sealed partial class MicrosoftWhiteboardExport
             AppFrameOutlineArgb,
             AppFramePanelArgb,
             anchor.Scale,
-            string.IsNullOrEmpty(title) ? "App" : title,
+            string.IsNullOrEmpty(title) ? UiStrings.Get("MicrosoftImport_App") : title,
             new MicrosoftWhiteboardFont(LabelStyles.DefaultFontFamily, 20 * anchor.Scale, Black, false, false, false));
     }
 
@@ -1563,7 +1564,7 @@ public sealed partial class MicrosoftWhiteboardExport
             CustomElementOutlineArgb,
             CustomElementPanelArgb,
             anchor.Scale,
-            $"Custom object\n{kind.Trim()}",
+            UiStrings.Format("Code_MicrosoftWhiteboardExport_CustomObject0", kind.Trim()),
             new MicrosoftWhiteboardFont(LabelStyles.DefaultFontFamily, 14 * anchor.Scale, CustomElementTextArgb, false, false, false));
     }
 

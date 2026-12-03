@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.IO.Compression;
 using System.Text;
 using SQLBI.Whiteboard.Core.Geometry;
@@ -305,6 +306,21 @@ internal static class MicrosoftWhiteboardSmokeTests
         var comment = placed.Objects.OfType<TextBoardObject>().Single(text => text.Title == "Comment");
         Assert(comment.Bounds.Left > placed.Objects.Where(item => item != comment).Max(item => item.Bounds.Right),
             "A comment goes in a column to the right of everything else.");
+
+        var oldUICulture = CultureInfo.CurrentUICulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("ru-RU");
+            var russianBoard = MicrosoftWhiteboardExport.Parse(ObjectsPage, "Objects", ObjectsComments);
+            var russian = russianBoard.Place(null, 0, Measure);
+            var russianComment = russian.Objects.OfType<TextBoardObject>().Single(text => text.Title == "Комментарий");
+            Assert(russianBoard.Skipped["Timer"] == 1 && russianComment.Text == comment.Text && russianComment.Bounds == comment.Bounds,
+                "The Russian UI translates the generated container title while preserving parser identifiers, content and placement.");
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = oldUICulture;
+        }
     }
 
     /// <summary>

@@ -1,4 +1,5 @@
 using SQLBI.Whiteboard.Core.Geometry;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Model;
 
@@ -92,7 +93,7 @@ public static class SelectionDuplicator
             ShapeBoardObject shape => shape with { Id = id },
             FreeTextBoardObject label => label with { Id = id },
             TextBoardObject text => text with { Id = id },
-            _ => throw new NotSupportedException($"{item.GetType().Name} cannot be duplicated."),
+            _ => throw new NotSupportedException(UiStrings.Format("Code_SelectionDuplicator_0CannotBeDuplicated", item.GetType().Name)),
         };
     }
 

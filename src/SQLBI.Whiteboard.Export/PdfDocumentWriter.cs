@@ -4,6 +4,7 @@ using PdfSharp.Drawing;
 using PdfSharp.Fonts;
 using PdfSharp.Pdf;
 using SQLBI.Whiteboard.Core.Geometry;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Export;
 
@@ -63,7 +64,7 @@ public static class PdfDocumentWriter
     private const string FontFamily = "Segoe UI";
     private const string Ellipsis = "…";
     private const string Application = "SQLBI Whiteboard";
-    private const string DefaultTitle = "Board";
+    private static string DefaultTitle => UiStrings.Get("Code_PdfDocumentWriter_Board");
 
     private static readonly XColor HeaderColor = XColor.FromArgb(0x1F, 0x29, 0x37);
     private static readonly XColor FooterColor = XColor.FromArgb(0x6B, 0x72, 0x80);
@@ -92,7 +93,7 @@ public static class PdfDocumentWriter
             var page = pages[index];
             if (page.PixelWidth <= 0 || page.PixelHeight <= 0)
             {
-                throw new ArgumentException($"Page '{page.Title}' has no pixel size.", nameof(pages));
+                throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_Page0HasNoPixelSize", page.Title), nameof(pages));
             }
 
             var pdfPage = options.FitPageToPicture
@@ -148,7 +149,7 @@ public static class PdfDocumentWriter
 
             var date = DateTime.Today.ToString("d", CultureInfo.CurrentCulture);
             graphics.DrawString(date, footerFont, brush, footer, XStringFormats.BottomCenter);
-            graphics.DrawString($"{number} of {count}", footerFont, brush, footer, XStringFormats.BottomRight);
+            graphics.DrawString(UiStrings.Format("Code_PdfDocumentWriter_0Of1", number, count), footerFont, brush, footer, XStringFormats.BottomRight);
             bottom = footer.Top - HeaderGap;
         }
 
@@ -212,7 +213,7 @@ public static class PdfDocumentWriter
                     DrawInk(graphics, ink, mapping);
                     break;
                 default:
-                    throw new ArgumentException($"Unsupported slide element {element.GetType().Name}.", nameof(page));
+                    throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_UnsupportedSlideElement0", element.GetType().Name), nameof(page));
             }
         }
     }

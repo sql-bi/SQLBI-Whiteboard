@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.Windows;
 using System.Windows.Input;
 using System.Windows.Navigation;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -20,11 +21,10 @@ public partial class FormattingRequestWindow : Window
     {
         InitializeComponent();
         _requestUri = requestUri;
-        Title = languageName + " formatting";
-        Heading.Text = $"{languageName} formatting is not available yet";
+        Title = UiStrings.Format("Code_FormattingRequestWindow_0Formatting", languageName);
+        Heading.Text = UiStrings.Format("Code_FormattingRequestWindow_0FormattingIsNotAvailableYet", languageName);
         Body.Text =
-            $"Vote for {languageName} formatting and automatic detection on GitHub. " +
-            "Add a thumbs-up reaction to the issue's opening post to help us prioritize this language.";
+            UiStrings.Format("Code_FormattingRequestWindow_VoteFor0FormattingAndAutomatic", languageName);
         VoteLink.NavigateUri = requestUri;
         AddressBox.Text = requestUri.AbsoluteUri;
     }

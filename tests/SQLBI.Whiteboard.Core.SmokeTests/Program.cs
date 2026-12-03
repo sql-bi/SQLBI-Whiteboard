@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.IO.Compression;
 using System.Text;
 using SQLBI.Whiteboard.Core.Commands;
@@ -15,9 +16,13 @@ using SQLBI.Whiteboard.Export;
 using SQLBI.Whiteboard.Kql;
 using SQLBI.Whiteboard.SqlServer;
 
+// The inherited text assertions describe the neutral resources. Localized cases set their own culture.
+CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.CurrentUICulture;
 ImportLayoutSmokeTests.Run();
 PenStraightLineSmokeTests.Run();
 MicrosoftWhiteboardSmokeTests.Run();
+LocalizationSmokeTests.Run();
 
 Assert(!new AppSettings().PauseLiveViewsWhenUnfocused &&
     !AppSettingsSerializer.Parse("{}").PauseLiveViewsWhenUnfocused &&
