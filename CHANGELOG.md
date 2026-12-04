@@ -20,7 +20,7 @@ and **bold**.
 ## 1.7.9 - 4 December 2026
 
 ### LiveView of some window sizes
-This is a fix. A LiveView of a window at some sizes stayed empty and never showed the window.
+This is a fix. A LiveView of a window at some sizes stayed gray and never showed the window.
 It now shows every window at its exact captured size.
 
 ## 1.7.8 - 31 October 2026
