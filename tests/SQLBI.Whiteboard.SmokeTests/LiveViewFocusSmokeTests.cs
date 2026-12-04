@@ -1,3 +1,6 @@
+using System.Windows;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using SQLBI.Whiteboard.LiveView;
 
@@ -47,6 +50,7 @@ internal static class LiveViewFocusSmokeTests
         {
             try
             {
+                CheckCaptureSurfaceSize();
                 using var capture = new LiveViewCaptureSession(Dispatcher.CurrentDispatcher);
                 capture.SetSuspended(true);
                 capture.SetSuspended(true);
@@ -71,6 +75,24 @@ internal static class LiveViewFocusSmokeTests
         if (failure is not null)
         {
             throw new InvalidOperationException("LiveView focus lifecycle tests failed.", failure);
+        }
+    }
+
+    private static void CheckCaptureSurfaceSize()
+    {
+        // Vortice starts with a 100-by-100 texture before the first capture is sized.
+        var surface = new OnDemandDrawingSurface
+        {
+            Source = new WriteableBitmap(100, 100, 96, 96, PixelFormats.Bgra32, null),
+        };
+        foreach (var size in new[] { new Size(1694, 987), new Size(987, 1694) })
+        {
+            surface.Width = size.Width;
+            surface.Height = size.Height;
+            surface.Measure(size);
+            surface.Arrange(new Rect(size));
+            Assert((int)surface.ActualWidth == size.Width && (int)surface.ActualHeight == size.Height,
+                $"Capture surface {size} produced a {(int)surface.ActualWidth} by {(int)surface.ActualHeight} texture size.");
         }
     }
 

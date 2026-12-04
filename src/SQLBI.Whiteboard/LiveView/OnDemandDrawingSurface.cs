@@ -27,6 +27,11 @@ internal sealed class OnDemandDrawingSurface : DrawingSurface
         Loaded += (_, _) => _ownerWindow = Window.GetWindow(this);
     }
 
+    // Image's stretch calculation can turn an integer height such as 987 into
+    // 986.9999999999999. Vortice truncates the arranged size to allocate the
+    // texture. This offscreen surface is sized explicitly in capture pixels.
+    protected override Size ArrangeOverride(Size finalSize) => finalSize;
+
     public void CompleteRefresh()
     {
         ContentNeedsRefreshField?.SetValue(this, false);
