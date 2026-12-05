@@ -65,23 +65,23 @@ public partial class PowerPointImportWindow : Window
     {
         // Each tile shows its description. A tooltip is not used, because pen and touch
         // input cannot hover.
-        AddTiles(PicturesChoices, UiStrings.Get("Code_PowerPointImportWindow_Pictures"), _pictures, value => _pictures = value, OnPicturesChanged,
+        AddTiles(PicturesChoices, UiStrings.Get("PowerPointImport_PicturesGroupName"), _pictures, value => _pictures = value, OnPicturesChanged,
         [
-            (SlidePictures.Auto, TextTile(UiStrings.Get("Code_PowerPointImportWindow_Auto"), UiStrings.Get("Code_PowerPointImportWindow_SvgOrPngForASlide"))),
-            (SlidePictures.Svg, TextTile("SVG", UiStrings.Get("Code_PowerPointImportWindow_SharpAtAnyZoomDrawnFrom"))),
-            (SlidePictures.Png, TextTile("PNG", UiStrings.Get("Code_PowerPointImportWindow_ExactlyAsPowerpointDrawsItAt"))),
+            (SlidePictures.Auto, TextTile(UiStrings.Get("PowerPointImport_Auto"), UiStrings.Get("PowerPointImport_AutoDescription"))),
+            (SlidePictures.Svg, TextTile("SVG", UiStrings.Get("PowerPointImport_SvgDescription"))),
+            (SlidePictures.Png, TextTile("PNG", UiStrings.Get("PowerPointImport_PngDescription"))),
         ]);
 
-        AddTiles(LayoutChoices, UiStrings.Get("Code_PowerPointImportWindow_Layout"), _arrangement, value => _arrangement = value, onChanged: null,
+        AddTiles(LayoutChoices, UiStrings.Get("PowerPointImport_LayoutGroupName"), _arrangement, value => _arrangement = value, onChanged: null,
         [
-            (SlideArrangement.RowPerSection, DrawnTile(RowPerSectionSample(), UiStrings.Get("Code_PowerPointImportWindow_ARowPerSection"))),
-            (SlideArrangement.OneRow, DrawnTile(OneRowSample(), UiStrings.Get("Code_PowerPointImportWindow_OneRow"))),
-            (SlideArrangement.OneColumn, DrawnTile(OneColumnSample(), UiStrings.Get("Code_PowerPointImportWindow_OneColumn"))),
+            (SlideArrangement.RowPerSection, DrawnTile(RowPerSectionSample(), UiStrings.Get("PowerPointImport_RowPerSection"))),
+            (SlideArrangement.OneRow, DrawnTile(OneRowSample(), UiStrings.Get("PowerPointImport_OneRow"))),
+            (SlideArrangement.OneColumn, DrawnTile(OneColumnSample(), UiStrings.Get("PowerPointImport_OneColumn"))),
         ]);
 
         foreach (var width in PowerPointImportSettings.PngWidthChoices)
         {
-            ResolutionCombo.Items.Add(new Choice(UiStrings.Format("Code_PowerPointImportWindow_0PixelsWide", width), width));
+            ResolutionCombo.Items.Add(new Choice(UiStrings.Format("PowerPointImport_PixelWidth", width), width));
         }
 
         ResolutionCombo.SelectedItem = ResolutionCombo.Items.OfType<Choice>()
@@ -121,9 +121,9 @@ public partial class PowerPointImportWindow : Window
         {
             Cursor = null;
             OpeningProgress.Visibility = Visibility.Collapsed;
-            DeckFacts.Text = UiStrings.Get("Code_PowerPointImportWindow_PowerpointCouldNotOpenIt");
+            DeckFacts.Text = UiStrings.Get("PowerPointImport_CouldNotOpen");
             Summary.Text = exception.UserMessage();
-            CancelButton.Content = UiStrings.Get("Code_PowerPointImportWindow_Close");
+            CancelButton.Content = UiStrings.Get("PowerPointImport_Close");
             return;
         }
         finally
@@ -148,7 +148,7 @@ public partial class PowerPointImportWindow : Window
         };
         if (hidden > 0)
         {
-            facts.Add(UiStrings.Format("Code_PowerPointImportWindow_0Hidden", hidden));
+            facts.Add(UiStrings.Format("PowerPointImport_HiddenCount", hidden));
         }
 
         if (info.Sections.Count > 1)
@@ -219,7 +219,7 @@ public partial class PowerPointImportWindow : Window
         var slides = _deck.Info.Slides.Where(slide => _settings.IncludeHidden || !slide.Hidden).ToArray();
         if (slides.Length == 0)
         {
-            Summary.Text = UiStrings.Get("Code_PowerPointImportWindow_EverySlideInThisDeckIs");
+            Summary.Text = UiStrings.Get("PowerPointImport_AllSlidesHidden");
             return;
         }
 
@@ -233,7 +233,7 @@ public partial class PowerPointImportWindow : Window
             var progress = new Progress<int>(done =>
             {
                 Progress.Value = done;
-                Summary.Text = UiStrings.Format("Code_PowerPointImportWindow_Slide0Of1", Math.Min(done + 1, slides.Length), slides.Length);
+                Summary.Text = UiStrings.Format("PowerPointImport_ProgressStatus", Math.Min(done + 1, slides.Length), slides.Length);
             });
             pictures = await _deck.ExportAsync(
                 slides,
@@ -281,7 +281,7 @@ public partial class PowerPointImportWindow : Window
 
         if (!restored)
         {
-            notes.Add(UiStrings.Get("Code_PowerPointImportWindow_WhatWasOnTheClipboardBefore"));
+            notes.Add(UiStrings.Get("PowerPointImport_ClipboardNotRestored"));
         }
 
         if (notes.Count == 0)
@@ -295,7 +295,7 @@ public partial class PowerPointImportWindow : Window
         SetBusy(false, 0);
         Options.IsEnabled = false;
         Summary.Text = string.Join(Environment.NewLine, notes);
-        ImportButton.Content = UiStrings.Get("Code_PowerPointImportWindow_Done");
+        ImportButton.Content = UiStrings.Get("PowerPointImport_Done");
         CancelButton.Visibility = Visibility.Collapsed;
     }
 
@@ -362,7 +362,7 @@ public partial class PowerPointImportWindow : Window
         Progress.Value = 0;
         if (busy)
         {
-            Summary.Text = UiStrings.Format("Code_PowerPointImportWindow_Slide1Of0", total);
+            Summary.Text = UiStrings.Format("PowerPointImport_FirstSlideStatus", total);
         }
     }
 

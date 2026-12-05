@@ -226,14 +226,14 @@ public sealed class ImportDocument
 
     private static ImportItem? Recognize(Section section, ImportCatalog catalog)
     {
-        var title = section.Title.Length == 0 ? UiStrings.Get("Code_ImportDocument_Text") : section.Title;
+        var title = section.Title.Length == 0 ? UiStrings.Get("Board_Text") : section.Title;
         if (ImagePattern.Match(section.Body) is { Success: true } image)
         {
             var path = NormalizeLinkTarget(image.Groups["path"].Value);
             var imageTitle = section.Title is "" or "Text"
                 ? NullIfEmpty(image.Groups["alt"].Value) ??
                   Path.GetFileNameWithoutExtension(path) ??
-                  UiStrings.Get("Code_ImportDocument_Image")
+                  UiStrings.Get("Board_ImageFallbackTitle")
                 : title;
             return new ImportItem
             {

@@ -14,6 +14,7 @@
   </resheader>
   <data name="About_Close" xml:space="preserve">
     <value>Close</value>
+    <comment>Button that closes the About window (verb).</comment>
   </data>
   <data name="About_License" xml:space="preserve">
     <value>MIT License</value>
@@ -23,621 +24,755 @@
   </data>
   <data name="About_UpdateAvailable" xml:space="preserve">
     <value>Version {0} is available.</value>
+    <comment>{0} is the version number.</comment>
   </data>
   <data name="About_Version" xml:space="preserve">
     <value>Version {0}</value>
+    <comment>{0} is the version number.</comment>
   </data>
-  <data name="Code_BoardExporter_Area0" xml:space="preserve">
+  <data name="Export_AreaTitle" xml:space="preserve">
     <value>Area {0}</value>
+    <comment>Default title of an exported page or slide. {0} is the area number.</comment>
   </data>
-  <data name="Code_BoardExporter_Overview" xml:space="preserve">
+  <data name="Export_OverviewTitle" xml:space="preserve">
     <value>Overview</value>
+    <comment>Title of the overview page or slide that shows the whole board (noun).</comment>
   </data>
-  <data name="Code_BoardExporter_RenderingTheOverview" xml:space="preserve">
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
     <value>Rendering the overview</value>
   </data>
-  <data name="Code_BoardExporter_WritingTheFile" xml:space="preserve">
+  <data name="Export_WritingFileStatus" xml:space="preserve">
     <value>Writing the file</value>
   </data>
-  <data name="Code_BoardSurface_Slide" xml:space="preserve">
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
     <value>Slide</value>
+    <comment>Shown on the tab of a frame (a slide drawn on the board) that has no title (noun).</comment>
   </data>
-  <data name="Code_ExportWindow_0Pt" xml:space="preserve">
+  <data name="Export_PointSize" xml:space="preserve">
     <value>{0} pt</value>
+    <comment>Option in the smallest text list. {0} is a font size; pt is the abbreviation for typographic points.</comment>
   </data>
-  <data name="Code_ExportWindow_A4Landscape" xml:space="preserve">
+  <data name="Export_A4Landscape" xml:space="preserve">
     <value>A4, landscape</value>
+    <comment>Option in the Page size list.</comment>
   </data>
-  <data name="Code_ExportWindow_CouldNotExport" xml:space="preserve">
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
     <value>Could not export</value>
+    <comment>Title of an error message box.</comment>
   </data>
-  <data name="Code_ExportWindow_DrawingOrder" xml:space="preserve">
+  <data name="Export_DrawingOrder" xml:space="preserve">
     <value>Drawing order</value>
+    <comment>Option in the Order list: areas follow the order in which they were drawn.</comment>
   </data>
-  <data name="Code_ExportWindow_Editable" xml:space="preserve">
+  <data name="Export_EditableContent" xml:space="preserve">
     <value>Editable</value>
+    <comment>Option in the Slide content list (adjective): images and text become editable objects.</comment>
   </data>
-  <data name="Code_ExportWindow_ExportToPdf" xml:space="preserve">
+  <data name="Export_SavePdfTitle" xml:space="preserve">
     <value>Export to PDF</value>
+    <comment>Title of the save file dialog.</comment>
   </data>
-  <data name="Code_ExportWindow_ExportToPowerpoint" xml:space="preserve">
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
     <value>Export to PowerPoint</value>
+    <comment>Title of the save file dialog.</comment>
   </data>
-  <data name="Code_ExportWindow_LetterLandscape" xml:space="preserve">
+  <data name="Export_LetterLandscape" xml:space="preserve">
     <value>Letter, landscape</value>
+    <comment>Option in the Page size list: US Letter paper, landscape.</comment>
   </data>
-  <data name="Code_ExportWindow_OneSlidePerArea" xml:space="preserve">
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
     <value>One slide per area</value>
+    <comment>Option in the Slides list.</comment>
   </data>
-  <data name="Code_ExportWindow_Pages" xml:space="preserve">
+  <data name="Export_PagesLabel" xml:space="preserve">
     <value>Pages</value>
+    <comment>Label of the list that chooses how the board is split into PDF pages (noun).</comment>
   </data>
-  <data name="Code_ExportWindow_PdfDocumentPdf" xml:space="preserve">
+  <data name="Export_PdfFilter" xml:space="preserve">
     <value>PDF document|*.pdf</value>
+    <comment>File dialog filter: translate only the descriptions between the | separators, never the *.ext patterns.</comment>
   </data>
-  <data name="Code_ExportWindow_Picture" xml:space="preserve">
+  <data name="Export_PictureContent" xml:space="preserve">
     <value>Picture</value>
+    <comment>Option in the Page content and Slide content lists (noun): the content is exported as an exact picture.</comment>
   </data>
-  <data name="Code_ExportWindow_PowerpointPresentationPptx" xml:space="preserve">
+  <data name="Export_PptxFilter" xml:space="preserve">
     <value>PowerPoint presentation|*.pptx</value>
+    <comment>File dialog filter: translate only the descriptions between the | separators, never the *.ext patterns.</comment>
   </data>
-  <data name="Code_ExportWindow_ReadingOrder" xml:space="preserve">
+  <data name="Export_ReadingOrder" xml:space="preserve">
     <value>Reading order</value>
+    <comment>Option in the Order list: areas follow reading order.</comment>
   </data>
-  <data name="Code_ExportWindow_Slides" xml:space="preserve">
+  <data name="Export_SlidesLabel" xml:space="preserve">
     <value>Slides</value>
+    <comment>Label of the list that chooses how the board is split into slides (noun).</comment>
   </data>
-  <data name="Code_ExportWindow_Standard43" xml:space="preserve">
+  <data name="Export_StandardAspect" xml:space="preserve">
     <value>Standard (4:3)</value>
+    <comment>Option in the Slide size list; 4:3 is the aspect ratio.</comment>
   </data>
-  <data name="Code_ExportWindow_UntitledBoard" xml:space="preserve">
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
     <value>Untitled board</value>
+    <comment>Name of a board that was never saved, shown in the window title and used as the default file name.</comment>
   </data>
-  <data name="Code_ExportWindow_Vector" xml:space="preserve">
+  <data name="Export_VectorContent" xml:space="preserve">
     <value>Vector</value>
+    <comment>Option in the Page content list (noun or adjective): ink as paths and text as selectable text.</comment>
   </data>
-  <data name="Code_ExportWindow_WholeBoardOnOneSlide" xml:space="preserve">
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
     <value>Whole board on one slide</value>
+    <comment>Option in the Slides list.</comment>
   </data>
-  <data name="Code_ExportWindow_Widescreen169" xml:space="preserve">
+  <data name="Export_WidescreenAspect" xml:space="preserve">
     <value>Widescreen (16:9)</value>
+    <comment>Option in the Slide size list; 16:9 is the aspect ratio.</comment>
   </data>
-  <data name="Code_FormattingRequestWindow_0Formatting" xml:space="preserve">
+  <data name="FormattingRequest_Title" xml:space="preserve">
     <value>{0} formatting</value>
+    <comment>Window title. {0} is a code language name, such as DAX or SQL.</comment>
   </data>
-  <data name="Code_FormattingRequestWindow_0FormattingIsNotAvailableYet" xml:space="preserve">
+  <data name="FormattingRequest_Heading" xml:space="preserve">
     <value>{0} formatting is not available yet</value>
+    <comment>{0} is a code language name, such as DAX or SQL.</comment>
   </data>
-  <data name="Code_FormattingRequestWindow_VoteFor0FormattingAndAutomatic" xml:space="preserve">
+  <data name="FormattingRequest_Body" xml:space="preserve">
     <value>Vote for {0} formatting and automatic detection on GitHub. Add a thumbs-up reaction to the issue's opening post to help us prioritize this language.</value>
+    <comment>{0} is a code language name, such as DAX or SQL.</comment>
   </data>
-  <data name="Code_ImportDocument_Image" xml:space="preserve">
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
     <value>Image</value>
+    <comment>Title of an image container that has no title or file name (noun).</comment>
   </data>
-  <data name="Code_ImportDocument_Text" xml:space="preserve">
+  <data name="Board_Text" xml:space="preserve">
     <value>Text</value>
+    <comment>Written text (noun): the Text tool tooltip, a property bar button label, and the default title of a text container.</comment>
   </data>
-  <data name="Code_LiveViewHotkey_0IsAlreadyInUseRelease" xml:space="preserve">
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
     <value>{0} is already in use. Release that shortcut in the other application, or choose another one in Preferences.</value>
+    <comment>{0} is a keyboard shortcut, such as Ctrl+Alt+L.</comment>
   </data>
-  <data name="Code_LiveViewWindowTarget_TheSelectedWindowHasClosedChoose" xml:space="preserve">
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
     <value>The selected window has closed. Choose another window.</value>
   </data>
-  <data name="Code_MainWindow_01SqlbiWhiteboard2" xml:space="preserve">
+  <data name="MainWindow_Title" xml:space="preserve">
     <value>{0}{1} - SQLBI Whiteboard{2}</value>
+    <comment>Main window title. {0} is the board file name, {1} is " *" when there are unsaved changes or else empty, {2} is a release channel suffix or empty. Keep {0}{1} together.</comment>
   </data>
-  <data name="Code_MainWindow_0Columns" xml:space="preserve">
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
     <value>{0} columns</value>
+    <comment>Shown beside a text container while it is resized. {0} is the number of text columns.</comment>
   </data>
-  <data name="Code_MainWindow_0HasNothingToImport" xml:space="preserve">
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
     <value>{0} has nothing to import.</value>
+    <comment>{0} is the file name.</comment>
   </data>
-  <data name="Code_MainWindow_0HasUnsavedChangesFrom1" xml:space="preserve">
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
     <value>{0} has unsaved changes from {1}, left behind when SQLBI Whiteboard closed unexpectedly.&#10;&#10;Open those changes instead of the saved file? Choosing No opens the saved file and discards them.</value>
+    <comment>Yes/No message. {0} is the file name, {1} is the date and time the changes were written.</comment>
   </data>
-  <data name="Code_MainWindow_0IsTooLargeToImport" xml:space="preserve">
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
     <value>{0} is too large to import as text.</value>
+    <comment>{0} is the file name.</comment>
   </data>
-  <data name="Code_MainWindow_BlockArrow" xml:space="preserve">
+  <data name="Shape_BlockArrow" xml:space="preserve">
     <value>Block arrow</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
-  <data name="Code_MainWindow_Calligraphy" xml:space="preserve">
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
     <value>Calligraphy</value>
+    <comment>Name of the calligraphy pen tool, shown as a tooltip (noun).</comment>
   </data>
-  <data name="Code_MainWindow_CouldNotAddLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
     <value>Could not add LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotCopySelection" xml:space="preserve">
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
     <value>Could not copy selection</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDisconnectLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
     <value>Could not disconnect LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDropFile" xml:space="preserve">
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
     <value>Could not drop file</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDuplicateTheSelection" xml:space="preserve">
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
     <value>Could not duplicate the selection</value>
   </data>
-  <data name="Code_MainWindow_CouldNotFreezeLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
     <value>Could not freeze LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotGoToLiveviewWindow" xml:space="preserve">
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
     <value>Could not go to LiveView window</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImport" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
     <value>Could not import</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportImage" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
     <value>Could not import image</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
     <value>Could not import Microsoft Whiteboard</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportWhiteboard" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
     <value>Could not import whiteboard</value>
   </data>
-  <data name="Code_MainWindow_CouldNotOpen" xml:space="preserve">
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
     <value>Could not open</value>
   </data>
-  <data name="Code_MainWindow_CouldNotOpenBoard" xml:space="preserve">
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
     <value>Could not open board</value>
   </data>
-  <data name="Code_MainWindow_CouldNotPasteClipboardContent" xml:space="preserve">
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
     <value>Could not paste clipboard content</value>
   </data>
-  <data name="Code_MainWindow_CouldNotPrepareExport" xml:space="preserve">
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
     <value>Could not prepare export</value>
   </data>
-  <data name="Code_MainWindow_CouldNotReconnectLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
     <value>Could not reconnect LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotRegisterTheLiveviewShortcut" xml:space="preserve">
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
     <value>Could not register the LiveView shortcut</value>
   </data>
-  <data name="Code_MainWindow_CouldNotRestoreThePreviousSession" xml:space="preserve">
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
     <value>Could not restore the previous session</value>
   </data>
-  <data name="Code_MainWindow_CouldNotResumeLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
     <value>Could not resume LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotReturnToLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
     <value>Could not return to LiveView</value>
   </data>
-  <data name="Code_MainWindow_CouldNotSaveBoard" xml:space="preserve">
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
     <value>Could not save board</value>
   </data>
-  <data name="Code_MainWindow_CouldNotSelectLiveviewSource" xml:space="preserve">
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
     <value>Could not select LiveView source</value>
   </data>
-  <data name="Code_MainWindow_CreateANewWhiteboardAnyUnsaved" xml:space="preserve">
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
     <value>Create a new whiteboard? Any unsaved changes will be lost.</value>
   </data>
-  <data name="Code_MainWindow_Custom" xml:space="preserve">
+  <data name="Chrome_ModeCustom" xml:space="preserve">
     <value>Custom</value>
+    <comment>Name of the Custom board mode, inserted as {0} in the Design button tooltip "Put the design tools away and go back to {0}".</comment>
   </data>
-  <data name="Code_MainWindow_DragOnEmptyCanvasToDraw" xml:space="preserve">
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
     <value>Drag on empty canvas to draw a lasso</value>
   </data>
-  <data name="Code_MainWindow_DragOnEmptyCanvasToDraw_2" xml:space="preserve">
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
     <value>Drag on empty canvas to draw a rectangle</value>
   </data>
-  <data name="Code_MainWindow_Export" xml:space="preserve">
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
     <value>Export</value>
+    <comment>Title of the message box that says there is nothing to export (the name of the Export command).</comment>
   </data>
-  <data name="Code_MainWindow_GoToSourceWindow0Switches" xml:space="preserve">
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
     <value>Go to source window. {0} switches between it and Whiteboard.</value>
+    <comment>{0} is the keyboard shortcut set in Preferences.</comment>
   </data>
-  <data name="Code_MainWindow_Import" xml:space="preserve">
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
     <value>Import</value>
+    <comment>Title of the Import file dialog (verb, as in the Import command).</comment>
   </data>
-  <data name="Code_MainWindow_ImportMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_Title" xml:space="preserve">
     <value>Import Microsoft Whiteboard</value>
+    <comment>Title of message boxes about importing a Microsoft Whiteboard export.</comment>
   </data>
-  <data name="Code_MainWindow_ImportPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
     <value>Import PowerPoint</value>
+    <comment>Title of the message box shown when PowerPoint is not installed.</comment>
   </data>
-  <data name="Code_MainWindow_ImportableFilesPptxZipWimportPng" xml:space="preserve">
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
     <value>Importable files|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|PowerPoint deck|*.pptx|Microsoft Whiteboard export|*.zip|Whiteboard import|*.wimport|Images|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+    <comment>File dialog filter: translate only the descriptions between the | separators, never the *.ext patterns.</comment>
   </data>
-  <data name="Code_MainWindow_Lasso" xml:space="preserve">
+  <data name="Toolbar_Lasso" xml:space="preserve">
     <value>Lasso</value>
+    <comment>Accessible name of the Select button when it is set to lasso selection (noun).</comment>
   </data>
-  <data name="Code_MainWindow_LassoHoldOrTapAgainFor" xml:space="preserve">
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
     <value>Lasso. Hold, or tap again, for Rectangle</value>
   </data>
-  <data name="Code_MainWindow_Liveview" xml:space="preserve">
+  <data name="LiveView_Title" xml:space="preserve">
     <value>LiveView</value>
+    <comment>Feature name, used as a message box title.</comment>
   </data>
-  <data name="Code_MainWindow_LiveviewCaptureFailed" xml:space="preserve">
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
     <value>LiveView capture failed</value>
+    <comment>Title of an error message box.</comment>
   </data>
-  <data name="Code_MainWindow_LiveviewTarget" xml:space="preserve">
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
     <value>LiveView target</value>
+    <comment>Name used for a LiveView source window that has no title.</comment>
   </data>
-  <data name="Code_MainWindow_Open" xml:space="preserve">
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
     <value>Open</value>
+    <comment>Title of the Open file dialog (verb).</comment>
   </data>
-  <data name="Code_MainWindow_OpenThisBoardAnyUnsavedChanges" xml:space="preserve">
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
     <value>Open this board? Any unsaved changes will be lost.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisDeckAsANew" xml:space="preserve">
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
     <value>Open this deck as a new board? Any unsaved changes will be lost.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisImportAnyUnsavedChanges" xml:space="preserve">
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
     <value>Open this import? Any unsaved changes will be lost.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisMicrosoftWhiteboardExportAs" xml:space="preserve">
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
     <value>Open this Microsoft Whiteboard export as a new board? Any unsaved changes will be lost.</value>
   </data>
-  <data name="Code_MainWindow_Pen" xml:space="preserve">
+  <data name="Toolbar_Pen" xml:space="preserve">
     <value>Pen</value>
+    <comment>Name of the pen tool, shown as a tooltip (noun).</comment>
   </data>
-  <data name="Code_MainWindow_RoundedRectangle" xml:space="preserve">
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
     <value>Rounded rectangle</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
-  <data name="Code_MainWindow_SaveBoard" xml:space="preserve">
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
     <value>Save board</value>
+    <comment>Title of the save file dialog.</comment>
   </data>
-  <data name="Code_MainWindow_SaveBoardAs" xml:space="preserve">
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
     <value>Save board as</value>
+    <comment>Title of the save file dialog.</comment>
   </data>
-  <data name="Code_MainWindow_Select" xml:space="preserve">
+  <data name="Toolbar_Select" xml:space="preserve">
     <value>Select</value>
+    <comment>Name and tooltip of the Select tool (verb used as a tool name).</comment>
   </data>
-  <data name="Code_MainWindow_SelectHoldOrTapAgainFor" xml:space="preserve">
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
     <value>Select. Hold, or tap again, for Lasso</value>
   </data>
-  <data name="Code_MainWindow_Size00" xml:space="preserve">
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
     <value>Size {0:0}</value>
+    <comment>Tooltip of a stroke size button. {0} is the stroke thickness, a number.</comment>
   </data>
-  <data name="Code_MainWindow_Slide0" xml:space="preserve">
+  <data name="Board_NewFrameTitle" xml:space="preserve">
     <value>Slide {0}</value>
+    <comment>Default title of a new frame (a slide drawn on the board). {0} is the frame number.</comment>
   </data>
-  <data name="Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWhileA" xml:space="preserve">
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
     <value>SQLBI Whiteboard closed unexpectedly while a board was open.&#10;&#10;Recover it? Choosing No discards it.</value>
+    <comment>Yes/No message shown at startup after a crash.</comment>
   </data>
-  <data name="Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWith0" xml:space="preserve">
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
     <value>SQLBI Whiteboard closed unexpectedly with {0} boards open. The most recent one can be recovered now, and the others are offered the next time you start.&#10;&#10;Recover it? Choosing No discards it.</value>
+    <comment>Yes/No message shown at startup after a crash. {0} is the number of boards that were open, always more than one.</comment>
   </data>
-  <data name="Code_MainWindow_Teaching" xml:space="preserve">
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
     <value>Teaching</value>
+    <comment>Name of the Teaching board mode, inserted as {0} in the Design button tooltip "Put the design tools away and go back to {0}".</comment>
   </data>
-  <data name="Code_MainWindow_TheSourceWindowCouldNotBe" xml:space="preserve">
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
     <value>The source window could not be identified uniquely. LiveView capture is still available.</value>
   </data>
-  <data name="Code_MainWindow_TheSourceWindowCouldNotBe_2" xml:space="preserve">
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
     <value>The source window could not be activated. It may have closed; reconnect LiveView to choose it again.</value>
   </data>
-  <data name="Code_MainWindow_ThereIsNothingOnTheBoard" xml:space="preserve">
+  <data name="Export_EmptyBoard" xml:space="preserve">
     <value>There is nothing on the board to export.</value>
   </data>
-  <data name="Code_MainWindow_TheseObjectsHaveNoCounterpartIn" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
     <value>These objects have no counterpart in SQLBI Whiteboard and were not imported:&#10;&#10;{0}</value>
+    <comment>{0} is a list of object types with their counts, one per line.</comment>
   </data>
-  <data name="Code_MainWindow_WhiteboardDocumentWboard" xml:space="preserve">
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
     <value>Whiteboard document|*.wboard</value>
+    <comment>File dialog filter: translate only the descriptions between the | separators, never the *.ext patterns.</comment>
   </data>
-  <data name="Code_MainWindow_WhiteboardWboardWimportPptxZipWhiteboard" xml:space="preserve">
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
     <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Whiteboard document|*.wboard|Whiteboard import|*.wimport|PowerPoint deck|*.pptx|Microsoft Whiteboard export|*.zip</value>
+    <comment>File dialog filter: translate only the descriptions between the | separators, never the *.ext patterns.</comment>
   </data>
-  <data name="Code_MainWindow_WindowsGraphicsCaptureIsNotSupported" xml:space="preserve">
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
     <value>Windows Graphics Capture is not supported on this computer.</value>
+    <comment>Windows Graphics Capture is the name of a Windows feature.</comment>
   </data>
-  <data name="Code_MarkdownContent_TheLocalDiagramRendererIsUnavailable" xml:space="preserve">
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
     <value>The local diagram renderer is unavailable. Check the WebView2 Runtime and restart Whiteboard.</value>
+    <comment>WebView2 Runtime is a Microsoft product name.</comment>
   </data>
-  <data name="Code_MarkdownContent_WhiteboardDrawsUpTo16Diagrams" xml:space="preserve">
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
     <value>Whiteboard draws up to 16 diagrams per Markdown container.</value>
   </data>
-  <data name="Code_MarkdownTextLayout_Image" xml:space="preserve">
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
     <value>[Image: </value>
+    <comment>Placeholder for an image in Markdown text; the image's alt text and a closing ] follow it. Keep the opening [ and the trailing space.</comment>
   </data>
-  <data name="Code_MarkdownTextLayout_RenderingMermaidDiagram" xml:space="preserve">
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
     <value>Rendering Mermaid diagram…</value>
   </data>
-  <data name="Code_MermaidDiagram_DiagramConfigurationDirectivesAreNotSupported" xml:space="preserve">
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
     <value>Diagram configuration directives are not supported.</value>
   </data>
-  <data name="Code_MermaidDiagram_EnterMermaidDiagramSourceInsideThis" xml:space="preserve">
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
     <value>Enter Mermaid diagram source inside this code block.</value>
   </data>
-  <data name="Code_MermaidDiagram_WhiteboardAcceptsUpTo12000" xml:space="preserve">
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
     <value>Whiteboard accepts up to 12,000 characters per diagram.</value>
   </data>
-  <data name="Code_MermaidRenderer_DiagramRenderingWasCancelled" xml:space="preserve">
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
     <value>Diagram rendering was cancelled.</value>
   </data>
-  <data name="Code_MermaidRenderer_MermaidCouldNotRenderThisDiagram" xml:space="preserve">
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
     <value>Mermaid could not render this diagram. Check its syntax.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheDiagramRendererHasClosed" xml:space="preserve">
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
     <value>The diagram renderer has closed.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheLocalDiagramFilesAreMissing" xml:space="preserve">
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
     <value>The local diagram files are missing or unreadable. Rebuild or reinstall Whiteboard.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheLocalDiagramRendererStoppedRestart" xml:space="preserve">
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
     <value>The local diagram renderer stopped. Restart Whiteboard to try again.</value>
   </data>
-  <data name="Code_MermaidRenderer_TooManyDiagramsAreWaitingRestart" xml:space="preserve">
+  <data name="Mermaid_QueueFull" xml:space="preserve">
     <value>Too many diagrams are waiting. Restart Whiteboard to try again.</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
     <value>{0} is not a Microsoft Whiteboard export.</value>
+    <comment>{0} is the file name.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_CustomObject0" xml:space="preserve">
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
     <value>Custom object&#10;{0}</value>
+    <comment>Text placed on the board for an object that cannot be imported. {0} is the object kind from Microsoft Whiteboard, on the second line.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_GroupItems" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
     <value>Group items</value>
+    <comment>Object type in the list of objects that were not imported.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_LoopComponent" xml:space="preserve">
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
     <value>Loop component</value>
+    <comment>Title of an imported Loop component. Loop is a Microsoft product name.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_LoopComponent0" xml:space="preserve">
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
     <value>[Loop component]({0})</value>
+    <comment>Markdown link; {0} is the component URL. Translate only the text inside [ ] and keep the [ ]( ) syntax. Loop is a Microsoft product name.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_TemplateItems" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
     <value>Template items</value>
+    <comment>Object type in the list of objects that were not imported.</comment>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_WorkItem" xml:space="preserve">
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
     <value>Work item</value>
+    <comment>Title of an imported work item card, a task in a tracking tool (noun).</comment>
   </data>
-  <data name="Code_NoDigitizerWindow_MouseDrawingIsOnSoThe" xml:space="preserve">
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
     <value>Mouse drawing is on, so the left button uses the tool selected on the toolbar. Hold Ctrl and drag to move or resize a container, and Ctrl with a double-click to fit one to the canvas. To pan, drag with the right or middle button, hold Space and drag, or press H for the Pan tool.</value>
   </data>
-  <data name="Code_NoDigitizerWindow_MouseDrawingIsTurnedOffSo" xml:space="preserve">
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
     <value>Mouse drawing is turned off, so a mouse pans, zooms, and moves containers, but does not draw. To pan, drag with the right or middle button, hold Space and drag, or press H for the Pan tool. Turn drawing on under Help &gt; Preferences &gt; Input.</value>
   </data>
-  <data name="Code_PdfDocumentWriter_0Of1" xml:space="preserve">
+  <data name="Export_PdfPageNumber" xml:space="preserve">
     <value>{0} of {1}</value>
+    <comment>Page number in the PDF footer. {0} is the page number, {1} is the page count.</comment>
   </data>
-  <data name="Code_PdfDocumentWriter_Board" xml:space="preserve">
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
     <value>Board</value>
+    <comment>PDF document title used when the board has no name (noun).</comment>
   </data>
-  <data name="Code_PowerPointDeck_ConnectingToPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
     <value>Connecting to PowerPoint</value>
   </data>
-  <data name="Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
     <value>Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.</value>
   </data>
-  <data name="Code_PowerPointDeck_OpeningTheDeck" xml:space="preserve">
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
     <value>Opening the deck</value>
   </data>
-  <data name="Code_PowerPointDeck_ReadingTheSlides" xml:space="preserve">
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
     <value>Reading the slides</value>
   </data>
-  <data name="Code_PowerPointDeck_StartingPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
     <value>Starting PowerPoint</value>
+    <comment>Progress status while PowerPoint is launched.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_0Hidden" xml:space="preserve">
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
     <value>{0} hidden</value>
+    <comment>One of the facts listed about the deck. {0} is the number of hidden slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_0PixelsWide" xml:space="preserve">
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
     <value>{0} pixels wide</value>
+    <comment>Option in the PNG resolution list. {0} is a width in pixels.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_ARowPerSection" xml:space="preserve">
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
     <value>A row per section</value>
+    <comment>Layout option for the imported slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Auto" xml:space="preserve">
+  <data name="PowerPointImport_Auto" xml:space="preserve">
     <value>Auto</value>
+    <comment>Option meaning chosen automatically (short adjective). Used for slide pictures and for the placement of connector ends.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Close" xml:space="preserve">
+  <data name="PowerPointImport_Close" xml:space="preserve">
     <value>Close</value>
+    <comment>Button that replaces Cancel after the deck could not be opened (verb).</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Done" xml:space="preserve">
+  <data name="PowerPointImport_Done" xml:space="preserve">
     <value>Done</value>
+    <comment>Button label shown when the import has finished.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_EverySlideInThisDeckIs" xml:space="preserve">
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
     <value>Every slide in this deck is hidden.</value>
   </data>
-  <data name="Code_PowerPointImportWindow_ExactlyAsPowerpointDrawsItAt" xml:space="preserve">
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
     <value>Exactly as PowerPoint draws it, at a fixed size</value>
+    <comment>Describes the PNG option for slide pictures.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Layout" xml:space="preserve">
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
     <value>Layout</value>
+    <comment>Name of the group of layout choices (noun). Translate it the same as PowerPointImport_LayoutLabel.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_OneColumn" xml:space="preserve">
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
     <value>One column</value>
+    <comment>Layout option for the imported slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_OneRow" xml:space="preserve">
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
     <value>One row</value>
+    <comment>Layout option for the imported slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Pictures" xml:space="preserve">
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
     <value>Pictures</value>
+    <comment>Name of the group of choices for how slides become pictures (noun). Translate it the same as PowerPointImport_PicturesLabel.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_PowerpointCouldNotOpenIt" xml:space="preserve">
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
     <value>PowerPoint could not open it.</value>
   </data>
-  <data name="Code_PowerPointImportWindow_SharpAtAnyZoomDrawnFrom" xml:space="preserve">
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
     <value>Sharp at any zoom, drawn from the deck's fonts</value>
+    <comment>Describes the SVG option for slide pictures.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Slide0Of1" xml:space="preserve">
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
     <value>Slide {0} of {1}</value>
+    <comment>{0} is the slide being imported, {1} is the number of slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_Slide1Of0" xml:space="preserve">
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
     <value>Slide 1 of {0}</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_SvgOrPngForASlide" xml:space="preserve">
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
     <value>SVG, or PNG for a slide whose fonts are missing</value>
+    <comment>Describes the Auto option for slide pictures.</comment>
   </data>
-  <data name="Code_PowerPointImportWindow_WhatWasOnTheClipboardBefore" xml:space="preserve">
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
     <value>What was on the clipboard before could not be put back.</value>
   </data>
-  <data name="Code_PropertyBar_0Fill" xml:space="preserve">
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
     <value>{0} fill</value>
+    <comment>Tooltip of a fill color swatch. {0} is a color name.</comment>
   </data>
-  <data name="Code_PropertyBar_A" xml:space="preserve">
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
     <value>A</value>
+    <comment>One letter shown on the text color button, standing for text. Use a single character.</comment>
   </data>
-  <data name="Code_PropertyBar_Arrow" xml:space="preserve">
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
     <value>Arrow</value>
+    <comment>Connector type option (noun).</comment>
   </data>
-  <data name="Code_PropertyBar_B" xml:space="preserve">
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
     <value>B</value>
+    <comment>One letter shown on the Bold button. Use the usual bold abbreviation in your language.</comment>
   </data>
-  <data name="Code_PropertyBar_Bold" xml:space="preserve">
+  <data name="PropertyBar_Bold" xml:space="preserve">
     <value>Bold</value>
+    <comment>Tooltip of the Bold button (text style).</comment>
   </data>
-  <data name="Code_PropertyBar_BringForward" xml:space="preserve">
+  <data name="PropertyBar_BringForward" xml:space="preserve">
     <value>Bring forward</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_BringToFront" xml:space="preserve">
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
     <value>Bring to front</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_Copy" xml:space="preserve">
+  <data name="PropertyBar_Copy" xml:space="preserve">
     <value>Copy</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_CurvedArrow" xml:space="preserve">
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
     <value>Curved arrow</value>
+    <comment>Connector type option (noun).</comment>
   </data>
-  <data name="Code_PropertyBar_Delete" xml:space="preserve">
+  <data name="PropertyBar_Delete" xml:space="preserve">
     <value>Delete</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_Duplicate" xml:space="preserve">
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
     <value>Duplicate</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_Fixed" xml:space="preserve">
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
     <value>Fixed</value>
+    <comment>Option for connector ends (adjective): each end stays where it was dropped. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Code_PropertyBar_Font" xml:space="preserve">
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
     <value>Font</value>
+    <comment>Tooltip of the font list (noun).</comment>
   </data>
-  <data name="Code_PropertyBar_I" xml:space="preserve">
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
     <value>I</value>
+    <comment>One letter shown on the Italic button. Use the usual italic abbreviation in your language.</comment>
   </data>
-  <data name="Code_PropertyBar_Italic" xml:space="preserve">
+  <data name="PropertyBar_Italic" xml:space="preserve">
     <value>Italic</value>
+    <comment>Tooltip of the Italic button (text style).</comment>
   </data>
-  <data name="Code_PropertyBar_KeepEachEndWhereItWas" xml:space="preserve">
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
     <value>Keep each end where it was dropped</value>
   </data>
-  <data name="Code_PropertyBar_Line" xml:space="preserve">
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
     <value>Line</value>
+    <comment>Connector type option (noun).</comment>
   </data>
-  <data name="Code_PropertyBar_More" xml:space="preserve">
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
     <value>More</value>
+    <comment>Tooltip of the button that opens more commands.</comment>
   </data>
-  <data name="Code_PropertyBar_MoveEachEndToTheSide" xml:space="preserve">
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
     <value>Move each end to the side facing the other</value>
   </data>
-  <data name="Code_PropertyBar_NoFill" xml:space="preserve">
+  <data name="PropertyBar_NoFill" xml:space="preserve">
     <value>No fill</value>
+    <comment>Tooltip of the swatch that removes the fill color.</comment>
   </data>
-  <data name="Code_PropertyBar_SendBackward" xml:space="preserve">
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
     <value>Send backward</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_SendToBack" xml:space="preserve">
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
     <value>Send to back</value>
+    <comment>Command in the More menu (verb).</comment>
   </data>
-  <data name="Code_PropertyBar_Size" xml:space="preserve">
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
     <value>Size</value>
+    <comment>Tooltip of the font size box (noun).</comment>
   </data>
-  <data name="Code_PropertyBar_Turn45Anticlockwise" xml:space="preserve">
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
     <value>Turn 45° anticlockwise</value>
   </data>
-  <data name="Code_PropertyBar_Turn45Clockwise" xml:space="preserve">
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
     <value>Turn 45° clockwise</value>
   </data>
-  <data name="Code_PropertyBar_TypeInTheShapeF2" xml:space="preserve">
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
     <value>Type in the shape</value>
   </data>
-  <data name="Code_PropertyBar_U" xml:space="preserve">
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
     <value>U</value>
+    <comment>One letter shown on the Underline button. Use the usual underline abbreviation in your language.</comment>
   </data>
-  <data name="Code_PropertyBar_Underline" xml:space="preserve">
+  <data name="PropertyBar_Underline" xml:space="preserve">
     <value>Underline</value>
+    <comment>Tooltip of the Underline button (text style).</comment>
   </data>
-  <data name="Code_SessionChrome_Freeze" xml:space="preserve">
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
     <value>Freeze</value>
+    <comment>Label of the LiveView freeze button while the feed is live (verb). Short: shown on a narrow button.</comment>
   </data>
-  <data name="Code_SessionChrome_FreezeTheSelectedLiveview" xml:space="preserve">
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
     <value>Freeze the selected LiveView</value>
   </data>
-  <data name="Code_SessionChrome_HideTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
     <value>Hide the frames and their titles</value>
   </data>
-  <data name="Code_SessionChrome_HideTheGridBehindTheBoard" xml:space="preserve">
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
     <value>Hide the grid behind the board</value>
   </data>
-  <data name="Code_SessionChrome_KeepTheseToolsOnAPalette" xml:space="preserve">
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
     <value>Keep these tools on a palette you can move</value>
   </data>
-  <data name="Code_SessionChrome_PutTheDesignToolsAwayAnd" xml:space="preserve">
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
     <value>Put the design tools away and go back to {0}</value>
+    <comment>{0} is the name of the mode to go back to, Teaching or Custom.</comment>
   </data>
-  <data name="Code_SessionChrome_PutTheseToolsBackOnThis" xml:space="preserve">
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
     <value>Put these tools back on this row</value>
   </data>
-  <data name="Code_SessionChrome_Resume" xml:space="preserve">
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
     <value>Resume</value>
+    <comment>Label of the LiveView freeze button while the feed is frozen (verb). Short: shown on a narrow button.</comment>
   </data>
-  <data name="Code_SessionChrome_ResumeTheSelectedLiveview" xml:space="preserve">
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
     <value>Resume the selected LiveView</value>
   </data>
-  <data name="Code_SessionChrome_ShowAFaintGridBehindThe" xml:space="preserve">
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
     <value>Show a faint grid behind the board</value>
   </data>
-  <data name="Code_SessionChrome_ShowTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
     <value>Show the frames and their titles</value>
   </data>
-  <data name="Code_SessionChrome_TurnOnTheDesignTools" xml:space="preserve">
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
     <value>Turn on the design tools</value>
   </data>
-  <data name="Code_SlideDeckLayout_0Slide1" xml:space="preserve">
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
     <value>{0}. Slide {1}</value>
+    <comment>Frame title for an imported slide that has no title. {0} and {1} are both the slide number.</comment>
   </data>
-  <data name="Code_SvgImageCodec_TheSvgHasNothingToDraw" xml:space="preserve">
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
     <value>The SVG has nothing to draw.</value>
   </data>
-  <data name="Code_TextLanguages_0Code" xml:space="preserve">
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
     <value>{0} Code</value>
+    <comment>Default title of a code snippet. {0} is a code language name.</comment>
   </data>
-  <data name="Code_TextLanguages_DaxCode" xml:space="preserve">
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
     <value>DAX Code</value>
+    <comment>Default title of a DAX snippet.</comment>
   </data>
-  <data name="Code_TextLanguages_DaxCodeOf0" xml:space="preserve">
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
     <value>DAX Code of {0}</value>
+    <comment>Default title of a DAX snippet. {0} is the name of the object the code defines.</comment>
   </data>
-  <data name="Code_TextLanguages_KqlCode" xml:space="preserve">
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
     <value>KQL Code</value>
+    <comment>Default title of a KQL snippet.</comment>
   </data>
-  <data name="Code_TextLanguages_KqlCodeOf0" xml:space="preserve">
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
     <value>KQL Code of {0}</value>
+    <comment>Default title of a KQL snippet. {0} is the name of the object the code defines.</comment>
   </data>
-  <data name="Code_TextLanguages_PlainText" xml:space="preserve">
+  <data name="TextContainer_PlainText" xml:space="preserve">
     <value>Plain text</value>
+    <comment>Snippet type in the snippet type list.</comment>
   </data>
-  <data name="Code_TextLanguages_Prompt" xml:space="preserve">
+  <data name="TextContainer_Prompt" xml:space="preserve">
     <value>Prompt</value>
+    <comment>Snippet type in the snippet type list (noun): text written as a prompt for an AI assistant. Also the default title of such a snippet.</comment>
   </data>
-  <data name="Code_TextLanguages_SqlCode" xml:space="preserve">
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
     <value>SQL Code</value>
+    <comment>Default title of a SQL snippet.</comment>
   </data>
-  <data name="Code_TextLanguages_SqlCodeOf0" xml:space="preserve">
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
     <value>SQL Code of {0}</value>
+    <comment>Default title of a SQL snippet. {0} is the name of the object the code defines.</comment>
   </data>
-  <data name="Code_UnsavedChangesWindow_0HasUnsavedChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
     <value>{0} has unsaved changes</value>
+    <comment>{0} is the board name.</comment>
   </data>
-  <data name="Code_UnsavedChangesWindow_GoBackToTheBoardAnd" xml:space="preserve">
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
     <value>Go back to the board and carry on.</value>
+    <comment>Description under the Cancel choice.</comment>
   </data>
-  <data name="Code_UnsavedChangesWindow_GoBackToTheBoardThe" xml:space="preserve">
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
     <value>Go back to the board. The only answer that keeps a LiveView feed connected.</value>
+    <comment>Description under the Cancel choice when a LiveView is connected.</comment>
   </data>
-  <data name="Code_UnsavedChangesWindow_WriteTheChangesTo0" xml:space="preserve">
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
     <value>Write the changes to {0}.</value>
+    <comment>Description under the Save choice. {0} is the board name.</comment>
   </data>
   <data name="Export_CannotSplitAreas" xml:space="preserve">
     <value>Nothing could be cut in {0}: the text there is smaller than asked.</value>
+    <comment>{0} is a list of areas, each like "area 2 at 80%".</comment>
   </data>
   <data name="Export_MoreScaledAreas" xml:space="preserve">
     <value>, and {0} more</value>
+    <comment>Appended to the list of areas. {0} is how many more areas. Keep the leading comma and space.</comment>
   </data>
   <data name="Export_OnePagePerArea" xml:space="preserve">
     <value>One page per area</value>
+    <comment>Option in the Pages list.</comment>
   </data>
   <data name="Export_OverviewPageFirst" xml:space="preserve">
     <value>Overview page first</value>
@@ -647,24 +782,31 @@
   </data>
   <data name="Export_PageCount_Other" xml:space="preserve">
     <value>{0} pages</value>
+    <comment>{0} is the number of pages.</comment>
   </data>
   <data name="Export_PageCount_One" xml:space="preserve">
     <value>{0} page</value>
+    <comment>{0} is the number of pages.</comment>
   </data>
   <data name="Export_RenderingPage" xml:space="preserve">
     <value>Rendering page {0} of {1}</value>
+    <comment>{0} is the page being rendered, {1} is the number of pages.</comment>
   </data>
   <data name="Export_RenderingSlide" xml:space="preserve">
     <value>Rendering slide {0} of {1}</value>
+    <comment>{0} is the slide being rendered, {1} is the number of slides.</comment>
   </data>
   <data name="Export_ScaledArea" xml:space="preserve">
     <value>area {0} at {1}%</value>
+    <comment>Item in a list inside a sentence, so it starts lowercase. {0} is the area number, {1} is the percentage the text was scaled to.</comment>
   </data>
   <data name="Export_SlideCount_Other" xml:space="preserve">
     <value>{0} slides</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Export_SlideCount_One" xml:space="preserve">
     <value>{0} slide</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Export_SmallestTextOnPage" xml:space="preserve">
     <value>Smallest text on a page</value>
@@ -674,135 +816,178 @@
   </data>
   <data name="Export_SummaryWithOverview" xml:space="preserve">
     <value>{0}, the first an overview</value>
+    <comment>{0} is a page or slide count, such as "5 slides"; the first of them is an overview of the board.</comment>
   </data>
   <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
     <value>Whole board on one page</value>
+    <comment>Option in the Pages list.</comment>
   </data>
   <data name="Import_HiddenSlideHint" xml:space="preserve">
     <value>{0} in this deck</value>
+    <comment>Shown beside Include hidden slides. {0} is a slide count, such as "3 slides".</comment>
   </data>
   <data name="Import_MissingFonts_Other" xml:space="preserve">
     <value>{0} slides use a picture because their fonts are not on this PC.</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Import_MissingFonts_One" xml:space="preserve">
     <value>{0} slide uses a picture because its fonts are not on this PC.</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Import_MissingVector_Other" xml:space="preserve">
     <value>{0} slides use a picture because PowerPoint did not provide their SVG.</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Import_MissingVector_One" xml:space="preserve">
     <value>{0} slide uses a picture because PowerPoint did not provide its SVG.</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Import_NoHiddenSlides" xml:space="preserve">
     <value>This deck has none</value>
+    <comment>Shown beside Include hidden slides when the deck has no hidden slides.</comment>
   </data>
   <data name="Import_SectionCount_Other" xml:space="preserve">
     <value>{0} sections</value>
+    <comment>{0} is the number of sections in the deck.</comment>
   </data>
   <data name="Import_SectionCount_One" xml:space="preserve">
     <value>{0} section</value>
+    <comment>{0} is the number of sections in the deck.</comment>
   </data>
   <data name="Import_SlideCount_Other" xml:space="preserve">
     <value>{0} slides</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="Import_SlideCount_One" xml:space="preserve">
     <value>{0} slide</value>
+    <comment>{0} is the number of slides.</comment>
   </data>
   <data name="InkColor_Magenta" xml:space="preserve">
     <value>Magenta</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Mint" xml:space="preserve">
     <value>Mint</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_NearBlack" xml:space="preserve">
     <value>Near-black</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Orange" xml:space="preserve">
     <value>Orange</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Pink" xml:space="preserve">
     <value>Pink</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Sky" xml:space="preserve">
     <value>Sky</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Teal" xml:space="preserve">
     <value>Teal</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Vermillion" xml:space="preserve">
     <value>Vermillion</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="InkColor_Yellow" xml:space="preserve">
     <value>Yellow</value>
+    <comment>Name of an ink color in the palette.</comment>
   </data>
   <data name="Mermaid_MissingRuntime" xml:space="preserve">
     <value>Mermaid diagrams need the Microsoft Edge WebView2 Runtime, which is not installed on this PC. Install it and restart Whiteboard. The FAQ at whiteboard.sqlbi.com links to the download.</value>
+    <comment>WebView2 Runtime is a Microsoft product name.</comment>
   </data>
   <data name="MicrosoftImport_App" xml:space="preserve">
     <value>App</value>
+    <comment>Title of an imported app object that has no title of its own (noun, short for application).</comment>
   </data>
   <data name="MicrosoftImport_Comment" xml:space="preserve">
     <value>Comment</value>
+    <comment>Title of an imported comment note (noun).</comment>
   </data>
   <data name="MicrosoftImport_Link" xml:space="preserve">
     <value>Link</value>
+    <comment>Title of an imported link card (noun).</comment>
   </data>
   <data name="MicrosoftImport_List" xml:space="preserve">
     <value>List</value>
+    <comment>Title of an imported list card (noun).</comment>
   </data>
   <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
     <value>AppIframeHost</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
     <value>{0}: {1}</value>
+    <comment>Line in the list of objects that were not imported. {0} is the object type, {1} is how many were skipped.</comment>
   </data>
   <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
     <value>CustomElement</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
     <value>Frame</value>
+    <comment>Object type in the list of objects that were not imported (noun).</comment>
   </data>
   <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
     <value>GroupFluidObject</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
     <value>HostedFluidObject</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
     <value>LoopObject</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
     <value>Reactions</value>
+    <comment>Object type in the list of objects that were not imported (noun).</comment>
   </data>
   <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
     <value>Table</value>
+    <comment>Object type in the list of objects that were not imported (noun).</comment>
   </data>
   <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
     <value>LegacyTemplate</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="MicrosoftImport_SkippedType" xml:space="preserve">
     <value>{0}</value>
+    <comment>Object type in the list of objects that were not imported. {0} is an internal type name from Microsoft Whiteboard that has no translation.</comment>
   </data>
   <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
     <value>Unknown</value>
+    <comment>Object type in the list of objects that were not imported (noun).</comment>
   </data>
   <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
     <value>WorkItem</value>
+    <comment>Object type in the list of objects that were not imported. The English text is the internal Microsoft Whiteboard type name; a descriptive translation is fine.</comment>
   </data>
   <data name="PropertyBar_TextColor" xml:space="preserve">
     <value>{0} text</value>
+    <comment>Tooltip of a text color swatch. {0} is a color name.</comment>
   </data>
   <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
     <value>Keep the tool</value>
+    <comment>Option of the "After inserting an object" setting in Preferences.</comment>
   </data>
   <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
     <value>Return to Select</value>
+    <comment>Option of the "After inserting an object" setting in Preferences.</comment>
   </data>
   <data name="Settings_AfterInsert_Description" xml:space="preserve">
     <value>Keep the tool leaves the shape, connector, or text tool active, so the next drag draws another of the same thing. Return to Select hands Select back as soon as one object has been drawn, with that object selected, so the next drag moves it rather than starting another.</value>
   </data>
   <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
     <value>insert&#10;shape&#10;connector&#10;text&#10;tool&#10;sticky&#10;select&#10;after</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_AfterInsert_Summary" xml:space="preserve">
     <value>Whether the Insert tool stays for the next drag</value>
@@ -812,66 +997,84 @@
   </data>
   <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
     <value>Only objects fully inside</value>
+    <comment>Option of the "Area selects" setting in Preferences.</comment>
   </data>
   <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
     <value>Objects partly inside</value>
+    <comment>Option of the "Area selects" setting in Preferences.</comment>
   </data>
   <data name="Settings_AreaSelection_Description" xml:space="preserve">
     <value>Objects partly inside selects anything the area touches, so a quick sweep picks up a whole diagram. Only objects fully inside selects a stroke or an object only when all of it is inside, so you can pick one thing out from among others.</value>
   </data>
   <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
     <value>select&#10;selection&#10;area&#10;rubber&#10;band&#10;lasso&#10;marquee&#10;inside&#10;partly&#10;fully</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_AreaSelection_Summary" xml:space="preserve">
     <value>Whether an object has to be wholly inside the area</value>
   </data>
   <data name="Settings_AreaSelection_Title" xml:space="preserve">
     <value>Area selects</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_Boolean_Off" xml:space="preserve">
     <value>Off</value>
+    <comment>Option of an on/off setting in Preferences.</comment>
   </data>
   <data name="Settings_Boolean_On" xml:space="preserve">
     <value>On</value>
+    <comment>Option of an on/off setting in Preferences.</comment>
   </data>
   <data name="Settings_Category_Board" xml:space="preserve">
     <value>Board</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_General" xml:space="preserve">
     <value>General</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Import" xml:space="preserve">
     <value>Import</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Input" xml:space="preserve">
     <value>Input</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Laser" xml:space="preserve">
     <value>Laser pointer</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_LiveView" xml:space="preserve">
     <value>Live View</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Mode" xml:space="preserve">
     <value>Mode</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Selection" xml:space="preserve">
     <value>Selection</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Startup" xml:space="preserve">
     <value>Startup</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Toolbar" xml:space="preserve">
     <value>Toolbar</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_Category_Updates" xml:space="preserve">
     <value>Updates</value>
+    <comment>Category heading in the Preferences window.</comment>
   </data>
   <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
     <value>Once a day the application asks GitHub whether a newer released build exists. It does not send a machine identifier. Microsoft Store installs are updated by the Store and never make this request.</value>
   </data>
   <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
     <value>update&#10;version&#10;github&#10;download&#10;release</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
     <value>Ask GitHub once a day whether a newer build exists</value>
@@ -881,6 +1084,7 @@
   </data>
   <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
     <value>depth&#10;forward&#10;backward&#10;duplicate&#10;order&#10;z-order&#10;custom</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
     <value>Bring forward, Send backward, and Duplicate</value>
@@ -890,18 +1094,21 @@
   </data>
   <data name="Settings_DesignTools_Keywords" xml:space="preserve">
     <value>insert&#10;shape&#10;connector&#10;text&#10;palette&#10;rotation&#10;handle&#10;custom</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_DesignTools_Summary" xml:space="preserve">
     <value>Insert tab and palette, shape, connector, and text tools</value>
   </data>
   <data name="Settings_DesignTools_Title" xml:space="preserve">
     <value>Design tools</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
     <value>After 20 seconds without pen, touch, mouse, or keyboard input in Whiteboard, fill the monitor without taking focus. Using another app does not restart the countdown. F11 and Escape leave full screen as usual and restart the 20 seconds.</value>
   </data>
   <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
     <value>fullscreen&#10;full screen&#10;automatic&#10;idle&#10;inactivity&#10;20 seconds&#10;background&#10;focus&#10;f11</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
     <value>Fill the monitor after 20 seconds without input</value>
@@ -911,18 +1118,22 @@
   </data>
   <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
     <value>Ignore</value>
+    <comment>Option of the "Extend to touching" setting in Preferences.</comment>
   </data>
   <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
     <value>Recursive</value>
+    <comment>Option of the "Extend to touching" setting in Preferences.</comment>
   </data>
   <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
     <value>Single</value>
+    <comment>Option of the "Extend to touching" setting in Preferences.</comment>
   </data>
   <data name="Settings_ExtendSelection_Description" xml:space="preserve">
     <value>Ignore keeps the selection the area made. Single also adds what touches the selection once, so a label beside a picture is included. Recursive repeats until nothing more is added, so one stroke selects the whole connected diagram.</value>
   </data>
   <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
     <value>select&#10;selection&#10;extend&#10;touching&#10;grow&#10;recursive&#10;connected&#10;neighbour&#10;neighbor</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
     <value>Whether the selection grows to what it touches</value>
@@ -932,90 +1143,109 @@
   </data>
   <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
     <value>selection&#10;stroke&#10;lasso&#10;area&#10;extend&#10;touching&#10;custom</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
     <value>Tap-selecting strokes, the lasso, two Selection settings</value>
   </data>
   <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
     <value>Extended selection</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
     <value>Off</value>
+    <comment>Option of the "Finger drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
     <value>On</value>
+    <comment>Option of the "Finger drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
     <value>When no pen is detected</value>
+    <comment>Option of the "Finger drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_FingerMode_Description" xml:space="preserve">
     <value>Off keeps one finger for panning the board. On makes one finger draw with the current tool and puts Eraser and Pan on the toolbar. When no pen is detected draws only on a machine where Windows reports no pen.</value>
   </data>
   <data name="Settings_FingerMode_Keywords" xml:space="preserve">
     <value>finger&#10;touch&#10;pen&#10;draw&#10;tablet&#10;stylus&#10;digitizer</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_FingerMode_Summary" xml:space="preserve">
     <value>Whether one finger draws or pans</value>
   </data>
   <data name="Settings_FingerMode_Title" xml:space="preserve">
     <value>Finger drawing</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
     <value>Dots</value>
+    <comment>Option of the "Background grid" setting in Preferences.</comment>
   </data>
   <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
     <value>Lines</value>
+    <comment>Option of the "Background grid" setting in Preferences.</comment>
   </data>
   <data name="Settings_Grid_Choice_Off" xml:space="preserve">
     <value>Off</value>
+    <comment>Option of the "Background grid" setting in Preferences.</comment>
   </data>
   <data name="Settings_Grid_Description" xml:space="preserve">
     <value>Lines or Dots draw a faint grid under everything on screen, and never in an export, a preview, or the Explorer thumbnail.</value>
   </data>
   <data name="Settings_Grid_Keywords" xml:space="preserve">
     <value>grid&#10;lines&#10;dots&#10;background&#10;board&#10;zoom&#10;graph paper&#10;squared</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_Grid_Summary" xml:space="preserve">
     <value>A faint grid of lines or dots behind the board</value>
   </data>
   <data name="Settings_Grid_Title" xml:space="preserve">
     <value>Background grid</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
     <value>Pixels at 100% zoom. Applies to the next .wimport file, without rearranging existing containers. The default is 32 px.</value>
   </data>
   <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
     <value>import&#10;wimport&#10;horizontal&#10;spacing&#10;gap&#10;pixels&#10;layout</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
     <value>Space between imported containers in a row</value>
   </data>
   <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
     <value>Horizontal spacing</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
     <value>px</value>
+    <comment>Unit abbreviation for pixels.</comment>
   </data>
   <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
     <value>Pixels at 100% zoom, measured below the tallest item in the previous row. Applies to explicit line breaks and automatic wrapping in the next .wimport file. The default is 32 px.</value>
   </data>
   <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
     <value>import&#10;wimport&#10;vertical&#10;spacing&#10;gap&#10;pixels&#10;row&#10;line&#10;layout</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
     <value>Space between imported rows</value>
   </data>
   <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
     <value>Vertical spacing</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
     <value>px</value>
+    <comment>Unit abbreviation for pixels.</comment>
   </data>
   <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
     <value>Off, shapes, connectors, and text come from the Insert tab in the tab strip, and holding the Select button switches what a drag on empty canvas draws. On, the floating toolbar gains an Insert button beside Select whose flyout offers the same things, and a chevron on Select offering Rectangle and Lasso.</value>
   </data>
   <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
     <value>insert&#10;shape&#10;toolbar&#10;lasso&#10;select&#10;chevron&#10;flyout&#10;button</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
     <value>An Insert button and a Lasso chevron on a wider toolbar</value>
@@ -1028,81 +1258,99 @@
   </data>
   <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
     <value>insert&#10;palette&#10;shape&#10;connector&#10;text&#10;pin&#10;float&#10;move&#10;drag</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_InsertPalette_Summary" xml:space="preserve">
     <value>A movable palette with the shapes, connectors, and Text</value>
   </data>
   <data name="Settings_InsertPalette_Title" xml:space="preserve">
     <value>Insert palette</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
     <value>laser&#10;fade&#10;decay&#10;trail</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
     <value>How long the trail takes to disappear after the hold</value>
   </data>
   <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
     <value>Fade duration</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
     <value>s</value>
+    <comment>Unit abbreviation for seconds.</comment>
   </data>
   <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
     <value>Each stroke separately</value>
+    <comment>Option of the "Hold" setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
     <value>Shared across strokes</value>
+    <comment>Option of the "Hold" setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
     <value>Whether a new stroke keeps the previous trail alive or starts its own timer.</value>
   </data>
   <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
     <value>laser&#10;hold&#10;shared&#10;stroke</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
     <value>Whether a new stroke keeps the previous trail alive</value>
   </data>
   <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
     <value>Hold</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
     <value>laser&#10;decay&#10;hold&#10;trail&#10;duration</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
     <value>How long the laser stays fully visible after you lift</value>
   </data>
   <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
     <value>Trail duration</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
     <value>s</value>
+    <comment>Unit abbreviation for seconds.</comment>
   </data>
   <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
     <value>Bold</value>
+    <comment>Option of the "Trail weight" setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
     <value>Light</value>
+    <comment>Option of the "Trail weight" setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
     <value>Medium</value>
+    <comment>Option of the "Trail weight" setting in Preferences.</comment>
   </data>
   <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
     <value>A pen reports little pressure on a quick tap. Each option shows that tap above a firm stroke. The options thin the light tap by different amounts and leave the firm stroke unchanged.</value>
   </data>
   <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
     <value>laser&#10;weight&#10;thickness&#10;width&#10;pressure&#10;trail</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
     <value>How much a light touch is thinned out</value>
   </data>
   <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
     <value>Trail weight</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
     <value>In Whiteboard, goes to the source window of the selected LiveView, or of the last one visited. From any other application or virtual desktop, returns to Whiteboard and resumes that LiveView. Another application that uses the same keys does not receive them while a LiveView shows a window.</value>
   </data>
   <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
     <value>liveview&#10;live view&#10;shortcut&#10;hotkey&#10;keyboard&#10;keys&#10;switch&#10;source&#10;window&#10;return&#10;virtual desktop&#10;ctrl&#10;alt</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
     <value>Switch between Whiteboard and a LiveView's window</value>
@@ -1112,51 +1360,62 @@
   </data>
   <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
     <value>Custom</value>
+    <comment>Option of the "Mode" setting in Preferences.</comment>
   </data>
   <data name="Settings_Mode_Choice_Design" xml:space="preserve">
     <value>Design</value>
+    <comment>Option of the "Mode" setting in Preferences.</comment>
   </data>
   <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
     <value>Teaching</value>
+    <comment>Option of the "Mode" setting in Preferences.</comment>
   </data>
   <data name="Settings_Mode_Description" xml:space="preserve">
     <value>Design offers every tool. Teaching keeps the annotation tools and the lasso, and hides the rest. Custom uses the groups below.</value>
   </data>
   <data name="Settings_Mode_Keywords" xml:space="preserve">
     <value>mode&#10;teaching&#10;design&#10;custom&#10;simple&#10;hide&#10;tools&#10;insert</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_Mode_Summary" xml:space="preserve">
     <value>Which of the design controls the board offers</value>
   </data>
   <data name="Settings_Mode_Title" xml:space="preserve">
     <value>Mode</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
     <value>Off</value>
+    <comment>Option of the "Mouse drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
     <value>On</value>
+    <comment>Option of the "Mouse drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
     <value>When there is no pen or touchscreen</value>
+    <comment>Option of the "Mouse drawing" setting in Preferences.</comment>
   </data>
   <data name="Settings_MouseMode_Description" xml:space="preserve">
     <value>Off keeps the left button for moving and resizing containers. On makes it draw with the current tool and puts Eraser and Pan on the toolbar; Ctrl and the left button then move a container. When there is no pen or touchscreen draws only on a machine where Windows reports neither.</value>
   </data>
   <data name="Settings_MouseMode_Keywords" xml:space="preserve">
     <value>mouse&#10;draw&#10;drawing&#10;pointer&#10;no pen&#10;digitizer&#10;left button&#10;ctrl</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_MouseMode_Summary" xml:space="preserve">
     <value>What the left mouse button does</value>
   </data>
   <data name="Settings_MouseMode_Title" xml:space="preserve">
     <value>Mouse drawing</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
     <value>Stops capture while another application is in the foreground and keeps the last frame visible. LiveViews you paused manually stay paused. Whiteboard dialogs do not count as switching applications.</value>
   </data>
   <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
     <value>liveview&#10;live view&#10;capture&#10;pause&#10;resume&#10;focus&#10;background&#10;GPU</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
     <value>Resume previously active LiveViews when you return</value>
@@ -1166,21 +1425,25 @@
   </data>
   <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
     <value>Laser</value>
+    <comment>Option of the "Pen button" setting in Preferences.</comment>
   </data>
   <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
     <value>Straight line</value>
+    <comment>Option of the "Pen button" setting in Preferences.</comment>
   </data>
   <data name="Settings_PenButton_Description" xml:space="preserve">
     <value>Hold the barrel button for Laser, or hold it before starting a stroke for Straight line. Releasing it ends the action; pressing it mid-stroke does not start Straight line. The reverse end and upper button always erase.</value>
   </data>
   <data name="Settings_PenButton_Keywords" xml:space="preserve">
     <value>pen&#10;barrel&#10;button&#10;laser&#10;straight&#10;line&#10;shift&#10;stylus&#10;eraser&#10;wacom&#10;cintiq</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_PenButton_Summary" xml:space="preserve">
     <value>What holding the barrel button does</value>
   </data>
   <data name="Settings_PenButton_Title" xml:space="preserve">
     <value>Pen button</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
     <value>Clear the search</value>
@@ -1190,42 +1453,53 @@
   </data>
   <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
     <value>{0} (not connected)</value>
+    <comment>Option in the Open on list. {0} is the name of a monitor that is not connected now.</comment>
   </data>
   <data name="Settings_PreferencesWindow_More" xml:space="preserve">
     <value>More about {0}</value>
+    <comment>Tooltip of the button that expands a setting's description. {0} is the setting name.</comment>
   </data>
   <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
     <value>Move down</value>
+    <comment>Button that moves the selected format down in the list (verb).</comment>
   </data>
   <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
     <value>Move up</value>
+    <comment>Button that moves the selected format up in the list (verb).</comment>
   </data>
   <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
     <value>Primary monitor</value>
+    <comment>Option in the Open on list.</comment>
   </data>
   <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
     <value>Search settings</value>
+    <comment>Placeholder text in the search box (verb phrase: search the settings).</comment>
   </data>
   <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
     <value>Preferences</value>
+    <comment>Title of the Preferences window.</comment>
   </data>
   <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
     <value>Wacom / Cintiq if present</value>
+    <comment>Option in the Open on list. Wacom and Cintiq are product names.</comment>
   </data>
   <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
     <value>property&#10;bar&#10;color&#10;thickness&#10;fill&#10;font&#10;menu&#10;custom</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_PropertyBar_Summary" xml:space="preserve">
     <value>The bar above a selection: color, thickness, fill, and font</value>
   </data>
   <data name="Settings_PropertyBar_Title" xml:space="preserve">
     <value>Property bar</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
     <value>Come back to the board that was open the last time the application closed, at the zoom and position you left it; off, every start gives you a blank board. A LiveView container returns as its last frame and needs Reconnect.</value>
   </data>
   <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
     <value>session&#10;restore&#10;reopen&#10;autosave&#10;recover&#10;crash&#10;startup&#10;last</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
     <value>Come back to whatever was open when you last closed</value>
@@ -1235,15 +1509,18 @@
   </data>
   <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
     <value>Off</value>
+    <comment>Option of the "Always show the Eraser" setting in Preferences.</comment>
   </data>
   <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
     <value>On</value>
+    <comment>Option of the "Always show the Eraser" setting in Preferences.</comment>
   </data>
   <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
     <value>Off, the Eraser is on the toolbar only when finger or mouse drawing puts it there, because the pen's reverse end already erases. On, it stays there for the pen too, which is the only way to reach the Eraser with a pen that has no reverse end. It joins the row of tools in the compact layouts and sits under the palette in Dual palette. Pan is not affected, and stays on the toolbar only when something else puts it there.</value>
   </data>
   <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
     <value>eraser&#10;toolbar&#10;button&#10;pen&#10;rubber&#10;erase&#10;no eraser</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
     <value>Keep it on the toolbar for a pen without one</value>
@@ -1256,6 +1533,7 @@
   </data>
   <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
     <value>snippet&#10;language&#10;dax&#10;sql&#10;kql&#10;paste&#10;format&#10;text&#10;order</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
     <value>Which format pasted text is tried as first</value>
@@ -1268,6 +1546,7 @@
   </data>
   <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
     <value>fullscreen&#10;full screen&#10;f11&#10;maximize</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
     <value>Fill the monitor and hide the chrome at launch</value>
@@ -1277,18 +1556,21 @@
   </data>
   <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
     <value>monitor&#10;display&#10;cintiq&#10;wacom&#10;screen</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
     <value>Which display the window uses at launch</value>
   </data>
   <data name="Settings_StartupMonitor_Title" xml:space="preserve">
     <value>Open on</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
     <value>With Mouse drawing off, choosing a tool from the toolbar with the mouse offers to turn it on. Asked once a session, and not again once the offer has been declined for good.</value>
   </data>
   <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
     <value>mouse&#10;offer&#10;prompt&#10;dialog&#10;toolbar&#10;suggest&#10;ask</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
     <value>Ask once a session while mouse drawing is off</value>
@@ -1298,69 +1580,85 @@
   </data>
   <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
     <value>Chevron on the Pen button</value>
+    <comment>Option of the "Layout" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
     <value>Dual palette</value>
+    <comment>Option of the "Layout" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
     <value>Icons beside the size chips</value>
+    <comment>Option of the "Layout" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
     <value>Dual palette keeps both tools’ colors and sizes visible. The other layouts use a compact bar and a single-tool panel.</value>
   </data>
   <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
     <value>toolbar&#10;layout&#10;calligraphy&#10;palette&#10;chevron</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
     <value>How the colors and sizes are arranged</value>
   </data>
   <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
     <value>Layout</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
     <value>Bottom center</value>
+    <comment>Option of the "Position" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
     <value>Bottom left</value>
+    <comment>Option of the "Position" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
     <value>Bottom right</value>
+    <comment>Option of the "Position" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
     <value>Top left</value>
+    <comment>Option of the "Position" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
     <value>Top right</value>
+    <comment>Option of the "Position" setting in Preferences.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
     <value>Top right keeps the toolbar under a typical presenter picture-in-picture during recording.</value>
   </data>
   <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
     <value>toolbar&#10;position&#10;placement&#10;pip</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
     <value>Which corner the toolbar sits in</value>
   </data>
   <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
     <value>Position</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
     <value>Automatic (system language)</value>
+    <comment>Option of the "Interface language" setting in Preferences.</comment>
   </data>
   <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
     <value>language&#10;locale&#10;russian&#10;english&#10;restart&#10;translation</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_UiLanguage_Summary" xml:space="preserve">
     <value>The new language takes effect after restarting Whiteboard</value>
   </data>
   <data name="Settings_UiLanguage_Title" xml:space="preserve">
     <value>Interface language</value>
+    <comment>Name of a setting in Preferences.</comment>
   </data>
   <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
     <value>Say so at startup when Windows reports neither a pen tablet nor a touchscreen, and say what Mouse drawing gives you in place of a pen. Turn it off if the notice appears on a machine that does have one.</value>
   </data>
   <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
     <value>pen&#10;touch&#10;touchscreen&#10;digitizer&#10;tablet&#10;mouse&#10;warning&#10;notice&#10;startup</value>
+    <comment>Search terms for this setting in Preferences, one per line; they are matched, not displayed. Translate them and add common synonyms in your language.</comment>
   </data>
   <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
     <value>Say so at startup when Windows reports no digitizer</value>
@@ -1370,563 +1668,708 @@
   </data>
   <data name="Shape_Diamond" xml:space="preserve">
     <value>Diamond</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
   <data name="Shape_Ellipse" xml:space="preserve">
     <value>Ellipse</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
   <data name="Shape_Parallelogram" xml:space="preserve">
     <value>Parallelogram</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
   <data name="Shape_Pentagon" xml:space="preserve">
     <value>Pentagon</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
   <data name="Shape_Rectangle" xml:space="preserve">
     <value>Rectangle</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
   <data name="Shape_Stadium" xml:space="preserve">
     <value>Stadium</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun): a pill shape, a rectangle with round ends.</comment>
   </data>
   <data name="Shape_Triangle" xml:space="preserve">
     <value>Triangle</value>
+    <comment>Name of a shape, shown as a tooltip on the Insert tools (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_AreasAreCutUntilTheirTextReads" xml:space="preserve">
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
     <value>Areas are cut until their text reads at this size. One that cannot be cut is shrunk and marked.</value>
   </data>
-  <data name="Xaml_ExportWindow_Cancel" xml:space="preserve">
+  <data name="Export_Cancel" xml:space="preserve">
     <value>Cancel</value>
+    <comment>Button (verb).</comment>
   </data>
-  <data name="Xaml_ExportWindow_CutUntilTextReadsThisLargeElse" xml:space="preserve">
+  <data name="Export_SmallestTextHint" xml:space="preserve">
     <value>Cut until text reads this large; else shrunk and marked.</value>
   </data>
-  <data name="Xaml_ExportWindow_EditableImagesAndTextAsObjectsInk" xml:space="preserve">
+  <data name="Export_EditableHint" xml:space="preserve">
     <value>Editable: images and text as objects, ink on top.</value>
   </data>
-  <data name="Xaml_ExportWindow_EmptySpaceThisWideAtZoom1" xml:space="preserve">
+  <data name="Export_GapHint" xml:space="preserve">
     <value>Empty space this wide, at zoom 1, splits areas.</value>
+    <comment>Zoom 1 means 100% zoom.</comment>
   </data>
-  <data name="Xaml_ExportWindow_EmptySpaceThisWideInScreenPixels" xml:space="preserve">
+  <data name="Export_GapTooltip" xml:space="preserve">
     <value>Empty space this wide, in screen pixels at zoom 1, separates two areas.</value>
+    <comment>Zoom 1 means 100% zoom.</comment>
   </data>
-  <data name="Xaml_ExportWindow_Export" xml:space="preserve">
+  <data name="Export_Title" xml:space="preserve">
     <value>Export</value>
+    <comment>Title of the Export window.</comment>
   </data>
-  <data name="Xaml_ExportWindow_Export_02e95a1b" xml:space="preserve">
+  <data name="Export_ExportButton" xml:space="preserve">
     <value>Export…</value>
+    <comment>Button that opens the save dialog (verb); the ellipsis means a dialog follows.</comment>
   </data>
-  <data name="Xaml_ExportWindow_FooterBoardNameDatePage" xml:space="preserve">
+  <data name="Export_FooterOption" xml:space="preserve">
     <value>Footer: board name, date, page</value>
+    <comment>Option label for a PDF footer with the board name, the date, and the page number.</comment>
   </data>
-  <data name="Xaml_ExportWindow_Format" xml:space="preserve">
+  <data name="Export_FormatLabel" xml:space="preserve">
     <value>Format</value>
+    <comment>Label of the choice between PowerPoint and PDF (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_GapBetweenAreas" xml:space="preserve">
+  <data name="Export_GapLabel" xml:space="preserve">
     <value>Gap between areas</value>
   </data>
-  <data name="Xaml_ExportWindow_Order" xml:space="preserve">
+  <data name="Export_OrderLabel" xml:space="preserve">
     <value>Order</value>
+    <comment>Label of the list that sets the order of areas (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_OverviewSlideFirst" xml:space="preserve">
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
     <value>Overview slide first</value>
+    <comment>Initial text of the overview option, replaced at run time by Export_OverviewSlideFirst or Export_OverviewPageFirst. Translate it the same as Export_OverviewSlideFirst.</comment>
   </data>
-  <data name="Xaml_ExportWindow_PageContent" xml:space="preserve">
+  <data name="Export_PageContentLabel" xml:space="preserve">
     <value>Page content</value>
+    <comment>Label of the page content list (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_PageSize" xml:space="preserve">
+  <data name="Export_PageSizeLabel" xml:space="preserve">
     <value>Page size</value>
+    <comment>Label of the page size list (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_PictureIsExactEditablePutsImagesAnd" xml:space="preserve">
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
     <value>Picture is exact. Editable puts images and text containers on the slide as objects, with the ink as one picture over them.</value>
   </data>
-  <data name="Xaml_ExportWindow_PictureIsExactVectorDrawsTheInk" xml:space="preserve">
+  <data name="Export_PageContentTooltip" xml:space="preserve">
     <value>Picture is exact. Vector draws the ink as paths and the text as selectable text, sharp at any zoom.</value>
   </data>
-  <data name="Xaml_ExportWindow_PreparingThePreview" xml:space="preserve">
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
     <value>Preparing the preview</value>
   </data>
-  <data name="Xaml_ExportWindow_SlideContent" xml:space="preserve">
+  <data name="Export_SlideContentLabel" xml:space="preserve">
     <value>Slide content</value>
+    <comment>Label of the slide content list (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_SlideSize" xml:space="preserve">
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
     <value>Slide size</value>
+    <comment>Label of the slide size list (noun).</comment>
   </data>
-  <data name="Xaml_ExportWindow_Slides" xml:space="preserve">
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
     <value>Slides</value>
+    <comment>Initial text of the label that Export_SlidesLabel or Export_PagesLabel replaces at run time (noun). Translate it the same as Export_SlidesLabel.</comment>
   </data>
-  <data name="Xaml_ExportWindow_SmallestTextOnASlide" xml:space="preserve">
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
     <value>Smallest text on a slide</value>
+    <comment>Initial text of the label that Export_SmallestTextOnSlide or Export_SmallestTextOnPage replaces at run time. Translate it the same as Export_SmallestTextOnSlide.</comment>
   </data>
-  <data name="Xaml_ExportWindow_TextContainersInTheNotes" xml:space="preserve">
+  <data name="Export_NotesOption" xml:space="preserve">
     <value>Text containers in the notes</value>
+    <comment>Option label: text containers are copied into the slide notes.</comment>
   </data>
-  <data name="Xaml_ExportWindow_VectorInkAsPathsTextSelectableSharp" xml:space="preserve">
+  <data name="Export_VectorHint" xml:space="preserve">
     <value>Vector: ink as paths, text selectable, sharp at any zoom.</value>
   </data>
-  <data name="Xaml_FormattingRequestWindow_Close" xml:space="preserve">
+  <data name="FormattingRequest_Close" xml:space="preserve">
     <value>Close</value>
+    <comment>Button that closes the window (verb).</comment>
   </data>
-  <data name="Xaml_FormattingRequestWindow_VoteOnGitHub" xml:space="preserve">
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
     <value>Vote on GitHub</value>
+    <comment>Link that opens the GitHub issue in a browser.</comment>
   </data>
-  <data name="Xaml_FormattingRequestWindow_WindowsCouldNotOpenABrowserCopy" xml:space="preserve">
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
     <value>Windows could not open a browser. Copy the address instead:</value>
+    <comment>The web address follows on the next line.</comment>
   </data>
-  <data name="Xaml_FrameTitleWindow_Cancel" xml:space="preserve">
+  <data name="FrameTitle_Cancel" xml:space="preserve">
     <value>Cancel</value>
+    <comment>Button (verb).</comment>
   </data>
-  <data name="Xaml_FrameTitleWindow_FrameTitle" xml:space="preserve">
+  <data name="FrameTitle_Title" xml:space="preserve">
     <value>Frame title</value>
+    <comment>Window title. A frame is a slide drawn on the board.</comment>
   </data>
-  <data name="Xaml_FrameTitleWindow_OK" xml:space="preserve">
+  <data name="FrameTitle_OK" xml:space="preserve">
     <value>OK</value>
+    <comment>Button.</comment>
   </data>
-  <data name="Xaml_FrameTitleWindow_TheSlideSTitleOnItsTab" xml:space="preserve">
+  <data name="FrameTitle_Hint" xml:space="preserve">
     <value>The slide's title, on its tab and on the exported slide.</value>
   </data>
-  <data name="Xaml_MainWindow_BoardCanvas" xml:space="preserve">
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
     <value>Board canvas</value>
+    <comment>Accessible name of the drawing area, read by screen readers.</comment>
   </data>
-  <data name="Xaml_MainWindow_Calligraphy" xml:space="preserve">
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
     <value>Calligraphy</value>
+    <comment>Tooltip of the calligraphy pen button (noun).</comment>
   </data>
-  <data name="Xaml_MainWindow_DragToMoveThePalette" xml:space="preserve">
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
     <value>Drag to move the palette</value>
   </data>
-  <data name="Xaml_MainWindow_Eraser" xml:space="preserve">
+  <data name="Toolbar_Eraser" xml:space="preserve">
     <value>Eraser</value>
+    <comment>Tooltip and accessible name of the Eraser tool (noun).</comment>
   </data>
-  <data name="Xaml_MainWindow_FreezeLiveView" xml:space="preserve">
+  <data name="LiveView_FreezeButton" xml:space="preserve">
     <value>Freeze LiveView</value>
+    <comment>Tooltip and accessible name of the button on a LiveView container (verb).</comment>
   </data>
-  <data name="Xaml_MainWindow_GoToLiveViewSourceWindow" xml:space="preserve">
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
     <value>Go to LiveView source window</value>
+    <comment>Accessible name of the button on a LiveView container.</comment>
   </data>
-  <data name="Xaml_MainWindow_GoToSourceWindow" xml:space="preserve">
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
     <value>Go to source window</value>
+    <comment>Tooltip of the button on a LiveView container.</comment>
   </data>
-  <data name="Xaml_MainWindow_Highlighter" xml:space="preserve">
+  <data name="Toolbar_Highlighter" xml:space="preserve">
     <value>Highlighter</value>
+    <comment>Tooltip of the Highlighter tool (noun).</comment>
   </data>
-  <data name="Xaml_MainWindow_Insert" xml:space="preserve">
+  <data name="Toolbar_InsertName" xml:space="preserve">
     <value>Insert</value>
+    <comment>Accessible name of the Insert button on the toolbar (verb).</comment>
   </data>
-  <data name="Xaml_MainWindow_InsertAShape" xml:space="preserve">
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
     <value>Insert a shape</value>
   </data>
-  <data name="Xaml_MainWindow_LaserPointer" xml:space="preserve">
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
     <value>Laser pointer</value>
+    <comment>Tooltip of the laser pointer tool (noun).</comment>
   </data>
-  <data name="Xaml_MainWindow_Pan" xml:space="preserve">
+  <data name="Toolbar_Pan" xml:space="preserve">
     <value>Pan</value>
+    <comment>Accessible name of the Pan tool (verb used as a tool name).</comment>
   </data>
-  <data name="Xaml_MainWindow_PanHHoldSpaceOrDragWith" xml:space="preserve">
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
     <value>Pan (H). Hold Space, or drag with the right or middle button, to pan with any tool</value>
+    <comment>H is the keyboard shortcut of the Pan tool and Space is a key; keep both as they are.</comment>
   </data>
-  <data name="Xaml_MainWindow_Pen" xml:space="preserve">
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
     <value>Pen</value>
+    <comment>Tooltip of the pen tool button (noun).</comment>
   </data>
-  <data name="Xaml_MainWindow_PutTheseToolsBackOnTheInsert" xml:space="preserve">
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
     <value>Put these tools back on the Insert row</value>
   </data>
-  <data name="Xaml_MainWindow_RectangleOrLasso" xml:space="preserve">
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
     <value>Rectangle or lasso</value>
+    <comment>Tooltip of the chevron that chooses rectangle or lasso selection.</comment>
   </data>
-  <data name="Xaml_MainWindow_ResumeLiveView" xml:space="preserve">
+  <data name="LiveView_ResumeButton" xml:space="preserve">
     <value>Resume LiveView</value>
+    <comment>Tooltip and accessible name of the button on a LiveView container (verb).</comment>
   </data>
-  <data name="Xaml_MainWindow_Select" xml:space="preserve">
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
     <value>Select</value>
+    <comment>Accessible name of the Select tool (verb used as a tool name).</comment>
   </data>
-  <data name="Xaml_MainWindow_SelectHoldOrTapAgainForLasso" xml:space="preserve">
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
     <value>Select. Hold, or tap again, for Lasso</value>
   </data>
-  <data name="Xaml_MainWindow_SnippetType" xml:space="preserve">
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
     <value>Snippet type</value>
+    <comment>Tooltip and accessible name of the list that sets a snippet's language.</comment>
   </data>
-  <data name="Xaml_MissingFilesWindow_Close" xml:space="preserve">
+  <data name="MissingFiles_Close" xml:space="preserve">
     <value>Close</value>
+    <comment>Button that closes the window (verb).</comment>
   </data>
-  <data name="Xaml_MissingFilesWindow_CopyPaths" xml:space="preserve">
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
     <value>Copy paths</value>
+    <comment>Button that copies the file paths to the clipboard.</comment>
   </data>
-  <data name="Xaml_MissingFilesWindow_CouldNotImportSomeFiles" xml:space="preserve">
+  <data name="MissingFiles_Title" xml:space="preserve">
     <value>Could not import some files</value>
+    <comment>Window title.</comment>
   </data>
-  <data name="Xaml_MissingFilesWindow_TheseFilesWereMissingOrUnreadableAnd" xml:space="preserve">
+  <data name="MissingFiles_Intro" xml:space="preserve">
     <value>These files were missing or unreadable and were skipped.</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_Cancel" xml:space="preserve">
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
     <value>Cancel</value>
+    <comment>Button (verb).</comment>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_DonTShowMeThisAgain" xml:space="preserve">
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
     <value>Don't show me this again</value>
+    <comment>Button.</comment>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_DrawWithAMouse" xml:space="preserve">
+  <data name="MouseModeOffer_Title" xml:space="preserve">
     <value>Draw with a mouse?</value>
+    <comment>Window title and heading.</comment>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_EnableMouseMode" xml:space="preserve">
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
     <value>Enable mouse mode</value>
+    <comment>Button.</comment>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_SQLBIWhiteboardIsDesignedForAPen" xml:space="preserve">
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
     <value>SQLBI Whiteboard is designed for a pen and a touchscreen. If you would rather use a mouse, Mouse drawing can be turned on in Preferences.</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_TheLeftButtonThenUsesTheSelected" xml:space="preserve">
+  <data name="MouseModeOffer_Details" xml:space="preserve">
     <value>The left button then uses the selected tool, and Ctrl with the left button moves and resizes a container. To pan, drag with the right or middle button, hold Space and drag, or press H for the Pan tool. A mouse reports no pressure, so ink is drawn at an even width. Nothing about the pen changes.</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_AMouseReportsNoPressureSoA" xml:space="preserve">
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
     <value>A mouse reports no pressure, so a line is drawn at an even width — Calligraphy is the one tool that still varies, because its width comes from speed. A pen would add pressure, the rear eraser, palm rejection, and the hover indicator that shows what a tap would do.</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_Continue" xml:space="preserve">
+  <data name="NoDigitizer_Continue" xml:space="preserve">
     <value>Continue</value>
+    <comment>Button that closes the window (verb).</comment>
   </data>
-  <data name="Xaml_NoDigitizerWindow_DoNotShowThisAgain" xml:space="preserve">
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
     <value>Do not show this again</value>
+    <comment>Check box.</comment>
   </data>
-  <data name="Xaml_NoDigitizerWindow_NoPenOrTouchscreenFound" xml:space="preserve">
+  <data name="NoDigitizer_Title" xml:space="preserve">
     <value>No pen or touchscreen found</value>
+    <comment>Window title and heading.</comment>
   </data>
-  <data name="Xaml_NoDigitizerWindow_SQLBIWhiteboardIsBuiltForDrawingWith" xml:space="preserve">
+  <data name="NoDigitizer_Intro" xml:space="preserve">
     <value>SQLBI Whiteboard is built for drawing with a pen or a finger. Windows reports no pen tablet and no touchscreen on this computer.</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_AFrameAroundEachSlide" xml:space="preserve">
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
     <value>A frame around each slide</value>
+    <comment>Option label. A frame is a slide drawn on the board.</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Cancel" xml:space="preserve">
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
     <value>Cancel</value>
+    <comment>Button (verb).</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_ChangeHowManyPixelsAcrossASlide" xml:space="preserve">
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
     <value>Change how many pixels across a slide that comes in as PNG</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Import" xml:space="preserve">
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
     <value>Import</value>
+    <comment>Button that starts the import (verb).</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_ImportPowerPoint" xml:space="preserve">
+  <data name="PowerPointImport_Title" xml:space="preserve">
     <value>Import PowerPoint</value>
+    <comment>Window title.</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_IncludeHiddenSlides" xml:space="preserve">
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
     <value>Include hidden slides</value>
+    <comment>Option label.</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Layout" xml:space="preserve">
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
     <value>Layout</value>
+    <comment>Heading of the choice of how slides are arranged on the board (noun).</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_PNGResolution" xml:space="preserve">
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
     <value>PNG resolution:</value>
+    <comment>Label of the list of PNG widths.</comment>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Pictures" xml:space="preserve">
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
     <value>Pictures</value>
+    <comment>Heading of the choice of how slides become pictures (noun).</comment>
   </data>
-  <data name="Xaml_SessionChrome_About" xml:space="preserve">
+  <data name="Chrome_About" xml:space="preserve">
     <value>About</value>
+    <comment>Opens the About window. Button label in the Help command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_AboutSQLBIWhiteboard" xml:space="preserve">
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
     <value>About SQLBI Whiteboard</value>
   </data>
-  <data name="Xaml_SessionChrome_AddAFrameASlideDrawnOn" xml:space="preserve">
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
     <value>Add a frame: a slide drawn on the board, which Export uses as it is</value>
   </data>
-  <data name="Xaml_SessionChrome_AddAPowerPointDeckAnImageOr" xml:space="preserve">
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
     <value>Add a PowerPoint deck, an image, or a .wimport recipe to this board</value>
+    <comment>A .wimport recipe is a file format of this app; keep .wimport as it is.</comment>
   </data>
-  <data name="Xaml_SessionChrome_AddLiveView" xml:space="preserve">
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
     <value>Add LiveView</value>
+    <comment>Tooltip of the LiveView button (verb phrase); LiveView is a feature name.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Arrow" xml:space="preserve">
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
     <value>Arrow</value>
+    <comment>Arrow connector (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_BlockArrow" xml:space="preserve">
+  <data name="Chrome_BlockArrow" xml:space="preserve">
     <value>Arrow</value>
+    <comment>Block arrow shape, shortened to Arrow (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_BringForward" xml:space="preserve">
+  <data name="Chrome_BringForward" xml:space="preserve">
     <value>Bring forward</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_BringTheSelectedContainerToTheFront" xml:space="preserve">
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
     <value>Bring the selected container to the front</value>
   </data>
-  <data name="Xaml_SessionChrome_BringTheSelectionOneStepForward" xml:space="preserve">
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
     <value>Bring the selection one step forward</value>
   </data>
-  <data name="Xaml_SessionChrome_BringToFront" xml:space="preserve">
+  <data name="Chrome_BringToFront" xml:space="preserve">
     <value>Bring to front</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_CanvasOnly" xml:space="preserve">
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
     <value>Canvas only</value>
+    <comment>Hides the title and tabs. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ClearStrokes" xml:space="preserve">
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
     <value>Clear strokes</value>
+    <comment>Verb. Button label in the Edit command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ClickOnTheBoardToTypeA" xml:space="preserve">
+  <data name="Chrome_TextTooltip" xml:space="preserve">
     <value>Click on the board to type a label</value>
   </data>
-  <data name="Xaml_SessionChrome_Copy" xml:space="preserve">
+  <data name="Chrome_Copy" xml:space="preserve">
     <value>Copy</value>
+    <comment>Verb. Button label in the Edit command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_CopyCtrlC" xml:space="preserve">
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
     <value>Copy</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Curved" xml:space="preserve">
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
     <value>Curved</value>
+    <comment>Curved arrow connector, shortened to Curved (adjective). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Design" xml:space="preserve">
+  <data name="Chrome_Design" xml:space="preserve">
     <value>Design</value>
+    <comment>Turns the design tools on or off (noun, the name of a mode). Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Diamond" xml:space="preserve">
+  <data name="Chrome_Diamond" xml:space="preserve">
     <value>Diamond</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Disconnect" xml:space="preserve">
+  <data name="Chrome_Disconnect" xml:space="preserve">
     <value>Disconnect</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_DisconnectTheSelectedLiveViewTheLastFrame" xml:space="preserve">
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
     <value>Disconnect the selected LiveView. The last frame stays; Reconnect restores a live feed.</value>
+    <comment>Reconnect is the label of another button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Download" xml:space="preserve">
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
     <value>Download</value>
+    <comment>Button in the notice that a new version is available (verb).</comment>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA" xml:space="preserve">
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
     <value>Drag on the board to draw a rectangle</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_095582a9" xml:space="preserve">
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
     <value>Drag on the board to draw a triangle</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_1d9063e1" xml:space="preserve">
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
     <value>Drag on the board to draw a stadium</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_4214569f" xml:space="preserve">
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
     <value>Drag on the board to draw a pentagon</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_57bb0fef" xml:space="preserve">
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
     <value>Drag on the board to draw a parallelogram</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_7f46695a" xml:space="preserve">
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
     <value>Drag on the board to draw a diamond</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_86a8280f" xml:space="preserve">
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
     <value>Drag on the board to draw a rounded rectangle</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_b853f77a" xml:space="preserve">
+  <data name="Chrome_LineTooltip" xml:space="preserve">
     <value>Drag on the board to draw a line</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_dc19d614" xml:space="preserve">
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
     <value>Drag on the board to draw a curved arrow</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_df3c05ae" xml:space="preserve">
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
     <value>Drag on the board to draw a block arrow</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_f3571df6" xml:space="preserve">
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
     <value>Drag on the board to draw an ellipse</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawAn" xml:space="preserve">
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
     <value>Drag on the board to draw an arrow</value>
   </data>
-  <data name="Xaml_SessionChrome_Edit" xml:space="preserve">
+  <data name="Chrome_EditTab" xml:space="preserve">
     <value>_Edit</value>
+    <comment>Menu tab in the tab strip. The letter after _ is the Alt access key; it must be unique within the File, Edit, View, Insert, Help tab strip. Short: shown on a narrow tab.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Ellipse" xml:space="preserve">
+  <data name="Chrome_Ellipse" xml:space="preserve">
     <value>Ellipse</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Export" xml:space="preserve">
+  <data name="Chrome_Export" xml:space="preserve">
     <value>Export</value>
+    <comment>Verb. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE" xml:space="preserve">
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
     <value>Export to PowerPoint or PDF</value>
+    <comment>Tooltip; the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_File" xml:space="preserve">
+  <data name="Chrome_FileTab" xml:space="preserve">
     <value>_File</value>
+    <comment>Menu tab in the tab strip. The letter after _ is the Alt access key; it must be unique within the File, Edit, View, Insert, Help tab strip. Short: shown on a narrow tab.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Frame" xml:space="preserve">
+  <data name="Chrome_Frame" xml:space="preserve">
     <value>Frame</value>
+    <comment>Adds a frame, a slide drawn on the board (noun). Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Freeze" xml:space="preserve">
+  <data name="Chrome_Freeze" xml:space="preserve">
     <value>Freeze</value>
+    <comment>Freezes the selected LiveView (verb); replaced at run time by Chrome_LiveViewFreeze or Chrome_LiveViewResume. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_FreezeOrResumeTheSelectedLiveView" xml:space="preserve">
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
     <value>Freeze or resume the selected LiveView</value>
   </data>
-  <data name="Xaml_SessionChrome_FullScreen" xml:space="preserve">
+  <data name="Chrome_FullScreen" xml:space="preserve">
     <value>Full screen</value>
+    <comment>Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_FullScreenF11" xml:space="preserve">
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
     <value>Full screen</value>
+    <comment>Tooltip; the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Grid" xml:space="preserve">
+  <data name="Chrome_Grid" xml:space="preserve">
     <value>Grid</value>
+    <comment>Shows or hides the background grid (noun). Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Help" xml:space="preserve">
+  <data name="Chrome_HelpTab" xml:space="preserve">
     <value>_Help</value>
+    <comment>Menu tab in the tab strip. The letter after _ is the Alt access key; it must be unique within the File, Edit, View, Insert, Help tab strip. Short: shown on a narrow tab.</comment>
   </data>
-  <data name="Xaml_SessionChrome_HideTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
     <value>Hide the frames and their titles</value>
+    <comment>Initial tooltip of the Show frames button, replaced at run time by Chrome_HideFramesTooltip or Chrome_ShowFramesTooltip.</comment>
   </data>
-  <data name="Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow" xml:space="preserve">
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
     <value>Hide title and tabs, keep this window size</value>
+    <comment>Tooltip; the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Import" xml:space="preserve">
+  <data name="Chrome_Import" xml:space="preserve">
     <value>Import</value>
+    <comment>Verb. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Insert" xml:space="preserve">
+  <data name="Chrome_InsertTab" xml:space="preserve">
     <value>_Insert</value>
+    <comment>Menu tab in the tab strip. The letter after _ is the Alt access key; it must be unique within the File, Edit, View, Insert, Help tab strip. Short: shown on a narrow tab.</comment>
   </data>
-  <data name="Xaml_SessionChrome_KeepTheseToolsOnAPaletteYou" xml:space="preserve">
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
     <value>Keep these tools on a palette you can move</value>
+    <comment>Initial tooltip of the Palette button, replaced at run time by Chrome_PaletteOnTooltip or Chrome_PaletteOffTooltip.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Line" xml:space="preserve">
+  <data name="Chrome_Line" xml:space="preserve">
     <value>Line</value>
+    <comment>Line connector (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_LiveView" xml:space="preserve">
+  <data name="Chrome_LiveView" xml:space="preserve">
     <value>LiveView</value>
+    <comment>Adds a LiveView, a live capture of another window; LiveView is a feature name. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_New" xml:space="preserve">
+  <data name="Chrome_New" xml:space="preserve">
     <value>New</value>
+    <comment>Creates a new board, as in File &gt; New; also used as the tooltip. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_NotNow" xml:space="preserve">
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
     <value>Not now</value>
+    <comment>Button in the notice that a new version is available; dismisses it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Open" xml:space="preserve">
+  <data name="Chrome_Open" xml:space="preserve">
     <value>Open</value>
+    <comment>Verb. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_OpenCtrlO" xml:space="preserve">
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
     <value>Open</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Palette" xml:space="preserve">
+  <data name="Chrome_Palette" xml:space="preserve">
     <value>Palette</value>
+    <comment>Moves the insert tools to a floating palette (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Parallelogram" xml:space="preserve">
+  <data name="Chrome_Parallelogram" xml:space="preserve">
     <value>Parallelogram</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Paste" xml:space="preserve">
+  <data name="Chrome_Paste" xml:space="preserve">
     <value>Paste</value>
+    <comment>Verb. Button label in the Edit command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_PasteCtrlV" xml:space="preserve">
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
     <value>Paste</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Pentagon" xml:space="preserve">
+  <data name="Chrome_Pentagon" xml:space="preserve">
     <value>Pentagon</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Preferences" xml:space="preserve">
+  <data name="Chrome_Preferences" xml:space="preserve">
     <value>Preferences</value>
+    <comment>Opens the Preferences window; also used as the tooltip. Button label in the Help command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Reconnect" xml:space="preserve">
+  <data name="Chrome_Reconnect" xml:space="preserve">
     <value>Reconnect</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ReconnectTheSelectedLiveView" xml:space="preserve">
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
     <value>Reconnect the selected LiveView</value>
   </data>
-  <data name="Xaml_SessionChrome_Rectangle" xml:space="preserve">
+  <data name="Chrome_Rectangle" xml:space="preserve">
     <value>Rectangle</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Redo" xml:space="preserve">
+  <data name="Chrome_Redo" xml:space="preserve">
     <value>Redo</value>
+    <comment>Verb. Button label in the Edit command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_RedoCtrlY" xml:space="preserve">
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
     <value>Redo</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_RemoveEveryInkStrokeFromTheBoard" xml:space="preserve">
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
     <value>Remove every ink stroke from the board</value>
   </data>
-  <data name="Xaml_SessionChrome_Rounded" xml:space="preserve">
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
     <value>Rounded</value>
+    <comment>Rounded rectangle shape, shortened to Rounded (adjective). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Save" xml:space="preserve">
+  <data name="Chrome_Save" xml:space="preserve">
     <value>Save</value>
+    <comment>Verb. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_SaveAs" xml:space="preserve">
+  <data name="Chrome_SaveAs" xml:space="preserve">
     <value>Save As</value>
+    <comment>Verb. Button label in the File command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_SaveAsShiftF12" xml:space="preserve">
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
     <value>Save As</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_SaveCtrlS" xml:space="preserve">
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
     <value>Save</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_SendBackward" xml:space="preserve">
+  <data name="Chrome_SendBackward" xml:space="preserve">
     <value>Send backward</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_SendTheSelectedContainerToTheBack" xml:space="preserve">
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
     <value>Send the selected container to the back</value>
   </data>
-  <data name="Xaml_SessionChrome_SendTheSelectionOneStepBack" xml:space="preserve">
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
     <value>Send the selection one step back</value>
   </data>
-  <data name="Xaml_SessionChrome_SendToBack" xml:space="preserve">
+  <data name="Chrome_SendToBack" xml:space="preserve">
     <value>Send to back</value>
+    <comment>Verb. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ShowAFaintGridBehindTheBoard" xml:space="preserve">
+  <data name="Chrome_GridTooltip" xml:space="preserve">
     <value>Show a faint grid behind the board</value>
+    <comment>Initial tooltip of the Grid button, replaced at run time by Chrome_ShowGridTooltip or Chrome_HideGridTooltip.</comment>
   </data>
-  <data name="Xaml_SessionChrome_ShowFrames" xml:space="preserve">
+  <data name="Chrome_ShowFrames" xml:space="preserve">
     <value>Show frames</value>
+    <comment>Shows or hides frames. Button label in the View command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Stadium" xml:space="preserve">
+  <data name="Chrome_Stadium" xml:space="preserve">
     <value>Stadium</value>
+    <comment>Shape name (noun): a pill shape, a rectangle with round ends. Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Text" xml:space="preserve">
+  <data name="Chrome_Text" xml:space="preserve">
     <value>Text</value>
+    <comment>Inserts a text label (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Triangle" xml:space="preserve">
+  <data name="Chrome_Triangle" xml:space="preserve">
     <value>Triangle</value>
+    <comment>Shape name (noun). Button label in the Insert command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_TurnOnTheDesignTools" xml:space="preserve">
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
     <value>Turn on the design tools</value>
+    <comment>Initial tooltip of the Design button, replaced at run time by Chrome_DesignOnTooltip or Chrome_DesignOffTooltip.</comment>
   </data>
-  <data name="Xaml_SessionChrome_Undo" xml:space="preserve">
+  <data name="Chrome_Undo" xml:space="preserve">
     <value>Undo</value>
+    <comment>Verb. Button label in the Edit command strip. Short: shown on a narrow button.</comment>
   </data>
-  <data name="Xaml_SessionChrome_UndoCtrlZ" xml:space="preserve">
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
     <value>Undo</value>
+    <comment>Tooltip (verb); the keyboard shortcut is added after it.</comment>
   </data>
-  <data name="Xaml_SessionChrome_View" xml:space="preserve">
+  <data name="Chrome_ViewTab" xml:space="preserve">
     <value>_View</value>
+    <comment>Menu tab in the tab strip. The letter after _ is the Alt access key; it must be unique within the File, Edit, View, Insert, Help tab strip. Short: shown on a narrow tab.</comment>
   </data>
-  <data name="Xaml_Toolbar_PenOrCalligraphy" xml:space="preserve">
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
     <value>Pen or calligraphy</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_Cancel" xml:space="preserve">
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
     <value>Cancel</value>
+    <comment>Choice button (verb).</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_DiscardChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
     <value>Discard changes</value>
+    <comment>Choice button.</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_KeepForNextTime" xml:space="preserve">
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
     <value>Keep for next time</value>
+    <comment>Choice button.</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_LeaveTheFileAloneThisBoardComes" xml:space="preserve">
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
     <value>Leave the file alone. This board comes back the next time you start.</value>
+    <comment>Description under the Keep for next time choice.</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_Save" xml:space="preserve">
+  <data name="UnsavedChanges_Save" xml:space="preserve">
     <value>Save</value>
+    <comment>Choice button (verb).</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_ThrowThemAwayAndKeepTheFile" xml:space="preserve">
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
     <value>Throw them away and keep the file as it was last saved.</value>
+    <comment>Description under the Discard changes choice.</comment>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_UnsavedChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Title" xml:space="preserve">
     <value>Unsaved changes</value>
+    <comment>Window title.</comment>
   </data>
   <data name="Updates_Available" xml:space="preserve">
     <value>SQLBI Whiteboard {0} is available.</value>
+    <comment>{0} is the version number.</comment>
   </data>
   <data name="Shortcut_Tooltip" xml:space="preserve">
     <value>{0} ({1})</value>
+    <comment>Tooltip with a keyboard shortcut. {0} is the command name, {1} is the shortcut, such as Ctrl+S.</comment>
   </data>
   <data name="Key_Ctrl" xml:space="preserve">
     <value>Ctrl</value>
+    <comment>Name of the Ctrl key as printed on keyboards in your language.</comment>
   </data>
   <data name="Key_Shift" xml:space="preserve">
     <value>Shift</value>
+    <comment>Name of the Shift key as printed on keyboards in your language.</comment>
   </data>
   <data name="Key_Alt" xml:space="preserve">
     <value>Alt</value>
+    <comment>Name of the Alt key as printed on keyboards in your language.</comment>
   </data>
   <data name="Key_Delete" xml:space="preserve">
     <value>Delete</value>
+    <comment>Name of the Delete key as printed on keyboards in your language (not the verb).</comment>
   </data>
   <data name="Key_Esc" xml:space="preserve">
     <value>Esc</value>
+    <comment>Name of the Esc key as printed on keyboards in your language.</comment>
   </data>
   <data name="Pattern_LabelValue" xml:space="preserve">
     <value>{0}: {1}</value>
+    <comment>Accessible name of a choice. {0} is a label, {1} is the chosen value.</comment>
   </data>
   <data name="Pattern_StepPercent" xml:space="preserve">
     <value>{0}: {1}%</value>
+    <comment>Progress text. {0} is the current step, {1} is the percentage done.</comment>
   </data>
   <data name="Pattern_ValueUnit" xml:space="preserve">
     <value>{0} {1}</value>
+    <comment>{0} is a number, {1} is its unit, such as px or s.</comment>
   </data>
 </root>

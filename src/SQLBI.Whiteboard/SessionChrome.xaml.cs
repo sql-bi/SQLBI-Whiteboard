@@ -157,8 +157,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         GridButton.ToolTip = on
-            ? UiStrings.Get("Code_SessionChrome_HideTheGridBehindTheBoard")
-            : UiStrings.Get("Code_SessionChrome_ShowAFaintGridBehindThe");
+            ? UiStrings.Get("Chrome_HideGridTooltip")
+            : UiStrings.Get("Chrome_ShowGridTooltip");
     }
 
     /// <summary>
@@ -179,8 +179,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         ShowFramesButton.ToolTip = on
-            ? UiStrings.Get("Code_SessionChrome_HideTheFramesAndTheirTitles")
-            : UiStrings.Get("Code_SessionChrome_ShowTheFramesAndTheirTitles");
+            ? UiStrings.Get("Chrome_HideFramesTooltip")
+            : UiStrings.Get("Chrome_ShowFramesTooltip");
     }
 
     /// <summary>
@@ -201,8 +201,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         DesignModeButton.ToolTip = on
-            ? UiStrings.Format("Code_SessionChrome_PutTheDesignToolsAwayAnd", returnsTo)
-            : UiStrings.Get("Code_SessionChrome_TurnOnTheDesignTools");
+            ? UiStrings.Format("Chrome_DesignOffTooltip", returnsTo)
+            : UiStrings.Get("Chrome_DesignOnTooltip");
     }
 
     /// <summary>
@@ -248,8 +248,8 @@ public partial class SessionChrome : UserControl
             ? (Brush)FindResource("ToolbarAccentBrush")
             : (Brush)FindResource("ToolbarIconBrush");
         InsertPaletteButton.ToolTip = on
-            ? UiStrings.Get("Code_SessionChrome_PutTheseToolsBackOnThis")
-            : UiStrings.Get("Code_SessionChrome_KeepTheseToolsOnAPalette");
+            ? UiStrings.Get("Chrome_PaletteOffTooltip")
+            : UiStrings.Get("Chrome_PaletteOnTooltip");
     }
 
     public void SetLiveViewCommands(bool selected, bool hasTarget, bool frozen)
@@ -263,10 +263,10 @@ public partial class SessionChrome : UserControl
         DisconnectLiveViewButton.IsEnabled = selected && hasTarget;
         ReconnectLiveViewButton.IsEnabled = selected;
         var resume = hasTarget && frozen;
-        FreezeLiveViewLabel.Text = resume ? UiStrings.Get("Code_SessionChrome_Resume") : UiStrings.Get("Code_SessionChrome_Freeze");
+        FreezeLiveViewLabel.Text = resume ? UiStrings.Get("Chrome_LiveViewResume") : UiStrings.Get("Chrome_LiveViewFreeze");
         FreezeLiveViewButton.ToolTip = resume
-            ? UiStrings.Get("Code_SessionChrome_ResumeTheSelectedLiveview")
-            : UiStrings.Get("Code_SessionChrome_FreezeTheSelectedLiveview");
+            ? UiStrings.Get("Chrome_ResumeTooltip")
+            : UiStrings.Get("Chrome_FreezeTooltip");
         FreezeLiveViewIcon.Data = resume
             ? (Geometry)FindResource("PlayGeometry")
             : (Geometry)FindResource("PauseGeometry");

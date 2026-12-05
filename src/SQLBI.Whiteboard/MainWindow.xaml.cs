@@ -103,7 +103,7 @@ public partial class MainWindow : Window
         catch (Win32Exception exception)
         {
             // Otherwise the jump button reports the conflict when it is used.
-            if (reportConflict) ShowError(UiStrings.Get("Code_MainWindow_CouldNotRegisterTheLiveviewShortcut"), exception);
+            if (reportConflict) ShowError(UiStrings.Get("LiveView_CouldNotRegisterShortcutTitle"), exception);
             else Debug.WriteLine($"[LiveView] {exception.Message}");
         }
     }
@@ -122,13 +122,13 @@ public partial class MainWindow : Window
                 _liveViewJumpActive = false;
                 _returnLiveViewId = null;
                 throw new InvalidOperationException("The source window could not be activated. It may have closed; reconnect LiveView to choose it again.")
-                    .WithUserMessage("Code_MainWindow_TheSourceWindowCouldNotBe_2");
+                    .WithUserMessage("LiveView_SourceWindowNotActivated");
             }
         }
         catch (Exception exception)
         {
             _liveViewJumpActive = false;
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotGoToLiveviewWindow"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotGoToWindowTitle"), exception);
         }
     }
 
@@ -148,7 +148,7 @@ public partial class MainWindow : Window
             }
             InkSurface.Focus();
         }
-        catch (Exception exception) { ShowError(UiStrings.Get("Code_MainWindow_CouldNotReturnToLiveview"), exception); }
+        catch (Exception exception) { ShowError(UiStrings.Get("LiveView_CouldNotReturnTitle"), exception); }
     }
 
     private enum BoardTool
@@ -583,8 +583,8 @@ public partial class MainWindow : Window
     {
         var crashed = abandoned.Count(item => !item.State.ExitedCleanly);
         var message = crashed > 1
-            ? UiStrings.Format("Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWith0", crashed)
-            : UiStrings.Get("Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWhileA");
+            ? UiStrings.Format("MainWindow_CrashRecoveryManyPrompt", crashed)
+            : UiStrings.Get("MainWindow_CrashRecoveryPrompt");
 
         return MessageBox.Show(
             this,
@@ -645,7 +645,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotRestoreThePreviousSession"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotRestoreSessionTitle"), exception);
             return false;
         }
     }
@@ -2921,7 +2921,7 @@ public partial class MainWindow : Window
                 pixelsPerDip,
                 reflowed.LanguageId);
             var reflowedBounds = new RectD(reflowed.Bounds.Left, reflowed.Bounds.Top, width, height);
-            SceneSurface.HandleLabel = UiStrings.Format("Code_MainWindow_0Columns", TextContainerVisual.ColumnsFor(
+            SceneSurface.HandleLabel = UiStrings.Format("TextContainer_ColumnsHandle", TextContainerVisual.ColumnsFor(
                 width,
                 reflowed.VisualScale,
                 reflowed.LanguageId,
@@ -4359,7 +4359,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotDuplicateTheSelection"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotDuplicateTitle"), exception);
         }
     }
 
@@ -5882,7 +5882,7 @@ public partial class MainWindow : Window
                 Content = preview,
                 Tag = thickness,
                 IsChecked = thickness == _penStyle.Thickness,
-                ToolTip = UiStrings.Format("Code_MainWindow_Size00", thickness),
+                ToolTip = UiStrings.Format("Toolbar_SizeTooltip", thickness),
             };
             button.Click += SizeChip_Click;
             SizeChipHost.Children.Add(button);
@@ -5902,11 +5902,11 @@ public partial class MainWindow : Window
             SizeChipHost.Children.Add(CreateNibButton(
                 PenKind.Pen,
                 (Geometry)FindResource("InkingToolGeometry"),
-                UiStrings.Get("Code_MainWindow_Pen")));
+                UiStrings.Get("Toolbar_Pen")));
             SizeChipHost.Children.Add(CreateNibButton(
                 PenKind.Calligraphy,
                 (Geometry)FindResource("CalligraphyPenGeometry"),
-                UiStrings.Get("Code_MainWindow_Calligraphy")));
+                UiStrings.Get("Toolbar_Calligraphy")));
         }
 
         ApplyInkOptionsWidth();
@@ -6150,7 +6150,7 @@ public partial class MainWindow : Window
                 Content = preview,
                 Tag = thickness,
                 IsChecked = thickness == style.Thickness,
-                ToolTip = UiStrings.Format("Code_MainWindow_Size00", thickness),
+                ToolTip = UiStrings.Format("Toolbar_SizeTooltip", thickness),
             };
             button.Click += (_, _) => onThickness(thickness);
             host.Children.Add(button);
@@ -6343,7 +6343,7 @@ public partial class MainWindow : Window
         var calligraphy = _activeTool == BoardTool.Calligraphy;
         PenToolIcon.Data = (Geometry)FindResource(
             calligraphy ? "CalligraphyPenGeometry" : "InkingToolGeometry");
-        PenToolButton.ToolTip = calligraphy ? UiStrings.Get("Code_MainWindow_Calligraphy") : UiStrings.Get("Code_MainWindow_Pen");
+        PenToolButton.ToolTip = calligraphy ? UiStrings.Get("Toolbar_Calligraphy") : UiStrings.Get("Toolbar_Pen");
     }
 
     private void UpdateSelectHover(PointD screen)
@@ -6516,11 +6516,11 @@ public partial class MainWindow : Window
         // Without Extended selection the hold and the second tap do nothing,
         // so the tooltip stops offering them.
         var tooltip = !_features.ExtendedSelection
-            ? UiStrings.Get("Code_MainWindow_Select")
+            ? UiStrings.Get("Toolbar_Select")
             : lasso
-                ? UiStrings.Get("Code_MainWindow_LassoHoldOrTapAgainFor")
-                : UiStrings.Get("Code_MainWindow_SelectHoldOrTapAgainFor");
-        var name = lasso ? UiStrings.Get("Code_MainWindow_Lasso") : UiStrings.Get("Code_MainWindow_Select");
+                ? UiStrings.Get("Toolbar_LassoHoldTooltip")
+                : UiStrings.Get("Toolbar_SelectHoldTooltip");
+        var name = lasso ? UiStrings.Get("Toolbar_Lasso") : UiStrings.Get("Toolbar_Select");
         if (SelectToolIcon is not null)
         {
             SelectToolIcon.Data = geometry;
@@ -6831,7 +6831,7 @@ public partial class MainWindow : Window
                 Fill = (Brush)FindResource("ToolbarIconBrush"),
                 Data = (Geometry)FindResource("TextGeometry"),
             },
-            ToolTip = UiStrings.Get("Code_ImportDocument_Text"),
+            ToolTip = UiStrings.Get("Board_Text"),
             IsChecked = _activeTool == BoardTool.Text,
         };
         button.Click += (_, _) =>
@@ -6873,11 +6873,11 @@ public partial class MainWindow : Window
         SelectOptionsHost.Children.Add(CreateAreaToolButton(
             AreaSelectionTool.Rectangle,
             "ImageSelectGeometry",
-            UiStrings.Get("Code_MainWindow_DragOnEmptyCanvasToDraw_2")));
+            UiStrings.Get("Toolbar_RectangleAreaTooltip")));
         SelectOptionsHost.Children.Add(CreateAreaToolButton(
             AreaSelectionTool.Lasso,
             "LassoGeometry",
-            UiStrings.Get("Code_MainWindow_DragOnEmptyCanvasToDraw")));
+            UiStrings.Get("Toolbar_LassoAreaTooltip")));
     }
 
     private ToggleButton CreateAreaToolButton(
@@ -6915,8 +6915,8 @@ public partial class MainWindow : Window
 
     private static string ShapeName(ShapeKind kind) => kind switch
     {
-        ShapeKind.RoundedRectangle => UiStrings.Get("Code_MainWindow_RoundedRectangle"),
-        ShapeKind.BlockArrow => UiStrings.Get("Code_MainWindow_BlockArrow"),
+        ShapeKind.RoundedRectangle => UiStrings.Get("Shape_RoundedRectangle"),
+        ShapeKind.BlockArrow => UiStrings.Get("Shape_BlockArrow"),
         ShapeKind.Rectangle => UiStrings.Get("Shape_Rectangle"),
         ShapeKind.Ellipse => UiStrings.Get("Shape_Ellipse"),
         ShapeKind.Triangle => UiStrings.Get("Shape_Triangle"),
@@ -7383,8 +7383,8 @@ public partial class MainWindow : Window
 
     private static string ModeName(BoardMode mode) => mode switch
     {
-        BoardMode.Custom => UiStrings.Get("Code_MainWindow_Custom"),
-        _ => UiStrings.Get("Code_MainWindow_Teaching"),
+        BoardMode.Custom => UiStrings.Get("Chrome_ModeCustom"),
+        _ => UiStrings.Get("Chrome_ModeTeaching"),
     };
 
     /// <summary>
@@ -7555,7 +7555,7 @@ public partial class MainWindow : Window
             Guid.NewGuid(),
             _document.NextZIndex,
             bounds,
-            UiStrings.Format("Code_MainWindow_Slide0", _document.Frames.Count() + 1));
+            UiStrings.Format("Board_NewFrameTitle", _document.Frames.Count() + 1));
 
         // A frame added while frames are hidden would arrive selected and
         // invisible, so adding one shows them all again, in the same undo step.
@@ -7594,8 +7594,8 @@ public partial class MainWindow : Window
         {
             MessageBox.Show(
                 this,
-                UiStrings.Get("Code_MainWindow_ThereIsNothingOnTheBoard"),
-                UiStrings.Get("Code_MainWindow_Export"),
+                UiStrings.Get("Export_EmptyBoard"),
+                UiStrings.Get("Export_EmptyBoardTitle"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
             return;
@@ -7619,7 +7619,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            if (!_closeConfirmed) ShowError(UiStrings.Get("Code_MainWindow_CouldNotPrepareExport"), exception);
+            if (!_closeConfirmed) ShowError(UiStrings.Get("Export_CouldNotPrepareTitle"), exception);
         }
         finally { _exportPreparing = false; }
     }
@@ -7785,7 +7785,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotDisconnectLiveview"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotDisconnectTitle"), exception);
         }
     }
 
@@ -7831,7 +7831,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotFreezeLiveview"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotFreezeTitle"), exception);
         }
     }
 
@@ -7859,7 +7859,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotResumeLiveview"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotResumeTitle"), exception);
         }
     }
 
@@ -7871,7 +7871,7 @@ public partial class MainWindow : Window
     private void NewMenuItem_Click(object sender, RoutedEventArgs e)
     {
         CommitTextEdit();
-        if (!ConfirmDiscardUnsaved(UiStrings.Get("Code_MainWindow_CreateANewWhiteboardAnyUnsaved")))
+        if (!ConfirmDiscardUnsaved(UiStrings.Get("MainWindow_NewBoardPrompt")))
         {
             return;
         }
@@ -7927,10 +7927,10 @@ public partial class MainWindow : Window
     private void UpdateWindowTitle()
     {
         var name = _currentBoardPath is null
-            ? UiStrings.Get("Code_ExportWindow_UntitledBoard")
+            ? UiStrings.Get("MainWindow_UntitledBoard")
             : Path.GetFileName(_currentBoardPath);
         var marker = IsModified ? " *" : string.Empty;
-        Title = UiStrings.Format("Code_MainWindow_01SqlbiWhiteboard2", name, marker, AppChannel.WindowTitleSuffix);
+        Title = UiStrings.Format("MainWindow_Title", name, marker, AppChannel.WindowTitleSuffix);
     }
 
     private async void SaveAsMenuItem_Click(object sender, RoutedEventArgs e) =>
@@ -7978,9 +7978,9 @@ public partial class MainWindow : Window
         CommitTextEdit();
         var dialog = new OpenFileDialog
         {
-            Title = UiStrings.Get("Code_MainWindow_Import"),
+            Title = UiStrings.Get("MainWindow_ImportDialogTitle"),
             Filter =
-                UiStrings.Get("Code_MainWindow_ImportableFilesPptxZipWimportPng"),
+                UiStrings.Get("MainWindow_ImportFilter"),
             Multiselect = false,
         };
         if (dialog.ShowDialog(this) != true)
@@ -8004,9 +8004,9 @@ public partial class MainWindow : Window
                 MicrosoftWhiteboardExport.ArchiveExtension,
                 StringComparison.OrdinalIgnoreCase):
                 ShowError(
-                    UiStrings.Get("Code_MainWindow_CouldNotImport"),
+                    UiStrings.Get("MainWindow_CouldNotImportTitle"),
                     new InvalidDataException($"{Path.GetFileName(dialog.FileName)} is not a Microsoft Whiteboard export.")
-                        .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(dialog.FileName)));
+                        .WithUserMessage("MicrosoftImport_NotAnExport", Path.GetFileName(dialog.FileName)));
                 return;
         }
 
@@ -8017,7 +8017,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotImportImage"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotImportImageTitle"), exception);
         }
     }
 
@@ -8068,7 +8068,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotPasteClipboardContent"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotPasteTitle"), exception);
         }
     }
 
@@ -8134,7 +8134,7 @@ public partial class MainWindow : Window
                 center.Y - (height / 2),
                 width,
                 height),
-            string.IsNullOrWhiteSpace(title) ? UiStrings.Get("Code_ImportDocument_Text") : title,
+            string.IsNullOrWhiteSpace(title) ? UiStrings.Get("Board_Text") : title,
             text,
             LanguageId: resolvedLanguageId);
 
@@ -8159,8 +8159,8 @@ public partial class MainWindow : Window
         {
             MessageBox.Show(
                 this,
-                UiStrings.Get("Code_MainWindow_WindowsGraphicsCaptureIsNotSupported"),
-                UiStrings.Get("Code_MainWindow_Liveview"),
+                UiStrings.Get("LiveView_CaptureNotSupported"),
+                UiStrings.Get("LiveView_Title"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
             return;
@@ -8202,7 +8202,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotAddLiveview"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotAddTitle"), exception);
         }
     }
 
@@ -8242,7 +8242,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotReconnectLiveview"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotReconnectTitle"), exception);
         }
     }
 
@@ -8261,7 +8261,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotSelectLiveviewSource"), exception);
+            ShowError(UiStrings.Get("LiveView_CouldNotSelectSourceTitle"), exception);
             return null;
         }
         finally
@@ -8370,7 +8370,7 @@ public partial class MainWindow : Window
     private void LiveViewPresenter_CaptureFailed(Guid objectId, Exception exception)
     {
         Debug.WriteLine($"[LiveView] Capture failed for {objectId}: {exception}");
-        ShowError(UiStrings.Get("Code_MainWindow_LiveviewCaptureFailed"), exception);
+        ShowError(UiStrings.Get("LiveView_CaptureFailedTitle"), exception);
     }
 
     private LiveViewBoardObject SaveLiveViewSnapshot(
@@ -8470,8 +8470,8 @@ public partial class MainWindow : Window
         PlayLiveViewButton.IsEnabled = !isRunning;
         JumpLiveViewButton.IsEnabled = overlayPresenter.WindowTarget is { IsAvailable: true };
         JumpLiveViewButton.ToolTip = JumpLiveViewButton.IsEnabled
-            ? UiStrings.Format("Code_MainWindow_GoToSourceWindow0Switches", Shortcuts.Display(LiveViewHotkey.Label(_settings.LiveViewShortcut)))
-            : UiStrings.Get("Code_MainWindow_TheSourceWindowCouldNotBe");
+            ? UiStrings.Format("LiveView_GoToSourceTooltip", Shortcuts.Display(LiveViewHotkey.Label(_settings.LiveViewShortcut)))
+            : UiStrings.Get("LiveView_SourceWindowAmbiguous");
         LiveViewActionsBorder.Visibility = Visibility.Visible;
         UpdateLanguageChipOverlay();
         UpdateZOrderCommands();
@@ -8813,7 +8813,7 @@ public partial class MainWindow : Window
     }
 
     private static string DisplayNameOrFallback(string? displayName) =>
-        string.IsNullOrWhiteSpace(displayName) ? UiStrings.Get("Code_MainWindow_LiveviewTarget") : displayName;
+        string.IsNullOrWhiteSpace(displayName) ? UiStrings.Get("LiveView_FallbackSourceName") : displayName;
 
     private static string SanitizeAssetName(string displayName)
     {
@@ -8834,12 +8834,12 @@ public partial class MainWindow : Window
         {
             var dialog = new SaveFileDialog
             {
-                Title = saveAs ? UiStrings.Get("Code_MainWindow_SaveBoardAs") : UiStrings.Get("Code_MainWindow_SaveBoard"),
-                Filter = UiStrings.Get("Code_MainWindow_WhiteboardDocumentWboard"),
+                Title = saveAs ? UiStrings.Get("MainWindow_SaveAsDialogTitle") : UiStrings.Get("MainWindow_SaveDialogTitle"),
+                Filter = UiStrings.Get("MainWindow_SaveFilter"),
                 DefaultExt = ".wboard",
                 AddExtension = true,
                 FileName = string.IsNullOrWhiteSpace(filePath)
-                    ? (_untitledBoardName ?? UiStrings.Get("Code_ExportWindow_UntitledBoard")) + ".wboard"
+                    ? (_untitledBoardName ?? UiStrings.Get("MainWindow_UntitledBoard")) + ".wboard"
                     : Path.GetFileName(filePath),
             };
             if (dialog.ShowDialog(this) != true)
@@ -8877,7 +8877,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            if (!_closeConfirmed) ShowError(UiStrings.Get("Code_MainWindow_CouldNotSaveBoard"), exception);
+            if (!_closeConfirmed) ShowError(UiStrings.Get("MainWindow_CouldNotSaveTitle"), exception);
         }
     }
 
@@ -8886,9 +8886,9 @@ public partial class MainWindow : Window
         CommitTextEdit();
         var dialog = new OpenFileDialog
         {
-            Title = UiStrings.Get("Code_MainWindow_Open"),
+            Title = UiStrings.Get("MainWindow_OpenDialogTitle"),
             Filter =
-                UiStrings.Get("Code_MainWindow_WhiteboardWboardWimportPptxZipWhiteboard"),
+                UiStrings.Get("MainWindow_OpenFilter"),
             Multiselect = false,
         };
         if (dialog.ShowDialog(this) != true)
@@ -8906,7 +8906,7 @@ public partial class MainWindow : Window
             // Asked before PowerPoint starts, so answering No does not start it.
             if (PowerPointDeck.IsAvailable &&
                 confirmDiscard &&
-                !ConfirmDiscardUnsaved(UiStrings.Get("Code_MainWindow_OpenThisDeckAsANew")))
+                !ConfirmDiscardUnsaved(UiStrings.Get("MainWindow_OpenDeckPrompt")))
             {
                 return;
             }
@@ -8920,14 +8920,14 @@ public partial class MainWindow : Window
             if (DroppedFileImport.Classify(filePath) != DroppedFileKind.MicrosoftWhiteboard)
             {
                 ShowError(
-                    UiStrings.Get("Code_MainWindow_CouldNotOpen"),
+                    UiStrings.Get("MainWindow_CouldNotOpenTitle"),
                     new InvalidDataException($"{Path.GetFileName(filePath)} is not a Microsoft Whiteboard export.")
-                        .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(filePath)));
+                        .WithUserMessage("MicrosoftImport_NotAnExport", Path.GetFileName(filePath)));
                 return;
             }
 
             if (confirmDiscard &&
-                !ConfirmDiscardUnsaved(UiStrings.Get("Code_MainWindow_OpenThisMicrosoftWhiteboardExportAs")))
+                !ConfirmDiscardUnsaved(UiStrings.Get("MainWindow_OpenMicrosoftExportPrompt")))
             {
                 return;
             }
@@ -8939,7 +8939,7 @@ public partial class MainWindow : Window
         if (DroppedFileImport.Classify(filePath) == DroppedFileKind.Import)
         {
             if (confirmDiscard &&
-                !ConfirmDiscardUnsaved(UiStrings.Get("Code_MainWindow_OpenThisImportAnyUnsavedChanges")))
+                !ConfirmDiscardUnsaved(UiStrings.Get("MainWindow_OpenImportPrompt")))
             {
                 return;
             }
@@ -8949,7 +8949,7 @@ public partial class MainWindow : Window
         }
 
         if (confirmDiscard &&
-            !ConfirmDiscardUnsaved(UiStrings.Get("Code_MainWindow_OpenThisBoardAnyUnsavedChanges")))
+            !ConfirmDiscardUnsaved(UiStrings.Get("MainWindow_OpenBoardPrompt")))
         {
             return;
         }
@@ -8986,7 +8986,7 @@ public partial class MainWindow : Window
         var when = match.State.WrittenUtc.ToLocalTime().ToString("f");
         MessageBoxResult answer = MessageBox.Show(
             this,
-            UiStrings.Format("Code_MainWindow_0HasUnsavedChangesFrom1", Path.GetFileName(filePath), when),
+            UiStrings.Format("MainWindow_RecoverChangesPrompt", Path.GetFileName(filePath), when),
             "SQLBI Whiteboard",
             MessageBoxButton.YesNoCancel,
             MessageBoxImage.Question);
@@ -9037,7 +9037,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotOpenBoard"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotOpenBoardTitle"), exception);
         }
     }
 
@@ -9173,7 +9173,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotCopySelection"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotCopyTitle"), exception);
         }
     }
 
@@ -9281,9 +9281,9 @@ public partial class MainWindow : Window
                         if (new FileInfo(path).Length > DroppedFileImport.MaximumTextBytes)
                         {
                             ShowError(
-                                UiStrings.Get("Code_MainWindow_CouldNotDropFile"),
+                                UiStrings.Get("MainWindow_CouldNotDropTitle"),
                                 new InvalidOperationException($"{Path.GetFileName(path)} is too large to import as text.")
-                                    .WithUserMessage("Code_MainWindow_0IsTooLargeToImport", Path.GetFileName(path)));
+                                    .WithUserMessage("MainWindow_FileTooLarge", Path.GetFileName(path)));
                             continue;
                         }
 
@@ -9311,7 +9311,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotDropFile"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotDropTitle"), exception);
         }
     }
 
@@ -9328,7 +9328,7 @@ public partial class MainWindow : Window
             MessageBox.Show(
                 this,
                 PowerPointDeck.NotInstalledMessage,
-                UiStrings.Get("Code_MainWindow_ImportPowerpoint"),
+                UiStrings.Get("PowerPointImport_MessageTitle"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
             return;
@@ -9423,7 +9423,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotImportMicrosoftWhiteboard"), exception);
+            ShowError(UiStrings.Get("MicrosoftImport_CouldNotImportTitle"), exception);
             return;
         }
         finally
@@ -9435,8 +9435,8 @@ public partial class MainWindow : Window
         {
             MessageBox.Show(
                 this,
-                UiStrings.Format("Code_MainWindow_0HasNothingToImport", Path.GetFileName(filePath)),
-                UiStrings.Get("Code_MainWindow_ImportMicrosoftWhiteboard"),
+                UiStrings.Format("MicrosoftImport_NothingToImport", Path.GetFileName(filePath)),
+                UiStrings.Get("MicrosoftImport_Title"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
             return;
@@ -9483,8 +9483,8 @@ public partial class MainWindow : Window
                 board.Skipped.Select(pair => UiStrings.Format("MicrosoftImport_SkippedCount", SkippedImportType(pair.Key), pair.Value)));
             MessageBox.Show(
                 this,
-                UiStrings.Format("Code_MainWindow_TheseObjectsHaveNoCounterpartIn", list),
-                UiStrings.Get("Code_MainWindow_ImportMicrosoftWhiteboard"),
+                UiStrings.Format("MicrosoftImport_SkippedObjects", list),
+                UiStrings.Get("MicrosoftImport_Title"),
                 MessageBoxButton.OK,
                 MessageBoxImage.Information);
         }
@@ -9492,8 +9492,8 @@ public partial class MainWindow : Window
 
     private static string SkippedImportType(string type) => type switch
     {
-        "Template items" => UiStrings.Get("Code_MicrosoftWhiteboardExport_TemplateItems"),
-        "Group items" => UiStrings.Get("Code_MicrosoftWhiteboardExport_GroupItems"),
+        "Template items" => UiStrings.Get("MicrosoftImport_SkippedTemplateItems"),
+        "Group items" => UiStrings.Get("MicrosoftImport_SkippedGroupItems"),
         "CustomElement" => UiStrings.Get("MicrosoftImport_SkippedCustomObject"),
         "WorkItem" => UiStrings.Get("MicrosoftImport_SkippedWorkItem"),
         "Frame" => UiStrings.Get("MicrosoftImport_SkippedFrame"),
@@ -9542,7 +9542,7 @@ public partial class MainWindow : Window
         }
         catch (Exception exception)
         {
-            ShowError(UiStrings.Get("Code_MainWindow_CouldNotImportWhiteboard"), exception);
+            ShowError(UiStrings.Get("MainWindow_CouldNotImportWhiteboardTitle"), exception);
         }
     }
 

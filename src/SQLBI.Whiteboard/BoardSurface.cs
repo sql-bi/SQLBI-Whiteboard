@@ -776,7 +776,7 @@ internal sealed class BoardSurface : FrameworkElement
         var tab = ToScreenRectangle(frame.TabRect(camera.Zoom), camera);
         drawingContext.DrawRectangle(FrameBrush, null, tab);
         var title = new FormattedText(
-            string.IsNullOrWhiteSpace(frame.Title) ? UiStrings.Get("Code_BoardSurface_Slide") : frame.Title,
+            string.IsNullOrWhiteSpace(frame.Title) ? UiStrings.Get("Board_FrameFallbackTitle") : frame.Title,
             App.DocumentTextCulture,
             FlowDirection.LeftToRight,
             FrameTypeface,

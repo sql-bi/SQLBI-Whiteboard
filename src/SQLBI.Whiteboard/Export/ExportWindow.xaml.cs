@@ -114,38 +114,38 @@ public partial class ExportWindow : Window
         FormatCombo.Items.Add(new Choice("PDF", ExportFormat.Pdf));
         Select(FormatCombo, _settings.Format);
 
-        PageContentCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Picture"), ExportPageContent.Picture));
-        PageContentCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Vector"), ExportPageContent.Vector));
+        PageContentCombo.Items.Add(new Choice(UiStrings.Get("Export_PictureContent"), ExportPageContent.Picture));
+        PageContentCombo.Items.Add(new Choice(UiStrings.Get("Export_VectorContent"), ExportPageContent.Vector));
         Select(PageContentCombo, _settings.PageContent);
 
-        PageSizeCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_A4Landscape"), ExportPageSize.A4));
-        PageSizeCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_LetterLandscape"), ExportPageSize.Letter));
+        PageSizeCombo.Items.Add(new Choice(UiStrings.Get("Export_A4Landscape"), ExportPageSize.A4));
+        PageSizeCombo.Items.Add(new Choice(UiStrings.Get("Export_LetterLandscape"), ExportPageSize.Letter));
         Select(PageSizeCombo, _settings.PageSize);
         FooterSwitch.IsChecked = _settings.IncludeFooter;
 
-        PageModelCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_OneSlidePerArea"), ExportPageModel.OnePerArea));
-        PageModelCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_WholeBoardOnOneSlide"), ExportPageModel.WholeBoard));
+        PageModelCombo.Items.Add(new Choice(UiStrings.Get("Export_OneSlidePerArea"), ExportPageModel.OnePerArea));
+        PageModelCombo.Items.Add(new Choice(UiStrings.Get("Export_WholeBoardOnOneSlide"), ExportPageModel.WholeBoard));
         Select(PageModelCombo, _settings.PageModel);
 
-        OrderCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_DrawingOrder"), AreaOrder.Drawing));
-        OrderCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_ReadingOrder"), AreaOrder.Reading));
+        OrderCombo.Items.Add(new Choice(UiStrings.Get("Export_DrawingOrder"), AreaOrder.Drawing));
+        OrderCombo.Items.Add(new Choice(UiStrings.Get("Export_ReadingOrder"), AreaOrder.Reading));
         Select(OrderCombo, _settings.Order);
 
         foreach (var points in ExportSettings.SmallestTextChoices)
         {
             SmallestTextCombo.Items.Add(new Choice(
-                UiStrings.Format("Code_ExportWindow_0Pt", points.ToString(CultureInfo.CurrentCulture)),
+                UiStrings.Format("Export_PointSize", points.ToString(CultureInfo.CurrentCulture)),
                 points));
         }
 
         Select(SmallestTextCombo, _settings.SmallestTextPoints);
 
-        ContentCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Picture"), ExportSlideContent.Picture));
-        ContentCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Editable"), ExportSlideContent.Editable));
+        ContentCombo.Items.Add(new Choice(UiStrings.Get("Export_PictureContent"), ExportSlideContent.Picture));
+        ContentCombo.Items.Add(new Choice(UiStrings.Get("Export_EditableContent"), ExportSlideContent.Editable));
         Select(ContentCombo, _settings.SlideContent);
 
-        AspectCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Widescreen169"), ExportSlideAspect.Wide));
-        AspectCombo.Items.Add(new Choice(UiStrings.Get("Code_ExportWindow_Standard43"), ExportSlideAspect.Standard));
+        AspectCombo.Items.Add(new Choice(UiStrings.Get("Export_WidescreenAspect"), ExportSlideAspect.Wide));
+        AspectCombo.Items.Add(new Choice(UiStrings.Get("Export_StandardAspect"), ExportSlideAspect.Standard));
         Select(AspectCombo, _settings.SlideAspect);
 
         GapSlider.Value = _settings.GapThreshold;
@@ -209,7 +209,7 @@ public partial class ExportWindow : Window
         _areas = BoardExporter.Areas(_document, _settings, _titleResolver);
 
         var pdf = _settings.Format == ExportFormat.Pdf;
-        PageModelLabel.Text = pdf ? UiStrings.Get("Code_ExportWindow_Pages") : UiStrings.Get("Code_ExportWindow_Slides");
+        PageModelLabel.Text = pdf ? UiStrings.Get("Export_PagesLabel") : UiStrings.Get("Export_SlidesLabel");
         RelabelPageModel(pdf);
         SmallestTextLabel.Text = UiStrings.Get(pdf ? "Export_SmallestTextOnPage" : "Export_SmallestTextOnSlide");
         OverviewLabel.Text = UiStrings.Get(pdf ? "Export_OverviewPageFirst" : "Export_OverviewSlideFirst");
@@ -276,9 +276,9 @@ public partial class ExportWindow : Window
         var selected = Selected(PageModelCombo, ExportPageModel.OnePerArea);
         PageModelCombo.Items.Clear();
         PageModelCombo.Items.Add(new Choice(UiStrings.Get(pdf
-            ? "Export_OnePagePerArea" : "Code_ExportWindow_OneSlidePerArea"), ExportPageModel.OnePerArea));
+            ? "Export_OnePagePerArea" : "Export_OneSlidePerArea"), ExportPageModel.OnePerArea));
         PageModelCombo.Items.Add(new Choice(UiStrings.Get(pdf
-            ? "Export_WholeBoardOnOnePage" : "Code_ExportWindow_WholeBoardOnOneSlide"), ExportPageModel.WholeBoard));
+            ? "Export_WholeBoardOnOnePage" : "Export_WholeBoardOnOneSlide"), ExportPageModel.WholeBoard));
         Select(PageModelCombo, selected);
         _suppressChange = false;
     }
@@ -317,13 +317,13 @@ public partial class ExportWindow : Window
         }
 
         var boardName = string.IsNullOrWhiteSpace(_boardPath)
-            ? UiStrings.Get("Code_ExportWindow_UntitledBoard")
+            ? UiStrings.Get("MainWindow_UntitledBoard")
             : Path.GetFileNameWithoutExtension(_boardPath);
         var pdf = _settings.Format == ExportFormat.Pdf;
         var dialog = new SaveFileDialog
         {
-            Title = pdf ? UiStrings.Get("Code_ExportWindow_ExportToPdf") : UiStrings.Get("Code_ExportWindow_ExportToPowerpoint"),
-            Filter = pdf ? UiStrings.Get("Code_ExportWindow_PdfDocumentPdf") : UiStrings.Get("Code_ExportWindow_PowerpointPresentationPptx"),
+            Title = pdf ? UiStrings.Get("Export_SavePdfTitle") : UiStrings.Get("Export_SavePowerPointTitle"),
+            Filter = pdf ? UiStrings.Get("Export_PdfFilter") : UiStrings.Get("Export_PptxFilter"),
             DefaultExt = pdf ? ".pdf" : ".pptx",
             AddExtension = true,
             FileName = boardName + (pdf ? ".pdf" : ".pptx"),
@@ -364,7 +364,7 @@ public partial class ExportWindow : Window
         }
         catch (Exception exception)
         {
-            MessageBox.Show(this, exception.UserMessage(), UiStrings.Get("Code_ExportWindow_CouldNotExport"), MessageBoxButton.OK, MessageBoxImage.Error);
+            MessageBox.Show(this, exception.UserMessage(), UiStrings.Get("Export_CouldNotExportTitle"), MessageBoxButton.OK, MessageBoxImage.Error);
             SetBusy(false);
             Rebuild();
         }

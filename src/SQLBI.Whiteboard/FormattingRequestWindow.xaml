@@ -27,7 +27,7 @@
                    FontSize="13">
             <Hyperlink x:Name="VoteLink"
                        RequestNavigate="VoteLink_RequestNavigate">
-                <Run Text="{loc:Text Xaml_FormattingRequestWindow_VoteOnGitHub}" />
+                <Run Text="{loc:Text FormattingRequest_VoteOnGitHub}" />
             </Hyperlink>
         </TextBlock>
         <TextBlock x:Name="BrowserFailedText"
@@ -37,7 +37,7 @@
                    Foreground="#FF374151"
                    TextWrapping="Wrap"
                    Visibility="Collapsed"
-                   Text="{loc:Text Xaml_FormattingRequestWindow_WindowsCouldNotOpenABrowserCopy}" />
+                   Text="{loc:Text FormattingRequest_BrowserFailed}" />
         <TextBox x:Name="AddressBox"
                  Margin="0,8,0,0"
                  Padding="6,4"
@@ -53,7 +53,7 @@
                     MinHeight="30"
                     IsDefault="True"
                     IsCancel="True"
-                    Content="{loc:Text Xaml_FormattingRequestWindow_Close}"
+                    Content="{loc:Text FormattingRequest_Close}"
                     Click="CloseButton_Click" />
         </StackPanel>
     </StackPanel>

@@ -316,7 +316,7 @@ public partial class PropertyBar : UserControl
     private void BuildOverflow()
     {
         _overflowButton.Style = (Style)FindResource("PropertyBarButton");
-        _overflowButton.ToolTip = UiStrings.Get("Code_PropertyBar_More");
+        _overflowButton.ToolTip = UiStrings.Get("PropertyBar_MoreTooltip");
         _overflowButton.Content = new System.Windows.Shapes.Path
         {
             Width = 18,
@@ -409,13 +409,13 @@ public partial class PropertyBar : UserControl
     /// </summary>
     private static IReadOnlyList<(SelectionCommand Command, string Name, string Shortcut)> OverflowItems { get; } =
     [
-        (SelectionCommand.Delete, UiStrings.Get("Code_PropertyBar_Delete"), "Delete"),
-        (SelectionCommand.Copy, UiStrings.Get("Code_PropertyBar_Copy"), "Ctrl+C"),
-        (SelectionCommand.Duplicate, UiStrings.Get("Code_PropertyBar_Duplicate"), "Ctrl+D"),
-        (SelectionCommand.BringToFront, UiStrings.Get("Code_PropertyBar_BringToFront"), string.Empty),
-        (SelectionCommand.BringForward, UiStrings.Get("Code_PropertyBar_BringForward"), string.Empty),
-        (SelectionCommand.SendBackward, UiStrings.Get("Code_PropertyBar_SendBackward"), string.Empty),
-        (SelectionCommand.SendToBack, UiStrings.Get("Code_PropertyBar_SendToBack"), string.Empty),
+        (SelectionCommand.Delete, UiStrings.Get("PropertyBar_Delete"), "Delete"),
+        (SelectionCommand.Copy, UiStrings.Get("PropertyBar_Copy"), "Ctrl+C"),
+        (SelectionCommand.Duplicate, UiStrings.Get("PropertyBar_Duplicate"), "Ctrl+D"),
+        (SelectionCommand.BringToFront, UiStrings.Get("PropertyBar_BringToFront"), string.Empty),
+        (SelectionCommand.BringForward, UiStrings.Get("PropertyBar_BringForward"), string.Empty),
+        (SelectionCommand.SendBackward, UiStrings.Get("PropertyBar_SendBackward"), string.Empty),
+        (SelectionCommand.SendToBack, UiStrings.Get("PropertyBar_SendToBack"), string.Empty),
     ];
 
     private PropertyBarRow BuildColorRow()
@@ -465,7 +465,7 @@ public partial class PropertyBar : UserControl
                 Height = 34,
                 Content = preview,
                 Tag = thickness,
-                ToolTip = UiStrings.Format("Code_MainWindow_Size00", thickness),
+                ToolTip = UiStrings.Format("Toolbar_SizeTooltip", thickness),
             };
             button.Click += (_, _) => ThicknessChosen?.Invoke(thickness);
             host.Children.Add(button);
@@ -517,7 +517,7 @@ public partial class PropertyBar : UserControl
             VerticalAlignment = VerticalAlignment.Center,
             FontFamily = new FontFamily("Segoe UI"),
             FontSize = 13,
-            ToolTip = UiStrings.Get("Code_PropertyBar_Font"),
+            ToolTip = UiStrings.Get("PropertyBar_FontTooltip"),
         };
         fonts.SelectionChanged += (_, _) =>
         {
@@ -539,7 +539,7 @@ public partial class PropertyBar : UserControl
             VerticalAlignment = VerticalAlignment.Center,
             FontFamily = new FontFamily("Segoe UI"),
             FontSize = 13,
-            ToolTip = UiStrings.Get("Code_PropertyBar_Size"),
+            ToolTip = UiStrings.Get("PropertyBar_SizeTooltip"),
         };
         sizes.SelectionChanged += (_, _) =>
         {
@@ -550,9 +550,9 @@ public partial class PropertyBar : UserControl
         };
         host.Children.Add(sizes);
 
-        ToggleButton bold = StyleToggle(UiStrings.Get("Code_PropertyBar_B"), UiStrings.Get("Code_PropertyBar_Bold"), FontWeights.Bold, FontStyles.Normal, false);
-        ToggleButton italic = StyleToggle(UiStrings.Get("Code_PropertyBar_I"), UiStrings.Get("Code_PropertyBar_Italic"), FontWeights.Normal, FontStyles.Italic, false);
-        ToggleButton underline = StyleToggle(UiStrings.Get("Code_PropertyBar_U"), UiStrings.Get("Code_PropertyBar_Underline"), FontWeights.Normal, FontStyles.Normal, true);
+        ToggleButton bold = StyleToggle(UiStrings.Get("PropertyBar_BoldGlyph"), UiStrings.Get("PropertyBar_Bold"), FontWeights.Bold, FontStyles.Normal, false);
+        ToggleButton italic = StyleToggle(UiStrings.Get("PropertyBar_ItalicGlyph"), UiStrings.Get("PropertyBar_Italic"), FontWeights.Normal, FontStyles.Italic, false);
+        ToggleButton underline = StyleToggle(UiStrings.Get("PropertyBar_UnderlineGlyph"), UiStrings.Get("PropertyBar_Underline"), FontWeights.Normal, FontStyles.Normal, true);
         bold.Click += (_, _) => FontStyleChosen?.Invoke(LabelFontStyle.Bold, bold.IsChecked == true);
         italic.Click += (_, _) => FontStyleChosen?.Invoke(LabelFontStyle.Italic, italic.IsChecked == true);
         underline.Click += (_, _) =>
@@ -590,7 +590,7 @@ public partial class PropertyBar : UserControl
         var host = new StackPanel { Orientation = Orientation.Horizontal };
         host.Children.Add(new TextBlock
         {
-            Text = UiStrings.Get("Code_PropertyBar_A"),
+            Text = UiStrings.Get("PropertyBar_TextColorGlyph"),
             FontFamily = new FontFamily("Georgia"),
             FontSize = 15,
             FontWeight = FontWeights.Bold,
@@ -617,10 +617,10 @@ public partial class PropertyBar : UserControl
             Style = (Style)FindResource("PropertyBarButton"),
             Width = 52,
             Margin = new Thickness(6, 0, 0, 0),
-            ToolTip = Shortcuts.Tooltip(UiStrings.Get("Code_PropertyBar_TypeInTheShapeF2"), "F2"),
+            ToolTip = Shortcuts.Tooltip(UiStrings.Get("PropertyBar_EditTextTooltip"), "F2"),
             Content = new TextBlock
             {
-                Text = UiStrings.Get("Code_ImportDocument_Text"),
+                Text = UiStrings.Get("Board_Text"),
                 FontFamily = new FontFamily("Segoe UI"),
                 FontSize = 13,
                 HorizontalAlignment = HorizontalAlignment.Center,
@@ -677,8 +677,8 @@ public partial class PropertyBar : UserControl
     private PropertyBarRow BuildRotateRow()
     {
         var host = new StackPanel { Orientation = Orientation.Horizontal };
-        host.Children.Add(RotateButton("↶", UiStrings.Get("Code_PropertyBar_Turn45Anticlockwise"), -45));
-        host.Children.Add(RotateButton("↷", UiStrings.Get("Code_PropertyBar_Turn45Clockwise"), 45));
+        host.Children.Add(RotateButton("↶", UiStrings.Get("PropertyBar_RotateLeftTooltip"), -45));
+        host.Children.Add(RotateButton("↷", UiStrings.Get("PropertyBar_RotateRightTooltip"), 45));
         return new PropertyBarRow
         {
             Content = host,
@@ -784,8 +784,8 @@ public partial class PropertyBar : UserControl
                 Style = (Style)FindResource("ColorSwatchButton"),
                 Background = fill is { } argb ? ToFrozenBrush(argb) : Brushes.Transparent,
                 ToolTip = fill is null
-                    ? UiStrings.Get("Code_PropertyBar_NoFill")
-                    : UiStrings.Format("Code_PropertyBar_0Fill",
+                    ? UiStrings.Get("PropertyBar_NoFill")
+                    : UiStrings.Format("PropertyBar_FillTooltip",
                         InkPalettes.Pen.First(swatch => ShapeSettings.Tint(swatch.Argb) == fill).DisplayName),
                 Tag = fill,
             };
@@ -898,8 +898,8 @@ public partial class PropertyBar : UserControl
 
     private static IReadOnlyList<(bool Auto, string Name, string Tip)> AnchorModes { get; } =
     [
-        (false, UiStrings.Get("Code_PropertyBar_Fixed"), UiStrings.Get("Code_PropertyBar_KeepEachEndWhereItWas")),
-        (true, UiStrings.Get("Code_PowerPointImportWindow_Auto"), UiStrings.Get("Code_PropertyBar_MoveEachEndToTheSide")),
+        (false, UiStrings.Get("PropertyBar_FixedEnds"), UiStrings.Get("PropertyBar_FixedEndsTooltip")),
+        (true, UiStrings.Get("PowerPointImport_Auto"), UiStrings.Get("PropertyBar_AutoEndsTooltip")),
     ];
 
     /// <summary>
@@ -908,9 +908,9 @@ public partial class PropertyBar : UserControl
     /// </summary>
     public static IReadOnlyList<(ConnectorKind Kind, string Name)> ConnectorKinds { get; } =
     [
-        (ConnectorKind.Line, UiStrings.Get("Code_PropertyBar_Line")),
-        (ConnectorKind.Arrow, UiStrings.Get("Code_PropertyBar_Arrow")),
-        (ConnectorKind.CurvedArrow, UiStrings.Get("Code_PropertyBar_CurvedArrow")),
+        (ConnectorKind.Line, UiStrings.Get("PropertyBar_LineConnector")),
+        (ConnectorKind.Arrow, UiStrings.Get("PropertyBar_ArrowConnector")),
+        (ConnectorKind.CurvedArrow, UiStrings.Get("PropertyBar_CurvedArrow")),
     ];
 
     public static string ConnectorGeometryKey(ConnectorKind kind) => kind switch

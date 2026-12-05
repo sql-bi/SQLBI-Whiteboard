@@ -54,7 +54,7 @@
                                      Panel.ZIndex="15" />
 
             <local:TouchInkCanvas x:Name="InkSurface"
-                       AutomationProperties.Name="{loc:Text Xaml_MainWindow_BoardCanvas}"
+                       AutomationProperties.Name="{loc:Text MainWindow_BoardCanvasName}"
                        Background="Transparent"
                        EditingMode="Ink"
                        EditingModeInverted="None"
@@ -105,8 +105,8 @@
                         <Button x:Name="PauseLiveViewButton"
                                 Grid.Column="0"
                                 Style="{StaticResource LiveViewOverlayButton}"
-                                ToolTip="{loc:Text Xaml_MainWindow_FreezeLiveView}"
-                                AutomationProperties.Name="{loc:Text Xaml_MainWindow_FreezeLiveView}"
+                                ToolTip="{loc:Text LiveView_FreezeButton}"
+                                AutomationProperties.Name="{loc:Text LiveView_FreezeButton}"
                                 Click="PauseLiveViewButton_Click">
                             <Path Width="20"
                                   Height="20"
@@ -117,8 +117,8 @@
                         <Button x:Name="PlayLiveViewButton"
                                 Grid.Column="2"
                                 Style="{StaticResource LiveViewOverlayButton}"
-                                ToolTip="{loc:Text Xaml_MainWindow_ResumeLiveView}"
-                                AutomationProperties.Name="{loc:Text Xaml_MainWindow_ResumeLiveView}"
+                                ToolTip="{loc:Text LiveView_ResumeButton}"
+                                AutomationProperties.Name="{loc:Text LiveView_ResumeButton}"
                                 Click="PlayLiveViewButton_Click">
                             <Path Width="20"
                                   Height="20"
@@ -131,8 +131,8 @@
                                 ClickMode="Release"
                                 ToolTipService.ShowOnDisabled="True"
                                 Style="{StaticResource LiveViewOverlayButton}"
-                                ToolTip="{loc:Text Xaml_MainWindow_GoToSourceWindow}"
-                                AutomationProperties.Name="{loc:Text Xaml_MainWindow_GoToLiveViewSourceWindow}"
+                                ToolTip="{loc:Text LiveView_GoToSourceButton}"
+                                AutomationProperties.Name="{loc:Text LiveView_GoToSourceName}"
                                 Click="JumpLiveViewButton_Click">
                             <Path Width="20" Height="20" Stretch="Uniform"
                                   Stroke="{StaticResource ToolbarIconBrush}" StrokeThickness="2"
@@ -230,8 +230,8 @@
                           Width="132"
                           Height="22"
                           Visibility="Collapsed"
-                          ToolTip="{loc:Text Xaml_MainWindow_SnippetType}"
-                          AutomationProperties.Name="{loc:Text Xaml_MainWindow_SnippetType}"
+                          ToolTip="{loc:Text TextContainer_SnippetTypeTooltip}"
+                          AutomationProperties.Name="{loc:Text TextContainer_SnippetTypeTooltip}"
                           SelectionChanged="LanguageChipCombo_SelectionChanged"
                           PreviewMouseDown="LanguageChipCombo_PreviewMouseDown"
                           PreviewMouseWheel="TextEditorBorder_PreviewMouseWheel" />
@@ -309,7 +309,7 @@
                                                 Orientation="Horizontal">
                                         <ToggleButton x:Name="DualPenButton"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_Pen}"
+                                                      ToolTip="{loc:Text Toolbar_PenTooltip}"
                                                       Click="DualPenButton_Click">
                                             <Path Width="20"
                                                   Height="20"
@@ -319,7 +319,7 @@
                                         </ToggleButton>
                                         <ToggleButton x:Name="DualCalligraphyButton"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_Calligraphy}"
+                                                      ToolTip="{loc:Text Toolbar_CalligraphyTooltip}"
                                                       Click="DualCalligraphyButton_Click">
                                             <Path Width="20"
                                                   Height="20"
@@ -353,7 +353,7 @@
                                         <ToggleButton x:Name="DualInsertButton"
                                                       DockPanel.Dock="Right"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_InsertAShape}"
+                                                      ToolTip="{loc:Text Toolbar_InsertTooltip}"
                                                       Visibility="Collapsed"
                                                       Click="InsertToolButton_Click">
                                             <Path Width="20"
@@ -365,8 +365,8 @@
                                         <ToggleButton x:Name="DualSelectButton"
                                                       DockPanel.Dock="Right"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_SelectHoldOrTapAgainForLasso}"
-                                                      AutomationProperties.Name="{loc:Text Xaml_MainWindow_Select}"
+                                                      ToolTip="{loc:Text Toolbar_SelectToolTooltip}"
+                                                      AutomationProperties.Name="{loc:Text Toolbar_SelectToolName}"
                                                       Click="SelectToolButton_Click"
                                                       PreviewMouseLeftButtonDown="SelectButton_PreviewMouseLeftButtonDown"
                                                       PreviewMouseLeftButtonUp="SelectButton_PreviewMouseLeftButtonUp"
@@ -387,7 +387,7 @@
                                                 Orientation="Horizontal">
                                         <ToggleButton x:Name="DualHighlighterButton"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_Highlighter}"
+                                                      ToolTip="{loc:Text Toolbar_Highlighter}"
                                                       Click="DualHighlighterButton_Click">
                                             <Path Width="20"
                                                   Height="20"
@@ -397,7 +397,7 @@
                                         </ToggleButton>
                                         <ToggleButton x:Name="DualLaserButton"
                                                       Style="{StaticResource ToolbarIconButton}"
-                                                      ToolTip="{loc:Text Xaml_MainWindow_LaserPointer}"
+                                                      ToolTip="{loc:Text Toolbar_LaserPointer}"
                                                       Click="LaserToolButton_Click">
                                             <Path Width="20"
                                                   Height="20"
@@ -424,7 +424,7 @@
                                     Orientation="Horizontal">
                             <ToggleButton x:Name="PenToolButton"
                                           Style="{StaticResource ToolbarIconButton}"
-                                          ToolTip="{loc:Text Xaml_MainWindow_Pen}"
+                                          ToolTip="{loc:Text Toolbar_PenTooltip}"
                                           Click="PenToolButton_Click">
                                 <Grid Width="24"
                                       Height="24">
@@ -456,7 +456,7 @@
                         </StackPanel>
                         <ToggleButton x:Name="HighlighterToolButton"
                                       Style="{StaticResource ToolbarIconButton}"
-                                      ToolTip="{loc:Text Xaml_MainWindow_Highlighter}"
+                                      ToolTip="{loc:Text Toolbar_Highlighter}"
                                       Click="HighlighterToolButton_Click">
                             <Grid Width="24"
                                   Height="24">
@@ -479,8 +479,8 @@
                                     Orientation="Horizontal">
                             <ToggleButton x:Name="SelectToolButton"
                                           Style="{StaticResource ToolbarIconButton}"
-                                          ToolTip="{loc:Text Xaml_MainWindow_SelectHoldOrTapAgainForLasso}"
-                                          AutomationProperties.Name="{loc:Text Xaml_MainWindow_Select}"
+                                          ToolTip="{loc:Text Toolbar_SelectToolTooltip}"
+                                          AutomationProperties.Name="{loc:Text Toolbar_SelectToolName}"
                                           Click="SelectToolButton_Click"
                                           PreviewMouseLeftButtonDown="SelectButton_PreviewMouseLeftButtonDown"
                                           PreviewMouseLeftButtonUp="SelectButton_PreviewMouseLeftButtonUp"
@@ -498,7 +498,7 @@
                                  the default toolbar is the width it has always been. -->
                             <ToggleButton x:Name="SelectChevronButton"
                                           Style="{StaticResource ToolbarChevronButton}"
-                                          ToolTip="{loc:Text Xaml_MainWindow_RectangleOrLasso}"
+                                          ToolTip="{loc:Text Toolbar_AreaToolTooltip}"
                                           Visibility="Collapsed"
                                           Click="SelectChevronButton_Click">
                                 <Path Width="10"
@@ -510,8 +510,8 @@
                         </StackPanel>
                         <ToggleButton x:Name="InsertToolButton"
                                       Style="{StaticResource ToolbarIconButton}"
-                                      ToolTip="{loc:Text Xaml_MainWindow_InsertAShape}"
-                                      AutomationProperties.Name="{loc:Text Xaml_MainWindow_Insert}"
+                                      ToolTip="{loc:Text Toolbar_InsertTooltip}"
+                                      AutomationProperties.Name="{loc:Text Toolbar_InsertName}"
                                       Visibility="Collapsed"
                                       Click="InsertToolButton_Click">
                             <Path Width="20"
@@ -529,7 +529,7 @@
                         <StackPanel Orientation="Horizontal">
                             <ToggleButton x:Name="PickerPenButton"
                                           Style="{StaticResource ToolbarIconButton}"
-                                          ToolTip="{loc:Text Xaml_MainWindow_Pen}"
+                                          ToolTip="{loc:Text Toolbar_PenTooltip}"
                                           Click="PenNibButton_Click">
                                 <Path Width="20"
                                       Height="20"
@@ -539,7 +539,7 @@
                             </ToggleButton>
                             <ToggleButton x:Name="PickerCalligraphyButton"
                                           Style="{StaticResource ToolbarIconButton}"
-                                          ToolTip="{loc:Text Xaml_MainWindow_Calligraphy}"
+                                          ToolTip="{loc:Text Toolbar_CalligraphyTooltip}"
                                           Click="CalligraphyNibButton_Click">
                                 <Path Width="20"
                                       Height="20"
@@ -587,8 +587,8 @@
                             Visibility="Collapsed">
                     <ToggleButton x:Name="EraserToolButton"
                                   Style="{StaticResource ToolbarIconButton}"
-                                  ToolTip="{loc:Text Xaml_MainWindow_Eraser}"
-                                  AutomationProperties.Name="{loc:Text Xaml_MainWindow_Eraser}"
+                                  ToolTip="{loc:Text Toolbar_Eraser}"
+                                  AutomationProperties.Name="{loc:Text Toolbar_Eraser}"
                                   Click="EraserToolButton_Click">
                         <Path Width="20"
                               Height="20"
@@ -598,8 +598,8 @@
                     </ToggleButton>
                     <ToggleButton x:Name="PanToolButton"
                                   Style="{StaticResource ToolbarIconButton}"
-                                  ToolTip="{loc:Text Xaml_MainWindow_PanHHoldSpaceOrDragWith}"
-                                  AutomationProperties.Name="{loc:Text Xaml_MainWindow_Pan}"
+                                  ToolTip="{loc:Text Toolbar_PanTooltip}"
+                                  AutomationProperties.Name="{loc:Text Toolbar_Pan}"
                                   Click="PanToolButton_Click">
                         <Path Width="20"
                               Height="20"
@@ -650,7 +650,7 @@
                     </Grid.RowDefinitions>
                     <Button x:Name="InsertPaletteCloseButton"
                             Style="{StaticResource PaletteCloseButton}"
-                            ToolTip="{loc:Text Xaml_MainWindow_PutTheseToolsBackOnTheInsert}"
+                            ToolTip="{loc:Text InsertPalette_CloseTooltip}"
                             Click="InsertPaletteCloseButton_Click">
                         <Path Width="8"
                               Height="8"
@@ -662,7 +662,7 @@
                             Grid.Row="1"
                             Background="Transparent"
                             Cursor="SizeAll"
-                            ToolTip="{loc:Text Xaml_MainWindow_DragToMoveThePalette}"
+                            ToolTip="{loc:Text InsertPalette_GripTooltip}"
                             PreviewMouseLeftButtonDown="InsertPaletteGrip_PreviewMouseLeftButtonDown"
                             PreviewMouseMove="InsertPaletteGrip_PreviewMouseMove"
                             PreviewMouseLeftButtonUp="InsertPaletteGrip_PreviewMouseLeftButtonUp"

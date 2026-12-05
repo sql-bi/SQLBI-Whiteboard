@@ -131,7 +131,7 @@ internal static class PreferencesSmokeTests
         bar.Update([shape]);
         var fillButton = Descendants(bar).OfType<ToggleButton>().Single(button => Equals(button.Tag, fill));
         Assert(fillButton.ToolTip is string tooltip &&
-            tooltip == UiStrings.Format("Code_PropertyBar_0Fill", color.DisplayName),
+            tooltip == UiStrings.Format("PropertyBar_FillTooltip", color.DisplayName),
             "Fill tooltips must use the localized color name.");
     }
 

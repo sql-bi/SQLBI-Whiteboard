@@ -31,15 +31,15 @@ public partial class UnsavedChangesWindow : Window
     public UnsavedChangesWindow(string boardName, bool hasLiveView)
     {
         InitializeComponent();
-        HeadingText.Text = UiStrings.Format("Code_UnsavedChangesWindow_0HasUnsavedChanges", boardName);
-        SaveDetail.Text = UiStrings.Format("Code_UnsavedChangesWindow_WriteTheChangesTo0", boardName);
+        HeadingText.Text = UiStrings.Format("UnsavedChanges_Heading", boardName);
+        SaveDetail.Text = UiStrings.Format("UnsavedChanges_SaveDetail", boardName);
 
         // Only worth saying where there is a feed to lose. On a board without one it would
         // be a sentence about a feature the reader is not using, in the row they are most
         // likely to want when they have hit the wrong thing.
         CancelDetail.Text = hasLiveView
-            ? UiStrings.Get("Code_UnsavedChangesWindow_GoBackToTheBoardThe")
-            : UiStrings.Get("Code_UnsavedChangesWindow_GoBackToTheBoardAnd");
+            ? UiStrings.Get("UnsavedChanges_CancelDetailLiveView")
+            : UiStrings.Get("UnsavedChanges_CancelDetail");
     }
 
     /// <summary>

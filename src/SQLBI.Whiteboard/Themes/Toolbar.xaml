@@ -281,7 +281,7 @@
         <Setter Property="Margin"
                 Value="0,0,2,0" />
         <Setter Property="ToolTip"
-                Value="{loc:Text Xaml_Toolbar_PenOrCalligraphy}" />
+                Value="{loc:Text Toolbar_PenOrCalligraphyTooltip}" />
     </Style>
 
     <!--

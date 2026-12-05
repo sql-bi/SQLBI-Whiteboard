@@ -25,10 +25,10 @@ internal static class MermaidSource
 
     public static string? Validate(string source)
     {
-        if (source.Length > MaximumCharacters) return UiStrings.Get("Code_MermaidDiagram_WhiteboardAcceptsUpTo12000");
+        if (source.Length > MaximumCharacters) return UiStrings.Get("Mermaid_DiagramTooLong");
         if (source.Contains("%%{", StringComparison.Ordinal) || source.TrimStart().StartsWith("---", StringComparison.Ordinal))
-            return UiStrings.Get("Code_MermaidDiagram_DiagramConfigurationDirectivesAreNotSupported");
-        if (string.IsNullOrWhiteSpace(source)) return UiStrings.Get("Code_MermaidDiagram_EnterMermaidDiagramSourceInsideThis");
+            return UiStrings.Get("Mermaid_DirectivesNotSupported");
+        if (string.IsNullOrWhiteSpace(source)) return UiStrings.Get("Mermaid_EmptyDiagramHint");
         // The bundled engine owns syntax detection, including aliases and beta types.
         return null;
     }

@@ -74,7 +74,7 @@ internal static class BoardExporter
 
         if (overview && document.ContentBounds is { } content)
         {
-            progress.Report(new ExportProgress(0, total, UiStrings.Get("Code_BoardExporter_RenderingTheOverview")));
+            progress.Report(new ExportProgress(0, total, UiStrings.Get("Export_RenderingOverviewStatus")));
             await Task.Yield();
             pages.Add(RenderOverview(document, content, areas, liveViewImageSourceProvider));
         }
@@ -98,7 +98,7 @@ internal static class BoardExporter
                 poster ? PosterBoxEdge : PageBoxHeight));
         }
 
-        progress.Report(new ExportProgress(total, total, UiStrings.Get("Code_BoardExporter_WritingTheFile")));
+        progress.Report(new ExportProgress(total, total, UiStrings.Get("Export_WritingFileStatus")));
         Action<Stream> write = pdf
             ? stream => PdfDocumentWriter.Write(stream, pages, new PdfOptions(
                 settings.PageSize == ExportPageSize.Letter ? PdfPageSize.Letter : PdfPageSize.A4,
@@ -112,7 +112,7 @@ internal static class BoardExporter
     }
 
     public static string PageTitle(ExportArea area, string? singlePageTitle) =>
-        area.Title ?? singlePageTitle ?? UiStrings.Format("Code_BoardExporter_Area0", area.Number);
+        area.Title ?? singlePageTitle ?? UiStrings.Format("Export_AreaTitle", area.Number);
 
     private static ExportPage RenderOverview(
         BoardDocument document,
@@ -136,7 +136,7 @@ internal static class BoardExporter
             notes.Append(area.Number).Append(". ").AppendLine(PageTitle(area, null));
         }
 
-        return new ExportPage(UiStrings.Get("Code_BoardExporter_Overview"), notes.ToString().TrimEnd(), WpfImageCodec.EncodePng(bitmap), width, height);
+        return new ExportPage(UiStrings.Get("Export_OverviewTitle"), notes.ToString().TrimEnd(), WpfImageCodec.EncodePng(bitmap), width, height);
     }
 
     private static ExportPage RenderArea(

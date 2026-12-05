@@ -118,7 +118,7 @@ public sealed partial class MicrosoftWhiteboardExport
     {
         CommentTitle => UiStrings.Get("MicrosoftImport_Comment"),
         ListTitle => UiStrings.Get("MicrosoftImport_List"),
-        WorkItemTitle => UiStrings.Get("Code_MicrosoftWhiteboardExport_WorkItem"),
+        WorkItemTitle => UiStrings.Get("MicrosoftImport_WorkItem"),
         "Link" => UiStrings.Get("MicrosoftImport_Link"),
         _ => title,
     };

@@ -75,7 +75,7 @@ public static class SlideDeckLayout
     /// </summary>
     public static string FrameTitle(int number, string? title) =>
         string.IsNullOrWhiteSpace(title)
-            ? UiStrings.Format("Code_SlideDeckLayout_0Slide1", number, number)
+            ? UiStrings.Format("PowerPointImport_UntitledSlideFrame", number, number)
             : $"{number}. {CollapseWhitespace(title)}";
 
     private static string CollapseWhitespace(string text) =>

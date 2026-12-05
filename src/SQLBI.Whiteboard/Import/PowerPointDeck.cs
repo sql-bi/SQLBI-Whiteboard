@@ -171,13 +171,13 @@ internal sealed class PowerPointDeck : IAsyncDisposable
     private DeckInfo Open(string path, IProgress<OpenProgress>? progress)
     {
         _startedPowerPoint = Process.GetProcessesByName("POWERPNT").Length == 0;
-        progress?.Report(new OpenProgress(_startedPowerPoint ? UiStrings.Get("Code_PowerPointDeck_StartingPowerpoint") : UiStrings.Get("Code_PowerPointDeck_ConnectingToPowerpoint"), 0, 0));
+        progress?.Report(new OpenProgress(_startedPowerPoint ? UiStrings.Get("PowerPointImport_StartingStatus") : UiStrings.Get("PowerPointImport_ConnectingStatus"), 0, 0));
         var type = Type.GetTypeFromProgID("PowerPoint.Application")
             ?? throw new InvalidOperationException("Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.")
-                .WithUserMessage("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
+                .WithUserMessage("PowerPointImport_NeedsPowerPoint");
         _application = Activator.CreateInstance(type)
             ?? throw new InvalidOperationException("Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.")
-                .WithUserMessage("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
+                .WithUserMessage("PowerPointImport_NeedsPowerPoint");
 
         // PowerPoint has no visible window here, so its alerts are turned off and it
         // reports errors instead. The setting is restored on close, because this may be
@@ -200,7 +200,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
 
         if (_presentation is null)
         {
-            progress?.Report(new OpenProgress(UiStrings.Get("Code_PowerPointDeck_OpeningTheDeck"), 0, 0));
+            progress?.Report(new OpenProgress(UiStrings.Get("PowerPointImport_OpeningStatus"), 0, 0));
             _presentation = _application.Presentations.Open(path, MsoTrue, MsoFalse, MsoFalse);
             _openedPresentation = true;
         }
@@ -217,7 +217,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
         int slideCount = _presentation.Slides.Count;
         for (var number = 1; number <= slideCount; number++)
         {
-            progress?.Report(new OpenProgress(UiStrings.Get("Code_PowerPointDeck_ReadingTheSlides"), number - 1, slideCount));
+            progress?.Report(new OpenProgress(UiStrings.Get("PowerPointImport_ReadingStatus"), number - 1, slideCount));
             dynamic slide = _presentation.Slides[number];
             slides.Add(new DeckSlide(
                 number,
@@ -289,7 +289,7 @@ internal sealed class PowerPointDeck : IAsyncDisposable
     }
 
     public static string NotInstalledMessage =>
-        UiStrings.Get("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
+        UiStrings.Get("PowerPointImport_NeedsPowerPoint");
 
     /// <summary>
     /// One thread, set up for COM, that runs whatever it is handed in order. PowerPoint's

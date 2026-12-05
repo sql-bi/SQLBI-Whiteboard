@@ -64,7 +64,7 @@ public static class PdfDocumentWriter
     private const string FontFamily = "Segoe UI";
     private const string Ellipsis = "…";
     private const string Application = "SQLBI Whiteboard";
-    private static string DefaultTitle => UiStrings.Get("Code_PdfDocumentWriter_Board");
+    private static string DefaultTitle => UiStrings.Get("Export_PdfDefaultTitle");
 
     private static readonly XColor HeaderColor = XColor.FromArgb(0x1F, 0x29, 0x37);
     private static readonly XColor FooterColor = XColor.FromArgb(0x6B, 0x72, 0x80);
@@ -149,7 +149,7 @@ public static class PdfDocumentWriter
 
             var date = DateTime.Today.ToString("d", CultureInfo.CurrentCulture);
             graphics.DrawString(date, footerFont, brush, footer, XStringFormats.BottomCenter);
-            graphics.DrawString(UiStrings.Format("Code_PdfDocumentWriter_0Of1", number, count), footerFont, brush, footer, XStringFormats.BottomRight);
+            graphics.DrawString(UiStrings.Format("Export_PdfPageNumber", number, count), footerFont, brush, footer, XStringFormats.BottomRight);
             bottom = footer.Top - HeaderGap;
         }
 

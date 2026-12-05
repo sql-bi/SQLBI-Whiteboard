@@ -16,8 +16,8 @@ public partial class NoDigitizerWindow : Window
     {
         InitializeComponent();
         ModeText.Text = mouseDrawingEnabled
-            ? UiStrings.Get("Code_NoDigitizerWindow_MouseDrawingIsOnSoThe")
-            : UiStrings.Get("Code_NoDigitizerWindow_MouseDrawingIsTurnedOffSo");
+            ? UiStrings.Get("NoDigitizer_MouseDrawingOnText")
+            : UiStrings.Get("NoDigitizer_MouseDrawingOffText");
         LimitsText.Visibility = mouseDrawingEnabled ? Visibility.Visible : Visibility.Collapsed;
     }
 

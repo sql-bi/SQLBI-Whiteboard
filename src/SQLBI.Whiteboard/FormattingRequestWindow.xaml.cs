@@ -21,10 +21,10 @@ public partial class FormattingRequestWindow : Window
     {
         InitializeComponent();
         _requestUri = requestUri;
-        Title = UiStrings.Format("Code_FormattingRequestWindow_0Formatting", languageName);
-        Heading.Text = UiStrings.Format("Code_FormattingRequestWindow_0FormattingIsNotAvailableYet", languageName);
+        Title = UiStrings.Format("FormattingRequest_Title", languageName);
+        Heading.Text = UiStrings.Format("FormattingRequest_Heading", languageName);
         Body.Text =
-            UiStrings.Format("Code_FormattingRequestWindow_VoteFor0FormattingAndAutomatic", languageName);
+            UiStrings.Format("FormattingRequest_Body", languageName);
         VoteLink.NavigateUri = requestUri;
         AddressBox.Text = requestUri.AbsoluteUri;
     }

@@ -163,7 +163,7 @@ internal sealed class MarkdownTextLayout
         }
         else
         {
-            var notice = PlainText(diagram?.Error ?? UiStrings.Get("Code_MarkdownTextLayout_RenderingMermaidDiagram"), 14);
+            var notice = PlainText(diagram?.Error ?? UiStrings.Get("Mermaid_RenderingStatus"), 14);
             notice.MaxTextWidth = Math.Max(1, width - 20);
             context.DrawText(notice, new Point(10, 10));
             var code = PlainText(source, 12, monospace: true);
@@ -295,7 +295,7 @@ internal sealed class MarkdownTextLayout
                 style = style with { Link = !link.IsImage };
                 if (link.IsImage)
                 {
-                    text.Append(UiStrings.Get("Code_MarkdownTextLayout_Image"));
+                    text.Append(UiStrings.Get("TextContainer_ImagePlaceholder"));
                     foreach (var child in link) Append(child, style, text, runs);
                     text.Append(']');
                     return;

@@ -101,7 +101,7 @@ internal sealed record LiveViewWindowTarget(nint Handle, uint ProcessId, string 
     public GraphicsCaptureItem CreateCaptureItem()
     {
         if (!IsAvailable) throw new InvalidOperationException("The selected window has closed. Choose another window.")
-            .WithUserMessage("Code_LiveViewWindowTarget_TheSelectedWindowHasClosedChoose");
+            .WithUserMessage("LiveView_SelectedWindowClosed");
         var interop = GraphicsCaptureItem.As<IGraphicsCaptureItemInterop>();
         var iid = new Guid("79C3F95B-31F7-4EC2-A464-632EF5D30760");
         nint pointer = interop.CreateForWindow(Handle, ref iid);

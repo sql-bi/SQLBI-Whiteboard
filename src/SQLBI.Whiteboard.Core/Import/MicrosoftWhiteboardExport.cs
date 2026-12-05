@@ -219,7 +219,7 @@ public sealed partial class MicrosoftWhiteboardExport
         using var archive = ZipFile.OpenRead(path);
         var (page, comments) = FindPage(archive) ??
             throw new InvalidDataException($"{Path.GetFileName(path)} is not a Microsoft Whiteboard export.")
-                .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(path));
+                .WithUserMessage("MicrosoftImport_NotAnExport", Path.GetFileName(path));
         using var pageReader = new StreamReader(page.Open(), Encoding.UTF8);
         var html = pageReader.ReadToEnd();
         using var commentsReader = new StreamReader(comments.Open(), Encoding.UTF8);
@@ -1392,7 +1392,7 @@ public sealed partial class MicrosoftWhiteboardExport
             anchor.ToCanvas(anchor.Centered ? new PointD(-width / 2, -height / 2) : default),
             width * anchor.Scale,
             LoopTitle,
-            string.IsNullOrWhiteSpace(url) ? UiStrings.Get("Code_MicrosoftWhiteboardExport_LoopComponent") : UiStrings.Format("Code_MicrosoftWhiteboardExport_LoopComponent0", url));
+            string.IsNullOrWhiteSpace(url) ? UiStrings.Get("MicrosoftImport_LoopComponent") : UiStrings.Format("MicrosoftImport_LoopComponentLink", url));
     }
 
     /// <summary>
@@ -1565,7 +1565,7 @@ public sealed partial class MicrosoftWhiteboardExport
             CustomElementOutlineArgb,
             CustomElementPanelArgb,
             anchor.Scale,
-            UiStrings.Format("Code_MicrosoftWhiteboardExport_CustomObject0", kind.Trim()),
+            UiStrings.Format("MicrosoftImport_CustomObjectLabel", kind.Trim()),
             new MicrosoftWhiteboardFont(LabelStyles.DefaultFontFamily, 14 * anchor.Scale, CustomElementTextArgb, false, false, false));
     }
 

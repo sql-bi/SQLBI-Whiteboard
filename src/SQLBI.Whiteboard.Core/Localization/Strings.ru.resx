@@ -27,607 +27,607 @@
   <data name="About_Version" xml:space="preserve">
     <value>Версия {0}</value>
   </data>
-  <data name="Code_BoardExporter_Area0" xml:space="preserve">
+  <data name="Export_AreaTitle" xml:space="preserve">
     <value>Область {0}</value>
   </data>
-  <data name="Code_BoardExporter_Overview" xml:space="preserve">
+  <data name="Export_OverviewTitle" xml:space="preserve">
     <value>Обзор</value>
   </data>
-  <data name="Code_BoardExporter_RenderingTheOverview" xml:space="preserve">
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
     <value>Отрисовка обзора</value>
   </data>
-  <data name="Code_BoardExporter_WritingTheFile" xml:space="preserve">
+  <data name="Export_WritingFileStatus" xml:space="preserve">
     <value>Запись файла</value>
   </data>
-  <data name="Code_BoardSurface_Slide" xml:space="preserve">
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
     <value>Слайд</value>
   </data>
-  <data name="Code_ExportWindow_0Pt" xml:space="preserve">
+  <data name="Export_PointSize" xml:space="preserve">
     <value>{0} пт</value>
   </data>
-  <data name="Code_ExportWindow_A4Landscape" xml:space="preserve">
+  <data name="Export_A4Landscape" xml:space="preserve">
     <value>A4, альбомная</value>
   </data>
-  <data name="Code_ExportWindow_CouldNotExport" xml:space="preserve">
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
     <value>Не удалось экспортировать</value>
   </data>
-  <data name="Code_ExportWindow_DrawingOrder" xml:space="preserve">
+  <data name="Export_DrawingOrder" xml:space="preserve">
     <value>Порядок рисования</value>
   </data>
-  <data name="Code_ExportWindow_Editable" xml:space="preserve">
+  <data name="Export_EditableContent" xml:space="preserve">
     <value>Редактируемое содержимое</value>
   </data>
-  <data name="Code_ExportWindow_ExportToPdf" xml:space="preserve">
+  <data name="Export_SavePdfTitle" xml:space="preserve">
     <value>Экспорт в PDF</value>
   </data>
-  <data name="Code_ExportWindow_ExportToPowerpoint" xml:space="preserve">
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
     <value>Экспорт в PowerPoint</value>
   </data>
-  <data name="Code_ExportWindow_LetterLandscape" xml:space="preserve">
+  <data name="Export_LetterLandscape" xml:space="preserve">
     <value>Letter, альбомная</value>
   </data>
-  <data name="Code_ExportWindow_OneSlidePerArea" xml:space="preserve">
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
     <value>Один слайд на область</value>
   </data>
-  <data name="Code_ExportWindow_Pages" xml:space="preserve">
+  <data name="Export_PagesLabel" xml:space="preserve">
     <value>Страницы</value>
   </data>
-  <data name="Code_ExportWindow_PdfDocumentPdf" xml:space="preserve">
+  <data name="Export_PdfFilter" xml:space="preserve">
     <value>Документ PDF|*.pdf</value>
   </data>
-  <data name="Code_ExportWindow_Picture" xml:space="preserve">
+  <data name="Export_PictureContent" xml:space="preserve">
     <value>Изображение</value>
   </data>
-  <data name="Code_ExportWindow_PowerpointPresentationPptx" xml:space="preserve">
+  <data name="Export_PptxFilter" xml:space="preserve">
     <value>Презентация PowerPoint|*.pptx</value>
   </data>
-  <data name="Code_ExportWindow_ReadingOrder" xml:space="preserve">
+  <data name="Export_ReadingOrder" xml:space="preserve">
     <value>Порядок чтения</value>
   </data>
-  <data name="Code_ExportWindow_Slides" xml:space="preserve">
+  <data name="Export_SlidesLabel" xml:space="preserve">
     <value>Слайды</value>
   </data>
-  <data name="Code_ExportWindow_Standard43" xml:space="preserve">
+  <data name="Export_StandardAspect" xml:space="preserve">
     <value>Стандартный (4:3)</value>
   </data>
-  <data name="Code_ExportWindow_UntitledBoard" xml:space="preserve">
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
     <value>Доска без названия</value>
   </data>
-  <data name="Code_ExportWindow_Vector" xml:space="preserve">
+  <data name="Export_VectorContent" xml:space="preserve">
     <value>Векторное содержимое</value>
   </data>
-  <data name="Code_ExportWindow_WholeBoardOnOneSlide" xml:space="preserve">
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
     <value>Вся доска на одном слайде</value>
   </data>
-  <data name="Code_ExportWindow_Widescreen169" xml:space="preserve">
+  <data name="Export_WidescreenAspect" xml:space="preserve">
     <value>Широкоэкранный (16:9)</value>
   </data>
-  <data name="Code_FormattingRequestWindow_0Formatting" xml:space="preserve">
+  <data name="FormattingRequest_Title" xml:space="preserve">
     <value>Форматирование {0}</value>
   </data>
-  <data name="Code_FormattingRequestWindow_0FormattingIsNotAvailableYet" xml:space="preserve">
+  <data name="FormattingRequest_Heading" xml:space="preserve">
     <value>Форматирование {0} пока недоступно</value>
   </data>
-  <data name="Code_FormattingRequestWindow_VoteFor0FormattingAndAutomatic" xml:space="preserve">
+  <data name="FormattingRequest_Body" xml:space="preserve">
     <value>Поддержите форматирование и автоопределение языка {0} на GitHub. Поставьте 👍 под первым сообщением в обсуждении.</value>
   </data>
-  <data name="Code_ImportDocument_Image" xml:space="preserve">
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
     <value>Изображение</value>
   </data>
-  <data name="Code_ImportDocument_Text" xml:space="preserve">
+  <data name="Board_Text" xml:space="preserve">
     <value>Текст</value>
   </data>
-  <data name="Code_LiveViewHotkey_0IsAlreadyInUseRelease" xml:space="preserve">
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
     <value>Сочетание {0} уже используется. Освободите его в другом приложении или выберите другое в настройках.</value>
   </data>
-  <data name="Code_LiveViewWindowTarget_TheSelectedWindowHasClosedChoose" xml:space="preserve">
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
     <value>Выбранное окно закрыто. Выберите другое окно.</value>
   </data>
-  <data name="Code_MainWindow_01SqlbiWhiteboard2" xml:space="preserve">
+  <data name="MainWindow_Title" xml:space="preserve">
     <value>{0}{1} — SQLBI Whiteboard{2}</value>
   </data>
-  <data name="Code_MainWindow_0Columns" xml:space="preserve">
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
     <value>Столбцы: {0}</value>
   </data>
-  <data name="Code_MainWindow_0HasNothingToImport" xml:space="preserve">
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
     <value>В файле «{0}» нет объектов для импорта.</value>
   </data>
-  <data name="Code_MainWindow_0HasUnsavedChangesFrom1" xml:space="preserve">
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
     <value>В файле «{0}» остались изменения от {1}, которые SQLBI Whiteboard не успел сохранить.&#10;&#10;Открыть восстановленную версию? Ответ «Нет» откроет сохранённый файл и отбросит изменения.</value>
   </data>
-  <data name="Code_MainWindow_0IsTooLargeToImport" xml:space="preserve">
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
     <value>Файл «{0}» слишком велик для импорта в виде текста.</value>
   </data>
-  <data name="Code_MainWindow_BlockArrow" xml:space="preserve">
+  <data name="Shape_BlockArrow" xml:space="preserve">
     <value>Блочная стрелка</value>
   </data>
-  <data name="Code_MainWindow_Calligraphy" xml:space="preserve">
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
     <value>Каллиграфия</value>
   </data>
-  <data name="Code_MainWindow_CouldNotAddLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
     <value>Не удалось добавить захват</value>
   </data>
-  <data name="Code_MainWindow_CouldNotCopySelection" xml:space="preserve">
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
     <value>Не удалось скопировать выделенное</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDisconnectLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
     <value>Не удалось отключить захват</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDropFile" xml:space="preserve">
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
     <value>Не удалось поместить файл на доску</value>
   </data>
-  <data name="Code_MainWindow_CouldNotDuplicateTheSelection" xml:space="preserve">
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
     <value>Не удалось дублировать выделенное</value>
   </data>
-  <data name="Code_MainWindow_CouldNotFreezeLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
     <value>Не удалось приостановить захват</value>
   </data>
-  <data name="Code_MainWindow_CouldNotGoToLiveviewWindow" xml:space="preserve">
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
     <value>Не удалось перейти к окну источника захвата</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImport" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
     <value>Не удалось импортировать</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportImage" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
     <value>Не удалось импортировать изображение</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
     <value>Не удалось импортировать доску Microsoft Whiteboard</value>
   </data>
-  <data name="Code_MainWindow_CouldNotImportWhiteboard" xml:space="preserve">
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
     <value>Не удалось импортировать доску</value>
   </data>
-  <data name="Code_MainWindow_CouldNotOpen" xml:space="preserve">
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
     <value>Не удалось открыть</value>
   </data>
-  <data name="Code_MainWindow_CouldNotOpenBoard" xml:space="preserve">
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
     <value>Не удалось открыть доску</value>
   </data>
-  <data name="Code_MainWindow_CouldNotPasteClipboardContent" xml:space="preserve">
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
     <value>Не удалось вставить содержимое буфера обмена</value>
   </data>
-  <data name="Code_MainWindow_CouldNotPrepareExport" xml:space="preserve">
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
     <value>Не удалось подготовить экспорт</value>
   </data>
-  <data name="Code_MainWindow_CouldNotReconnectLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
     <value>Не удалось восстановить захват</value>
   </data>
-  <data name="Code_MainWindow_CouldNotRegisterTheLiveviewShortcut" xml:space="preserve">
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
     <value>Не удалось зарегистрировать сочетание клавиш для захвата</value>
   </data>
-  <data name="Code_MainWindow_CouldNotRestoreThePreviousSession" xml:space="preserve">
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
     <value>Не удалось восстановить предыдущий сеанс</value>
   </data>
-  <data name="Code_MainWindow_CouldNotResumeLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
     <value>Не удалось возобновить захват</value>
   </data>
-  <data name="Code_MainWindow_CouldNotReturnToLiveview" xml:space="preserve">
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
     <value>Не удалось вернуться к захвату</value>
   </data>
-  <data name="Code_MainWindow_CouldNotSaveBoard" xml:space="preserve">
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
     <value>Не удалось сохранить доску</value>
   </data>
-  <data name="Code_MainWindow_CouldNotSelectLiveviewSource" xml:space="preserve">
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
     <value>Не удалось выбрать источник захвата</value>
   </data>
-  <data name="Code_MainWindow_CreateANewWhiteboardAnyUnsaved" xml:space="preserve">
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
     <value>Создать доску? Несохранённые изменения будут потеряны.</value>
   </data>
-  <data name="Code_MainWindow_Custom" xml:space="preserve">
+  <data name="Chrome_ModeCustom" xml:space="preserve">
     <value>Пользовательский</value>
   </data>
-  <data name="Code_MainWindow_DragOnEmptyCanvasToDraw" xml:space="preserve">
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
     <value>Проведите лассо на пустом участке полотна</value>
   </data>
-  <data name="Code_MainWindow_DragOnEmptyCanvasToDraw_2" xml:space="preserve">
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
     <value>Проведите прямоугольник на пустом участке полотна</value>
   </data>
-  <data name="Code_MainWindow_Export" xml:space="preserve">
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
     <value>Экспорт</value>
   </data>
-  <data name="Code_MainWindow_GoToSourceWindow0Switches" xml:space="preserve">
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
     <value>Перейти к окну источника. Нажмите {0}, чтобы переключиться между ним и доской.</value>
   </data>
-  <data name="Code_MainWindow_Import" xml:space="preserve">
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
     <value>Импорт</value>
   </data>
-  <data name="Code_MainWindow_ImportMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_Title" xml:space="preserve">
     <value>Импорт из Microsoft Whiteboard</value>
   </data>
-  <data name="Code_MainWindow_ImportPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
     <value>Импорт из PowerPoint</value>
   </data>
-  <data name="Code_MainWindow_ImportableFilesPptxZipWimportPng" xml:space="preserve">
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
     <value>Поддерживаемые файлы|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|Презентация PowerPoint|*.pptx|Экспорт Microsoft Whiteboard|*.zip|Файл импорта SQLBI Whiteboard|*.wimport|Изображения|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
   </data>
-  <data name="Code_MainWindow_Lasso" xml:space="preserve">
+  <data name="Toolbar_Lasso" xml:space="preserve">
     <value>Лассо</value>
   </data>
-  <data name="Code_MainWindow_LassoHoldOrTapAgainFor" xml:space="preserve">
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
     <value>Лассо. Удерживайте или нажмите ещё раз для прямоугольного выделения.</value>
   </data>
-  <data name="Code_MainWindow_Liveview" xml:space="preserve">
+  <data name="LiveView_Title" xml:space="preserve">
     <value>Захват в реальном времени</value>
   </data>
-  <data name="Code_MainWindow_LiveviewCaptureFailed" xml:space="preserve">
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
     <value>Сбой захвата</value>
   </data>
-  <data name="Code_MainWindow_LiveviewTarget" xml:space="preserve">
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
     <value>Источник захвата</value>
   </data>
-  <data name="Code_MainWindow_Open" xml:space="preserve">
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
     <value>Открыть</value>
   </data>
-  <data name="Code_MainWindow_OpenThisBoardAnyUnsavedChanges" xml:space="preserve">
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
     <value>Открыть доску? Несохранённые изменения будут потеряны.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisDeckAsANew" xml:space="preserve">
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
     <value>Открыть презентацию как новую доску? Несохранённые изменения будут потеряны.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisImportAnyUnsavedChanges" xml:space="preserve">
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
     <value>Открыть файл импорта? Несохранённые изменения будут потеряны.</value>
   </data>
-  <data name="Code_MainWindow_OpenThisMicrosoftWhiteboardExportAs" xml:space="preserve">
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
     <value>Открыть экспорт Microsoft Whiteboard как новую доску? Несохранённые изменения будут потеряны.</value>
   </data>
-  <data name="Code_MainWindow_Pen" xml:space="preserve">
+  <data name="Toolbar_Pen" xml:space="preserve">
     <value>Перо</value>
   </data>
-  <data name="Code_MainWindow_RoundedRectangle" xml:space="preserve">
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
     <value>Скруглённый прямоугольник</value>
   </data>
-  <data name="Code_MainWindow_SaveBoard" xml:space="preserve">
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
     <value>Сохранение доски</value>
   </data>
-  <data name="Code_MainWindow_SaveBoardAs" xml:space="preserve">
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
     <value>Сохранить доску как</value>
   </data>
-  <data name="Code_MainWindow_Select" xml:space="preserve">
+  <data name="Toolbar_Select" xml:space="preserve">
     <value>Выделение</value>
   </data>
-  <data name="Code_MainWindow_SelectHoldOrTapAgainFor" xml:space="preserve">
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
     <value>Выделение. Удерживайте или нажмите ещё раз для лассо.</value>
   </data>
-  <data name="Code_MainWindow_Size00" xml:space="preserve">
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
     <value>Размер {0:0}</value>
   </data>
-  <data name="Code_MainWindow_Slide0" xml:space="preserve">
+  <data name="Board_NewFrameTitle" xml:space="preserve">
     <value>Слайд {0}</value>
   </data>
-  <data name="Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWhileA" xml:space="preserve">
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
     <value>SQLBI Whiteboard неожиданно завершил работу, пока доска была открыта.&#10;&#10;Восстановить доску? Ответ «Нет» удалит данные для её восстановления.</value>
   </data>
-  <data name="Code_MainWindow_SqlbiWhiteboardClosedUnexpectedlyWith0" xml:space="preserve">
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
     <value>SQLBI Whiteboard неожиданно завершил работу. Открытых досок: {0}. Последнюю доску можно восстановить сейчас, остальные — при следующих запусках.&#10;&#10;Восстановить последнюю доску? Ответ «Нет» удалит данные для её восстановления.</value>
   </data>
-  <data name="Code_MainWindow_Teaching" xml:space="preserve">
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
     <value>Преподавание</value>
   </data>
-  <data name="Code_MainWindow_TheSourceWindowCouldNotBe" xml:space="preserve">
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
     <value>Не удалось однозначно определить окно источника. Захват по-прежнему доступен.</value>
   </data>
-  <data name="Code_MainWindow_TheSourceWindowCouldNotBe_2" xml:space="preserve">
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
     <value>Не удалось активировать окно источника. Возможно, оно закрыто. Подключите захват заново и снова выберите окно.</value>
   </data>
-  <data name="Code_MainWindow_ThereIsNothingOnTheBoard" xml:space="preserve">
+  <data name="Export_EmptyBoard" xml:space="preserve">
     <value>На доске нет объектов для экспорта.</value>
   </data>
-  <data name="Code_MainWindow_TheseObjectsHaveNoCounterpartIn" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
     <value>Импорт пропустил объекты, которые SQLBI Whiteboard не поддерживает:&#10;&#10;{0}</value>
   </data>
-  <data name="Code_MainWindow_WhiteboardDocumentWboard" xml:space="preserve">
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
     <value>Доска SQLBI Whiteboard|*.wboard</value>
   </data>
-  <data name="Code_MainWindow_WhiteboardWboardWimportPptxZipWhiteboard" xml:space="preserve">
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
     <value>Доски и импорт|*.wboard;*.wimport;*.pptx;*.zip|Доска SQLBI Whiteboard|*.wboard|Файл импорта SQLBI Whiteboard|*.wimport|Презентация PowerPoint|*.pptx|Экспорт Microsoft Whiteboard|*.zip</value>
   </data>
-  <data name="Code_MainWindow_WindowsGraphicsCaptureIsNotSupported" xml:space="preserve">
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
     <value>Этот компьютер не поддерживает Windows Graphics Capture.</value>
   </data>
-  <data name="Code_MarkdownContent_TheLocalDiagramRendererIsUnavailable" xml:space="preserve">
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
     <value>Модуль отрисовки диаграмм недоступен. Проверьте WebView2 Runtime и перезапустите SQLBI Whiteboard.</value>
   </data>
-  <data name="Code_MarkdownContent_WhiteboardDrawsUpTo16Diagrams" xml:space="preserve">
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
     <value>В контейнере Markdown можно отобразить до 16 диаграмм.</value>
   </data>
-  <data name="Code_MarkdownTextLayout_Image" xml:space="preserve">
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
     <value>[Изображение: </value>
   </data>
-  <data name="Code_MarkdownTextLayout_RenderingMermaidDiagram" xml:space="preserve">
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
     <value>Отрисовка диаграммы Mermaid…</value>
   </data>
-  <data name="Code_MermaidDiagram_DiagramConfigurationDirectivesAreNotSupported" xml:space="preserve">
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
     <value>Директивы конфигурации диаграмм не поддерживаются.</value>
   </data>
-  <data name="Code_MermaidDiagram_EnterMermaidDiagramSourceInsideThis" xml:space="preserve">
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
     <value>Введите код диаграммы Mermaid в этот блок кода.</value>
   </data>
-  <data name="Code_MermaidDiagram_WhiteboardAcceptsUpTo12000" xml:space="preserve">
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
     <value>Диаграмма может содержать до 12 000 символов.</value>
   </data>
-  <data name="Code_MermaidRenderer_DiagramRenderingWasCancelled" xml:space="preserve">
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
     <value>Отрисовка диаграммы отменена.</value>
   </data>
-  <data name="Code_MermaidRenderer_MermaidCouldNotRenderThisDiagram" xml:space="preserve">
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
     <value>Mermaid не удалось отобразить диаграмму. Проверьте её синтаксис.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheDiagramRendererHasClosed" xml:space="preserve">
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
     <value>Модуль отрисовки диаграмм завершил работу.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheLocalDiagramFilesAreMissing" xml:space="preserve">
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
     <value>Файлы для отрисовки диаграмм отсутствуют или недоступны. Пересоберите или переустановите SQLBI Whiteboard.</value>
   </data>
-  <data name="Code_MermaidRenderer_TheLocalDiagramRendererStoppedRestart" xml:space="preserve">
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
     <value>Модуль отрисовки диаграмм остановлен. Перезапустите SQLBI Whiteboard и попробуйте снова.</value>
   </data>
-  <data name="Code_MermaidRenderer_TooManyDiagramsAreWaitingRestart" xml:space="preserve">
+  <data name="Mermaid_QueueFull" xml:space="preserve">
     <value>Очередь диаграмм переполнена. Перезапустите SQLBI Whiteboard и попробуйте снова.</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard" xml:space="preserve">
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
     <value>Файл «{0}» не является экспортом Microsoft Whiteboard.</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_CustomObject0" xml:space="preserve">
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
     <value>Пользовательский объект&#10;{0}</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_GroupItems" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
     <value>Объекты группы</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_LoopComponent" xml:space="preserve">
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
     <value>Компонент Loop</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_LoopComponent0" xml:space="preserve">
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
     <value>[Компонент Loop]({0})</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_TemplateItems" xml:space="preserve">
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
     <value>Элементы шаблона</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_WorkItem" xml:space="preserve">
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
     <value>Рабочий элемент</value>
   </data>
-  <data name="Code_NoDigitizerWindow_MouseDrawingIsOnSoThe" xml:space="preserve">
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
     <value>Рисование мышью включено. Левая кнопка использует выбранный инструмент. Чтобы переместить контейнер или изменить его размер, перетащите его с нажатой Ctrl. Ctrl и двойной щелчок вписывают контейнер в полотно. Для панорамирования удерживайте пробел, правую или среднюю кнопку мыши и перетаскивайте полотно. Чтобы выбрать инструмент панорамирования, нажмите H.</value>
   </data>
-  <data name="Code_NoDigitizerWindow_MouseDrawingIsTurnedOffSo" xml:space="preserve">
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
     <value>Рисование мышью выключено. Мышью можно менять масштаб, перемещать полотно и контейнеры. Для панорамирования удерживайте пробел, правую или среднюю кнопку мыши и перетаскивайте полотно. Чтобы выбрать инструмент панорамирования, нажмите H. Рисование мышью можно включить через «Справка» → «Настройки» → «Ввод».</value>
   </data>
-  <data name="Code_PdfDocumentWriter_0Of1" xml:space="preserve">
+  <data name="Export_PdfPageNumber" xml:space="preserve">
     <value>{0} из {1}</value>
   </data>
-  <data name="Code_PdfDocumentWriter_Board" xml:space="preserve">
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
     <value>Доска</value>
   </data>
-  <data name="Code_PowerPointDeck_ConnectingToPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
     <value>Подключение к PowerPoint</value>
   </data>
-  <data name="Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
     <value>Для импорта презентации требуется PowerPoint из Microsoft 365 на этом компьютере.</value>
   </data>
-  <data name="Code_PowerPointDeck_OpeningTheDeck" xml:space="preserve">
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
     <value>Открытие презентации</value>
   </data>
-  <data name="Code_PowerPointDeck_ReadingTheSlides" xml:space="preserve">
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
     <value>Чтение слайдов</value>
   </data>
-  <data name="Code_PowerPointDeck_StartingPowerpoint" xml:space="preserve">
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
     <value>Запуск PowerPoint</value>
   </data>
-  <data name="Code_PowerPointImportWindow_0Hidden" xml:space="preserve">
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
     <value>Скрыто: {0}</value>
   </data>
-  <data name="Code_PowerPointImportWindow_0PixelsWide" xml:space="preserve">
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
     <value>Ширина: {0} пикс.</value>
   </data>
-  <data name="Code_PowerPointImportWindow_ARowPerSection" xml:space="preserve">
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
     <value>Один ряд на раздел</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Auto" xml:space="preserve">
+  <data name="PowerPointImport_Auto" xml:space="preserve">
     <value>Автоматически</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Close" xml:space="preserve">
+  <data name="PowerPointImport_Close" xml:space="preserve">
     <value>Закрыть</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Done" xml:space="preserve">
+  <data name="PowerPointImport_Done" xml:space="preserve">
     <value>Готово</value>
   </data>
-  <data name="Code_PowerPointImportWindow_EverySlideInThisDeckIs" xml:space="preserve">
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
     <value>Все слайды в презентации скрыты.</value>
   </data>
-  <data name="Code_PowerPointImportWindow_ExactlyAsPowerpointDrawsItAt" xml:space="preserve">
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
     <value>Как в PowerPoint, с фиксированным размером</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Layout" xml:space="preserve">
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
     <value>Компоновка</value>
   </data>
-  <data name="Code_PowerPointImportWindow_OneColumn" xml:space="preserve">
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
     <value>Один столбец</value>
   </data>
-  <data name="Code_PowerPointImportWindow_OneRow" xml:space="preserve">
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
     <value>Один ряд</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Pictures" xml:space="preserve">
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
     <value>Изображения</value>
   </data>
-  <data name="Code_PowerPointImportWindow_PowerpointCouldNotOpenIt" xml:space="preserve">
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
     <value>Не удалось открыть презентацию в PowerPoint.</value>
   </data>
-  <data name="Code_PowerPointImportWindow_SharpAtAnyZoomDrawnFrom" xml:space="preserve">
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
     <value>Чётко при любом масштабе, со шрифтами из презентации</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Slide0Of1" xml:space="preserve">
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
     <value>Слайд {0} из {1}</value>
   </data>
-  <data name="Code_PowerPointImportWindow_Slide1Of0" xml:space="preserve">
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
     <value>Слайд 1 из {0}</value>
   </data>
-  <data name="Code_PowerPointImportWindow_SvgOrPngForASlide" xml:space="preserve">
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
     <value>SVG или PNG, если отсутствуют шрифты слайда</value>
   </data>
-  <data name="Code_PowerPointImportWindow_WhatWasOnTheClipboardBefore" xml:space="preserve">
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
     <value>Не удалось восстановить прежнее содержимое буфера обмена.</value>
   </data>
-  <data name="Code_PropertyBar_0Fill" xml:space="preserve">
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
     <value>Заливка: {0}</value>
   </data>
-  <data name="Code_PropertyBar_A" xml:space="preserve">
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
     <value>А</value>
   </data>
-  <data name="Code_PropertyBar_Arrow" xml:space="preserve">
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
     <value>Стрелка</value>
   </data>
-  <data name="Code_PropertyBar_B" xml:space="preserve">
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
     <value>Ж</value>
   </data>
-  <data name="Code_PropertyBar_Bold" xml:space="preserve">
+  <data name="PropertyBar_Bold" xml:space="preserve">
     <value>Полужирный</value>
   </data>
-  <data name="Code_PropertyBar_BringForward" xml:space="preserve">
+  <data name="PropertyBar_BringForward" xml:space="preserve">
     <value>Переместить вперёд</value>
   </data>
-  <data name="Code_PropertyBar_BringToFront" xml:space="preserve">
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
     <value>На передний план</value>
   </data>
-  <data name="Code_PropertyBar_Copy" xml:space="preserve">
+  <data name="PropertyBar_Copy" xml:space="preserve">
     <value>Копировать</value>
   </data>
-  <data name="Code_PropertyBar_CurvedArrow" xml:space="preserve">
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
     <value>Изогнутая стрелка</value>
   </data>
-  <data name="Code_PropertyBar_Delete" xml:space="preserve">
+  <data name="PropertyBar_Delete" xml:space="preserve">
     <value>Удалить</value>
   </data>
-  <data name="Code_PropertyBar_Duplicate" xml:space="preserve">
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
     <value>Дублировать</value>
   </data>
-  <data name="Code_PropertyBar_Fixed" xml:space="preserve">
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
     <value>Фиксированные</value>
   </data>
-  <data name="Code_PropertyBar_Font" xml:space="preserve">
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
     <value>Шрифт</value>
   </data>
-  <data name="Code_PropertyBar_I" xml:space="preserve">
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
     <value>К</value>
   </data>
-  <data name="Code_PropertyBar_Italic" xml:space="preserve">
+  <data name="PropertyBar_Italic" xml:space="preserve">
     <value>Курсив</value>
   </data>
-  <data name="Code_PropertyBar_KeepEachEndWhereItWas" xml:space="preserve">
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
     <value>Оставлять каждый конец в выбранной точке</value>
   </data>
-  <data name="Code_PropertyBar_Line" xml:space="preserve">
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
     <value>Линия</value>
   </data>
-  <data name="Code_PropertyBar_More" xml:space="preserve">
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
     <value>Ещё</value>
   </data>
-  <data name="Code_PropertyBar_MoveEachEndToTheSide" xml:space="preserve">
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
     <value>Прикреплять концы к сторонам объектов, обращённым друг к другу</value>
   </data>
-  <data name="Code_PropertyBar_NoFill" xml:space="preserve">
+  <data name="PropertyBar_NoFill" xml:space="preserve">
     <value>Без заливки</value>
   </data>
-  <data name="Code_PropertyBar_SendBackward" xml:space="preserve">
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
     <value>Переместить назад</value>
   </data>
-  <data name="Code_PropertyBar_SendToBack" xml:space="preserve">
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
     <value>На задний план</value>
   </data>
-  <data name="Code_PropertyBar_Size" xml:space="preserve">
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
     <value>Размер</value>
   </data>
-  <data name="Code_PropertyBar_Turn45Anticlockwise" xml:space="preserve">
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
     <value>Повернуть на 45° против часовой стрелки</value>
   </data>
-  <data name="Code_PropertyBar_Turn45Clockwise" xml:space="preserve">
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
     <value>Повернуть на 45° по часовой стрелке</value>
   </data>
-  <data name="Code_PropertyBar_TypeInTheShapeF2" xml:space="preserve">
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
     <value>Ввести текст в фигуру</value>
   </data>
-  <data name="Code_PropertyBar_U" xml:space="preserve">
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
     <value>Ч</value>
   </data>
-  <data name="Code_PropertyBar_Underline" xml:space="preserve">
+  <data name="PropertyBar_Underline" xml:space="preserve">
     <value>Подчёркнутый</value>
   </data>
-  <data name="Code_SessionChrome_Freeze" xml:space="preserve">
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
     <value>Приостановить</value>
   </data>
-  <data name="Code_SessionChrome_FreezeTheSelectedLiveview" xml:space="preserve">
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
     <value>Приостановить выбранный захват</value>
   </data>
-  <data name="Code_SessionChrome_HideTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
     <value>Скрыть рамки и их заголовки</value>
   </data>
-  <data name="Code_SessionChrome_HideTheGridBehindTheBoard" xml:space="preserve">
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
     <value>Скрыть фоновую сетку</value>
   </data>
-  <data name="Code_SessionChrome_KeepTheseToolsOnAPalette" xml:space="preserve">
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
     <value>Перенести инструменты на плавающую палитру</value>
   </data>
-  <data name="Code_SessionChrome_PutTheDesignToolsAwayAnd" xml:space="preserve">
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
     <value>Скрыть инструменты конструирования и вернуться в режим «{0}»</value>
   </data>
-  <data name="Code_SessionChrome_PutTheseToolsBackOnThis" xml:space="preserve">
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
     <value>Вернуть инструменты на эту панель</value>
   </data>
-  <data name="Code_SessionChrome_Resume" xml:space="preserve">
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
     <value>Возобновить</value>
   </data>
-  <data name="Code_SessionChrome_ResumeTheSelectedLiveview" xml:space="preserve">
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
     <value>Возобновить выбранный захват</value>
   </data>
-  <data name="Code_SessionChrome_ShowAFaintGridBehindThe" xml:space="preserve">
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
     <value>Показать фоновую сетку</value>
   </data>
-  <data name="Code_SessionChrome_ShowTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
     <value>Показать рамки и их заголовки</value>
   </data>
-  <data name="Code_SessionChrome_TurnOnTheDesignTools" xml:space="preserve">
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
     <value>Включить инструменты конструирования</value>
   </data>
-  <data name="Code_SlideDeckLayout_0Slide1" xml:space="preserve">
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
     <value>{0}. Слайд {1}</value>
   </data>
-  <data name="Code_SvgImageCodec_TheSvgHasNothingToDraw" xml:space="preserve">
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
     <value>В файле SVG нет видимых объектов.</value>
   </data>
-  <data name="Code_TextLanguages_0Code" xml:space="preserve">
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
     <value>Код {0}</value>
   </data>
-  <data name="Code_TextLanguages_DaxCode" xml:space="preserve">
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
     <value>Код DAX</value>
   </data>
-  <data name="Code_TextLanguages_DaxCodeOf0" xml:space="preserve">
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
     <value>Код DAX для {0}</value>
   </data>
-  <data name="Code_TextLanguages_KqlCode" xml:space="preserve">
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
     <value>Код KQL</value>
   </data>
-  <data name="Code_TextLanguages_KqlCodeOf0" xml:space="preserve">
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
     <value>Код KQL для {0}</value>
   </data>
-  <data name="Code_TextLanguages_PlainText" xml:space="preserve">
+  <data name="TextContainer_PlainText" xml:space="preserve">
     <value>Обычный текст</value>
   </data>
-  <data name="Code_TextLanguages_Prompt" xml:space="preserve">
+  <data name="TextContainer_Prompt" xml:space="preserve">
     <value>Промпт</value>
   </data>
-  <data name="Code_TextLanguages_SqlCode" xml:space="preserve">
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
     <value>Код SQL</value>
   </data>
-  <data name="Code_TextLanguages_SqlCodeOf0" xml:space="preserve">
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
     <value>Код SQL для {0}</value>
   </data>
-  <data name="Code_UnsavedChangesWindow_0HasUnsavedChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
     <value>В файле «{0}» есть несохранённые изменения</value>
   </data>
-  <data name="Code_UnsavedChangesWindow_GoBackToTheBoardAnd" xml:space="preserve">
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
     <value>Вернуться к доске и продолжить работу.</value>
   </data>
-  <data name="Code_UnsavedChangesWindow_GoBackToTheBoardThe" xml:space="preserve">
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
     <value>Вернуться к доске, сохранив активный захват.</value>
   </data>
-  <data name="Code_UnsavedChangesWindow_WriteTheChangesTo0" xml:space="preserve">
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
     <value>Сохранить изменения в файле «{0}».</value>
   </data>
   <data name="Export_CannotSplitAreas" xml:space="preserve">
@@ -1407,514 +1407,514 @@
   <data name="Shape_Triangle" xml:space="preserve">
     <value>Треугольник</value>
   </data>
-  <data name="Xaml_ExportWindow_AreasAreCutUntilTheirTextReads" xml:space="preserve">
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
     <value>Области делятся, чтобы текст был заданного размера. Если область нельзя разделить, она уменьшается и помечается.</value>
   </data>
-  <data name="Xaml_ExportWindow_Cancel" xml:space="preserve">
+  <data name="Export_Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
-  <data name="Xaml_ExportWindow_CutUntilTextReadsThisLargeElse" xml:space="preserve">
+  <data name="Export_SmallestTextHint" xml:space="preserve">
     <value>Разделять области для нужного размера текста. Остальные уменьшать и помечать.</value>
   </data>
-  <data name="Xaml_ExportWindow_EditableImagesAndTextAsObjectsInk" xml:space="preserve">
+  <data name="Export_EditableHint" xml:space="preserve">
     <value>Изображения и текст — отдельные объекты. Штрихи — поверх них.</value>
   </data>
-  <data name="Xaml_ExportWindow_EmptySpaceThisWideAtZoom1" xml:space="preserve">
+  <data name="Export_GapHint" xml:space="preserve">
     <value>Промежуток такой ширины при масштабе 100% разделяет области.</value>
   </data>
-  <data name="Xaml_ExportWindow_EmptySpaceThisWideInScreenPixels" xml:space="preserve">
+  <data name="Export_GapTooltip" xml:space="preserve">
     <value>Две области разделяет промежуток указанной ширины в экранных пикселях при масштабе 100%.</value>
   </data>
-  <data name="Xaml_ExportWindow_Export" xml:space="preserve">
+  <data name="Export_Title" xml:space="preserve">
     <value>Экспорт</value>
   </data>
-  <data name="Xaml_ExportWindow_Export_02e95a1b" xml:space="preserve">
+  <data name="Export_ExportButton" xml:space="preserve">
     <value>Экспортировать…</value>
   </data>
-  <data name="Xaml_ExportWindow_FooterBoardNameDatePage" xml:space="preserve">
+  <data name="Export_FooterOption" xml:space="preserve">
     <value>Колонтитул с названием доски, датой и номером страницы</value>
   </data>
-  <data name="Xaml_ExportWindow_Format" xml:space="preserve">
+  <data name="Export_FormatLabel" xml:space="preserve">
     <value>Формат</value>
   </data>
-  <data name="Xaml_ExportWindow_GapBetweenAreas" xml:space="preserve">
+  <data name="Export_GapLabel" xml:space="preserve">
     <value>Промежуток между областями</value>
   </data>
-  <data name="Xaml_ExportWindow_Order" xml:space="preserve">
+  <data name="Export_OrderLabel" xml:space="preserve">
     <value>Порядок</value>
   </data>
-  <data name="Xaml_ExportWindow_OverviewSlideFirst" xml:space="preserve">
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
     <value>Обзор первым слайдом</value>
   </data>
-  <data name="Xaml_ExportWindow_PageContent" xml:space="preserve">
+  <data name="Export_PageContentLabel" xml:space="preserve">
     <value>Содержимое страницы</value>
   </data>
-  <data name="Xaml_ExportWindow_PageSize" xml:space="preserve">
+  <data name="Export_PageSizeLabel" xml:space="preserve">
     <value>Размер страницы</value>
   </data>
-  <data name="Xaml_ExportWindow_PictureIsExactEditablePutsImagesAnd" xml:space="preserve">
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
     <value>Изображение точно передаёт вид доски. В редактируемом режиме изображения и текстовые контейнеры становятся отдельными объектами слайда, а штрихи располагаются поверх них одним изображением.</value>
   </data>
-  <data name="Xaml_ExportWindow_PictureIsExactVectorDrawsTheInk" xml:space="preserve">
+  <data name="Export_PageContentTooltip" xml:space="preserve">
     <value>Изображение точно передаёт вид доски. Векторный режим сохраняет штрихи как контуры, а текст — как выделяемый текст. Изображение остаётся чётким при любом масштабе.</value>
   </data>
-  <data name="Xaml_ExportWindow_PreparingThePreview" xml:space="preserve">
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
     <value>Подготовка предпросмотра</value>
   </data>
-  <data name="Xaml_ExportWindow_SlideContent" xml:space="preserve">
+  <data name="Export_SlideContentLabel" xml:space="preserve">
     <value>Содержимое слайда</value>
   </data>
-  <data name="Xaml_ExportWindow_SlideSize" xml:space="preserve">
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
     <value>Размер слайда</value>
   </data>
-  <data name="Xaml_ExportWindow_Slides" xml:space="preserve">
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
     <value>Слайды</value>
   </data>
-  <data name="Xaml_ExportWindow_SmallestTextOnASlide" xml:space="preserve">
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
     <value>Минимальный размер шрифта</value>
   </data>
-  <data name="Xaml_ExportWindow_TextContainersInTheNotes" xml:space="preserve">
+  <data name="Export_NotesOption" xml:space="preserve">
     <value>Текст контейнеров в заметках</value>
   </data>
-  <data name="Xaml_ExportWindow_VectorInkAsPathsTextSelectableSharp" xml:space="preserve">
+  <data name="Export_VectorHint" xml:space="preserve">
     <value>Векторные штрихи чёткие при любом масштабе. Текст можно выделять.</value>
   </data>
-  <data name="Xaml_FormattingRequestWindow_Close" xml:space="preserve">
+  <data name="FormattingRequest_Close" xml:space="preserve">
     <value>Закрыть</value>
   </data>
-  <data name="Xaml_FormattingRequestWindow_VoteOnGitHub" xml:space="preserve">
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
     <value>Проголосовать на GitHub</value>
   </data>
-  <data name="Xaml_FormattingRequestWindow_WindowsCouldNotOpenABrowserCopy" xml:space="preserve">
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
     <value>Не удалось открыть браузер. Скопируйте адрес:</value>
   </data>
-  <data name="Xaml_FrameTitleWindow_Cancel" xml:space="preserve">
+  <data name="FrameTitle_Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
-  <data name="Xaml_FrameTitleWindow_FrameTitle" xml:space="preserve">
+  <data name="FrameTitle_Title" xml:space="preserve">
     <value>Заголовок рамки</value>
   </data>
-  <data name="Xaml_FrameTitleWindow_OK" xml:space="preserve">
+  <data name="FrameTitle_OK" xml:space="preserve">
     <value>ОК</value>
   </data>
-  <data name="Xaml_FrameTitleWindow_TheSlideSTitleOnItsTab" xml:space="preserve">
+  <data name="FrameTitle_Hint" xml:space="preserve">
     <value>Название слайда для вкладки и для экспорта.</value>
   </data>
-  <data name="Xaml_MainWindow_BoardCanvas" xml:space="preserve">
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
     <value>Полотно доски</value>
   </data>
-  <data name="Xaml_MainWindow_Calligraphy" xml:space="preserve">
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
     <value>Каллиграфическое перо</value>
   </data>
-  <data name="Xaml_MainWindow_DragToMoveThePalette" xml:space="preserve">
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
     <value>Перетащите, чтобы переместить палитру</value>
   </data>
-  <data name="Xaml_MainWindow_Eraser" xml:space="preserve">
+  <data name="Toolbar_Eraser" xml:space="preserve">
     <value>Ластик</value>
   </data>
-  <data name="Xaml_MainWindow_FreezeLiveView" xml:space="preserve">
+  <data name="LiveView_FreezeButton" xml:space="preserve">
     <value>Приостановить захват</value>
   </data>
-  <data name="Xaml_MainWindow_GoToLiveViewSourceWindow" xml:space="preserve">
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
     <value>Перейти к окну источника захвата</value>
   </data>
-  <data name="Xaml_MainWindow_GoToSourceWindow" xml:space="preserve">
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
     <value>Перейти к окну источника</value>
   </data>
-  <data name="Xaml_MainWindow_Highlighter" xml:space="preserve">
+  <data name="Toolbar_Highlighter" xml:space="preserve">
     <value>Маркер</value>
   </data>
-  <data name="Xaml_MainWindow_Insert" xml:space="preserve">
+  <data name="Toolbar_InsertName" xml:space="preserve">
     <value>Вставка</value>
   </data>
-  <data name="Xaml_MainWindow_InsertAShape" xml:space="preserve">
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
     <value>Вставить фигуру</value>
   </data>
-  <data name="Xaml_MainWindow_LaserPointer" xml:space="preserve">
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
     <value>Лазерная указка</value>
   </data>
-  <data name="Xaml_MainWindow_Pan" xml:space="preserve">
+  <data name="Toolbar_Pan" xml:space="preserve">
     <value>Панорамирование</value>
   </data>
-  <data name="Xaml_MainWindow_PanHHoldSpaceOrDragWith" xml:space="preserve">
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
     <value>Панорамирование (H). При любом инструменте перетаскивайте полотно с нажатым пробелом, правой или средней кнопкой мыши.</value>
   </data>
-  <data name="Xaml_MainWindow_Pen" xml:space="preserve">
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
     <value>Перо</value>
   </data>
-  <data name="Xaml_MainWindow_PutTheseToolsBackOnTheInsert" xml:space="preserve">
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
     <value>Вернуть инструменты на вкладку «Вставка»</value>
   </data>
-  <data name="Xaml_MainWindow_RectangleOrLasso" xml:space="preserve">
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
     <value>Прямоугольник или лассо</value>
   </data>
-  <data name="Xaml_MainWindow_ResumeLiveView" xml:space="preserve">
+  <data name="LiveView_ResumeButton" xml:space="preserve">
     <value>Возобновить захват</value>
   </data>
-  <data name="Xaml_MainWindow_Select" xml:space="preserve">
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
     <value>Выделение</value>
   </data>
-  <data name="Xaml_MainWindow_SelectHoldOrTapAgainForLasso" xml:space="preserve">
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
     <value>Выделение. Удерживайте или нажмите ещё раз для лассо.</value>
   </data>
-  <data name="Xaml_MainWindow_SnippetType" xml:space="preserve">
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
     <value>Тип текста</value>
   </data>
-  <data name="Xaml_MissingFilesWindow_Close" xml:space="preserve">
+  <data name="MissingFiles_Close" xml:space="preserve">
     <value>Закрыть</value>
   </data>
-  <data name="Xaml_MissingFilesWindow_CopyPaths" xml:space="preserve">
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
     <value>Копировать пути</value>
   </data>
-  <data name="Xaml_MissingFilesWindow_CouldNotImportSomeFiles" xml:space="preserve">
+  <data name="MissingFiles_Title" xml:space="preserve">
     <value>Не удалось импортировать некоторые файлы</value>
   </data>
-  <data name="Xaml_MissingFilesWindow_TheseFilesWereMissingOrUnreadableAnd" xml:space="preserve">
+  <data name="MissingFiles_Intro" xml:space="preserve">
     <value>Некоторые файлы не найдены или не читаются. Они пропущены.</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_Cancel" xml:space="preserve">
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_DonTShowMeThisAgain" xml:space="preserve">
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
     <value>Больше не показывать</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_DrawWithAMouse" xml:space="preserve">
+  <data name="MouseModeOffer_Title" xml:space="preserve">
     <value>Рисовать мышью?</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_EnableMouseMode" xml:space="preserve">
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
     <value>Включить рисование мышью</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_SQLBIWhiteboardIsDesignedForAPen" xml:space="preserve">
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
     <value>SQLBI Whiteboard поддерживает перо и сенсорный экран. Рисование мышью можно включить в настройках.</value>
   </data>
-  <data name="Xaml_MouseModeOfferWindow_TheLeftButtonThenUsesTheSelected" xml:space="preserve">
+  <data name="MouseModeOffer_Details" xml:space="preserve">
     <value>Левая кнопка использует выбранный инструмент, а с нажатой Ctrl перемещает контейнеры и меняет их размеры. Для панорамирования удерживайте пробел, правую или среднюю кнопку мыши и перетаскивайте полотно. Нажмите H, чтобы выбрать инструмент панорамирования. Мышь рисует штрихи одинаковой толщины. Режим работы пера не меняется.</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_AMouseReportsNoPressureSoA" xml:space="preserve">
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
     <value>Мышь не передаёт силу нажатия, поэтому линии получаются одинаковой толщины. У каллиграфического пера толщина зависит от скорости движения. При использовании пера доступны чувствительность к нажатию, ластик на обратном конце, защита от касания ладонью и указатель при наведении.</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_Continue" xml:space="preserve">
+  <data name="NoDigitizer_Continue" xml:space="preserve">
     <value>Продолжить</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_DoNotShowThisAgain" xml:space="preserve">
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
     <value>Больше не показывать</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_NoPenOrTouchscreenFound" xml:space="preserve">
+  <data name="NoDigitizer_Title" xml:space="preserve">
     <value>Перо и сенсорный экран не обнаружены</value>
   </data>
-  <data name="Xaml_NoDigitizerWindow_SQLBIWhiteboardIsBuiltForDrawingWith" xml:space="preserve">
+  <data name="NoDigitizer_Intro" xml:space="preserve">
     <value>SQLBI Whiteboard поддерживает рисование пером и пальцем. Windows не обнаружила на этом компьютере графический планшет или сенсорный экран.</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_AFrameAroundEachSlide" xml:space="preserve">
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
     <value>Рамка вокруг каждого слайда</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Cancel" xml:space="preserve">
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_ChangeHowManyPixelsAcrossASlide" xml:space="preserve">
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
     <value>Задать ширину слайда в пикселях при импорте в PNG</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Import" xml:space="preserve">
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
     <value>Импорт</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_ImportPowerPoint" xml:space="preserve">
+  <data name="PowerPointImport_Title" xml:space="preserve">
     <value>Импорт из PowerPoint</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_IncludeHiddenSlides" xml:space="preserve">
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
     <value>Включить скрытые слайды</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Layout" xml:space="preserve">
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
     <value>Компоновка</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_PNGResolution" xml:space="preserve">
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
     <value>Ширина PNG:</value>
   </data>
-  <data name="Xaml_PowerPointImportWindow_Pictures" xml:space="preserve">
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
     <value>Изображения</value>
   </data>
-  <data name="Xaml_SessionChrome_About" xml:space="preserve">
+  <data name="Chrome_About" xml:space="preserve">
     <value>О программе</value>
   </data>
-  <data name="Xaml_SessionChrome_AboutSQLBIWhiteboard" xml:space="preserve">
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
     <value>О программе SQLBI Whiteboard</value>
   </data>
-  <data name="Xaml_SessionChrome_AddAFrameASlideDrawnOn" xml:space="preserve">
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
     <value>Добавить рамку. Эта область доски будет экспортирована отдельным слайдом.</value>
   </data>
-  <data name="Xaml_SessionChrome_AddAPowerPointDeckAnImageOr" xml:space="preserve">
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
     <value>Добавить на доску презентацию PowerPoint, изображение или файл .wimport</value>
   </data>
-  <data name="Xaml_SessionChrome_AddLiveView" xml:space="preserve">
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
     <value>Добавить захват в реальном времени</value>
   </data>
-  <data name="Xaml_SessionChrome_Arrow" xml:space="preserve">
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
     <value>Стрелка</value>
   </data>
-  <data name="Xaml_SessionChrome_BlockArrow" xml:space="preserve">
+  <data name="Chrome_BlockArrow" xml:space="preserve">
     <value>Блочная стрелка</value>
   </data>
-  <data name="Xaml_SessionChrome_BringForward" xml:space="preserve">
+  <data name="Chrome_BringForward" xml:space="preserve">
     <value>Переместить вперёд</value>
   </data>
-  <data name="Xaml_SessionChrome_BringTheSelectedContainerToTheFront" xml:space="preserve">
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
     <value>Переместить выбранный контейнер на передний план</value>
   </data>
-  <data name="Xaml_SessionChrome_BringTheSelectionOneStepForward" xml:space="preserve">
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
     <value>Переместить выделенное на один слой вперёд</value>
   </data>
-  <data name="Xaml_SessionChrome_BringToFront" xml:space="preserve">
+  <data name="Chrome_BringToFront" xml:space="preserve">
     <value>На передний план</value>
   </data>
-  <data name="Xaml_SessionChrome_CanvasOnly" xml:space="preserve">
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
     <value>Только полотно</value>
   </data>
-  <data name="Xaml_SessionChrome_ClearStrokes" xml:space="preserve">
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
     <value>Очистить штрихи</value>
   </data>
-  <data name="Xaml_SessionChrome_ClickOnTheBoardToTypeA" xml:space="preserve">
+  <data name="Chrome_TextTooltip" xml:space="preserve">
     <value>Щёлкните по доске, чтобы добавить надпись</value>
   </data>
-  <data name="Xaml_SessionChrome_Copy" xml:space="preserve">
+  <data name="Chrome_Copy" xml:space="preserve">
     <value>Копировать</value>
   </data>
-  <data name="Xaml_SessionChrome_CopyCtrlC" xml:space="preserve">
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
     <value>Копировать</value>
   </data>
-  <data name="Xaml_SessionChrome_Curved" xml:space="preserve">
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
     <value>Изогнутая стрелка</value>
   </data>
-  <data name="Xaml_SessionChrome_Design" xml:space="preserve">
+  <data name="Chrome_Design" xml:space="preserve">
     <value>Конструирование</value>
   </data>
-  <data name="Xaml_SessionChrome_Diamond" xml:space="preserve">
+  <data name="Chrome_Diamond" xml:space="preserve">
     <value>Ромб</value>
   </data>
-  <data name="Xaml_SessionChrome_Disconnect" xml:space="preserve">
+  <data name="Chrome_Disconnect" xml:space="preserve">
     <value>Отключить</value>
   </data>
-  <data name="Xaml_SessionChrome_DisconnectTheSelectedLiveViewTheLastFrame" xml:space="preserve">
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
     <value>Отключить выбранный захват и оставить последний кадр. Чтобы продолжить, выберите «Подключить заново».</value>
   </data>
-  <data name="Xaml_SessionChrome_Download" xml:space="preserve">
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
     <value>Скачать</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA" xml:space="preserve">
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать прямоугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_095582a9" xml:space="preserve">
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать треугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_1d9063e1" xml:space="preserve">
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать капсулу</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_4214569f" xml:space="preserve">
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать пятиугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_57bb0fef" xml:space="preserve">
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать параллелограмм</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_7f46695a" xml:space="preserve">
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать ромб</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_86a8280f" xml:space="preserve">
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать скруглённый прямоугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_b853f77a" xml:space="preserve">
+  <data name="Chrome_LineTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать линию</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_dc19d614" xml:space="preserve">
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать изогнутую стрелку</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_df3c05ae" xml:space="preserve">
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать блочную стрелку</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawA_f3571df6" xml:space="preserve">
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать эллипс</value>
   </data>
-  <data name="Xaml_SessionChrome_DragOnTheBoardToDrawAn" xml:space="preserve">
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
     <value>Проведите по доске, чтобы нарисовать стрелку</value>
   </data>
-  <data name="Xaml_SessionChrome_Edit" xml:space="preserve">
+  <data name="Chrome_EditTab" xml:space="preserve">
     <value>_Правка</value>
   </data>
-  <data name="Xaml_SessionChrome_Ellipse" xml:space="preserve">
+  <data name="Chrome_Ellipse" xml:space="preserve">
     <value>Эллипс</value>
   </data>
-  <data name="Xaml_SessionChrome_Export" xml:space="preserve">
+  <data name="Chrome_Export" xml:space="preserve">
     <value>Экспорт</value>
   </data>
-  <data name="Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE" xml:space="preserve">
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
     <value>Экспорт в PowerPoint или PDF</value>
   </data>
-  <data name="Xaml_SessionChrome_File" xml:space="preserve">
+  <data name="Chrome_FileTab" xml:space="preserve">
     <value>_Файл</value>
   </data>
-  <data name="Xaml_SessionChrome_Frame" xml:space="preserve">
+  <data name="Chrome_Frame" xml:space="preserve">
     <value>Рамка</value>
   </data>
-  <data name="Xaml_SessionChrome_Freeze" xml:space="preserve">
+  <data name="Chrome_Freeze" xml:space="preserve">
     <value>Приостановить</value>
   </data>
-  <data name="Xaml_SessionChrome_FreezeOrResumeTheSelectedLiveView" xml:space="preserve">
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
     <value>Приостановить или возобновить выбранный захват</value>
   </data>
-  <data name="Xaml_SessionChrome_FullScreen" xml:space="preserve">
+  <data name="Chrome_FullScreen" xml:space="preserve">
     <value>Полный экран</value>
   </data>
-  <data name="Xaml_SessionChrome_FullScreenF11" xml:space="preserve">
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
     <value>Полноэкранный режим</value>
   </data>
-  <data name="Xaml_SessionChrome_Grid" xml:space="preserve">
+  <data name="Chrome_Grid" xml:space="preserve">
     <value>Сетка</value>
   </data>
-  <data name="Xaml_SessionChrome_Help" xml:space="preserve">
+  <data name="Chrome_HelpTab" xml:space="preserve">
     <value>_Справка</value>
   </data>
-  <data name="Xaml_SessionChrome_HideTheFramesAndTheirTitles" xml:space="preserve">
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
     <value>Скрыть рамки и их заголовки</value>
   </data>
-  <data name="Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow" xml:space="preserve">
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
     <value>Скрыть заголовок и вкладки, сохранив размер окна</value>
   </data>
-  <data name="Xaml_SessionChrome_Import" xml:space="preserve">
+  <data name="Chrome_Import" xml:space="preserve">
     <value>Импорт</value>
   </data>
-  <data name="Xaml_SessionChrome_Insert" xml:space="preserve">
+  <data name="Chrome_InsertTab" xml:space="preserve">
     <value>Вс_тавка</value>
   </data>
-  <data name="Xaml_SessionChrome_KeepTheseToolsOnAPaletteYou" xml:space="preserve">
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
     <value>Перенести инструменты на плавающую палитру</value>
   </data>
-  <data name="Xaml_SessionChrome_Line" xml:space="preserve">
+  <data name="Chrome_Line" xml:space="preserve">
     <value>Линия</value>
   </data>
-  <data name="Xaml_SessionChrome_LiveView" xml:space="preserve">
+  <data name="Chrome_LiveView" xml:space="preserve">
     <value>Захват</value>
   </data>
-  <data name="Xaml_SessionChrome_New" xml:space="preserve">
+  <data name="Chrome_New" xml:space="preserve">
     <value>Создать</value>
   </data>
-  <data name="Xaml_SessionChrome_NotNow" xml:space="preserve">
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
     <value>Не сейчас</value>
   </data>
-  <data name="Xaml_SessionChrome_Open" xml:space="preserve">
+  <data name="Chrome_Open" xml:space="preserve">
     <value>Открыть</value>
   </data>
-  <data name="Xaml_SessionChrome_OpenCtrlO" xml:space="preserve">
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
     <value>Открыть</value>
   </data>
-  <data name="Xaml_SessionChrome_Palette" xml:space="preserve">
+  <data name="Chrome_Palette" xml:space="preserve">
     <value>Палитра</value>
   </data>
-  <data name="Xaml_SessionChrome_Parallelogram" xml:space="preserve">
+  <data name="Chrome_Parallelogram" xml:space="preserve">
     <value>Параллелограмм</value>
   </data>
-  <data name="Xaml_SessionChrome_Paste" xml:space="preserve">
+  <data name="Chrome_Paste" xml:space="preserve">
     <value>Вставить</value>
   </data>
-  <data name="Xaml_SessionChrome_PasteCtrlV" xml:space="preserve">
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
     <value>Вставить</value>
   </data>
-  <data name="Xaml_SessionChrome_Pentagon" xml:space="preserve">
+  <data name="Chrome_Pentagon" xml:space="preserve">
     <value>Пятиугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_Preferences" xml:space="preserve">
+  <data name="Chrome_Preferences" xml:space="preserve">
     <value>Настройки</value>
   </data>
-  <data name="Xaml_SessionChrome_Reconnect" xml:space="preserve">
+  <data name="Chrome_Reconnect" xml:space="preserve">
     <value>Подключить заново</value>
   </data>
-  <data name="Xaml_SessionChrome_ReconnectTheSelectedLiveView" xml:space="preserve">
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
     <value>Заново подключить выбранный захват</value>
   </data>
-  <data name="Xaml_SessionChrome_Rectangle" xml:space="preserve">
+  <data name="Chrome_Rectangle" xml:space="preserve">
     <value>Прямоугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_Redo" xml:space="preserve">
+  <data name="Chrome_Redo" xml:space="preserve">
     <value>Повторить</value>
   </data>
-  <data name="Xaml_SessionChrome_RedoCtrlY" xml:space="preserve">
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
     <value>Повторить</value>
   </data>
-  <data name="Xaml_SessionChrome_RemoveEveryInkStrokeFromTheBoard" xml:space="preserve">
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
     <value>Удалить все рукописные штрихи с доски</value>
   </data>
-  <data name="Xaml_SessionChrome_Rounded" xml:space="preserve">
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
     <value>Скруглённый прямоугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_Save" xml:space="preserve">
+  <data name="Chrome_Save" xml:space="preserve">
     <value>Сохранить</value>
   </data>
-  <data name="Xaml_SessionChrome_SaveAs" xml:space="preserve">
+  <data name="Chrome_SaveAs" xml:space="preserve">
     <value>Сохранить как</value>
   </data>
-  <data name="Xaml_SessionChrome_SaveAsShiftF12" xml:space="preserve">
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
     <value>Сохранить как</value>
   </data>
-  <data name="Xaml_SessionChrome_SaveCtrlS" xml:space="preserve">
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
     <value>Сохранить</value>
   </data>
-  <data name="Xaml_SessionChrome_SendBackward" xml:space="preserve">
+  <data name="Chrome_SendBackward" xml:space="preserve">
     <value>Переместить назад</value>
   </data>
-  <data name="Xaml_SessionChrome_SendTheSelectedContainerToTheBack" xml:space="preserve">
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
     <value>Переместить выбранный контейнер на задний план</value>
   </data>
-  <data name="Xaml_SessionChrome_SendTheSelectionOneStepBack" xml:space="preserve">
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
     <value>Переместить выделенное на один слой назад</value>
   </data>
-  <data name="Xaml_SessionChrome_SendToBack" xml:space="preserve">
+  <data name="Chrome_SendToBack" xml:space="preserve">
     <value>На задний план</value>
   </data>
-  <data name="Xaml_SessionChrome_ShowAFaintGridBehindTheBoard" xml:space="preserve">
+  <data name="Chrome_GridTooltip" xml:space="preserve">
     <value>Показать фоновую сетку</value>
   </data>
-  <data name="Xaml_SessionChrome_ShowFrames" xml:space="preserve">
+  <data name="Chrome_ShowFrames" xml:space="preserve">
     <value>Показать рамки</value>
   </data>
-  <data name="Xaml_SessionChrome_Stadium" xml:space="preserve">
+  <data name="Chrome_Stadium" xml:space="preserve">
     <value>Капсула</value>
   </data>
-  <data name="Xaml_SessionChrome_Text" xml:space="preserve">
+  <data name="Chrome_Text" xml:space="preserve">
     <value>Текст</value>
   </data>
-  <data name="Xaml_SessionChrome_Triangle" xml:space="preserve">
+  <data name="Chrome_Triangle" xml:space="preserve">
     <value>Треугольник</value>
   </data>
-  <data name="Xaml_SessionChrome_TurnOnTheDesignTools" xml:space="preserve">
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
     <value>Включить инструменты конструирования</value>
   </data>
-  <data name="Xaml_SessionChrome_Undo" xml:space="preserve">
+  <data name="Chrome_Undo" xml:space="preserve">
     <value>Отменить</value>
   </data>
-  <data name="Xaml_SessionChrome_UndoCtrlZ" xml:space="preserve">
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
     <value>Отменить</value>
   </data>
-  <data name="Xaml_SessionChrome_View" xml:space="preserve">
+  <data name="Chrome_ViewTab" xml:space="preserve">
     <value>_Вид</value>
   </data>
-  <data name="Xaml_Toolbar_PenOrCalligraphy" xml:space="preserve">
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
     <value>Перо или каллиграфическое перо</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_Cancel" xml:space="preserve">
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
     <value>Отмена</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_DiscardChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
     <value>Отбросить изменения</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_KeepForNextTime" xml:space="preserve">
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
     <value>Восстановить при следующем запуске</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_LeaveTheFileAloneThisBoardComes" xml:space="preserve">
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
     <value>Оставить файл без изменений. Доска будет восстановлена при следующем запуске.</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_Save" xml:space="preserve">
+  <data name="UnsavedChanges_Save" xml:space="preserve">
     <value>Сохранить</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_ThrowThemAwayAndKeepTheFile" xml:space="preserve">
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
     <value>Отбросить изменения и оставить последнюю сохранённую версию файла.</value>
   </data>
-  <data name="Xaml_UnsavedChangesWindow_UnsavedChanges" xml:space="preserve">
+  <data name="UnsavedChanges_Title" xml:space="preserve">
     <value>Несохранённые изменения</value>
   </data>
   <data name="Updates_Available" xml:space="preserve">

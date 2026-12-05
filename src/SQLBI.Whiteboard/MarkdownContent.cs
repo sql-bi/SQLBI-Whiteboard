@@ -94,11 +94,11 @@ internal sealed class MarkdownContent
             {
                 result = index < MermaidSource.MaximumDiagrams
                     ? await renderer.RenderAsync(source)
-                    : MermaidDiagram.Failure(UiStrings.Get("Code_MarkdownContent_WhiteboardDrawsUpTo16Diagrams"));
+                    : MermaidDiagram.Failure(UiStrings.Get("Mermaid_TooManyDiagrams"));
             }
             catch (Exception exception) when (exception is not OutOfMemoryException)
             {
-                result = MermaidDiagram.Failure(UiStrings.Get("Code_MarkdownContent_TheLocalDiagramRendererIsUnavailable"));
+                result = MermaidDiagram.Failure(UiStrings.Get("Mermaid_RendererUnavailable"));
             }
             results[source] = result;
         }
