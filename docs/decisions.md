@@ -1087,12 +1087,14 @@ in English, because the MSI language takes part in upgrade detection.
   and default title, and the placeholder text that Microsoft Whiteboard import puts on a
   board, are written in the language Whiteboard runs in at that moment, and do not change
   if the language changes later.
-- **Languages are added in waves.** Italian, Ukrainian, Spanish, Portuguese (Brazilian text,
-  shipped as `pt`), German, and French come first: they are written in scripts Segoe UI
-  covers, and German has the longest strings, so it is the layout test. Japanese, Chinese
-  (Simplified), and Korean follow, after checking the fonts the PDF writer uses. Polish,
-  Dutch, Turkish, and Czech are added on request. Right-to-left languages are out of scope,
-  because they need layout work beyond translation.
+- **Fourteen languages besides English are drafted, and each is reviewed before release.**
+  Russian came with #197. Italian, Ukrainian, Spanish, Portuguese (Brazilian text, shipped as
+  `pt`), German, French, Japanese, Chinese (Simplified), Korean, Polish, Dutch, Turkish, and
+  Czech were translated by machine from the English and need a native speaker's review.
+  Review follows that order: the first six are written in scripts Segoe UI covers, and German
+  has the longest strings, so it is the layout test; Japanese, Chinese, and Korean also need
+  a check of the fonts the PDF writer uses. Right-to-left languages are out of scope, because
+  they need layout work beyond translation.
 - **Russian is released only together with Ukrainian.** A Russian resource file can exist
   on a branch, but a release that offers Russian also offers Ukrainian.
 

@@ -60,11 +60,12 @@ internal static class PreferencesSmokeTests
         Assert(UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "en") &&
             UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "ru"),
             "The build should record English and every Strings.<culture>.resx as interface languages.");
-        Assert(Resolve(null, "ru-RU") == "ru-RU" && Resolve(null, "en-GB") == "en-GB" && Resolve(null, "de-DE") == "en-US",
+        Assert(Resolve(null, "ru-RU") == "ru-RU" && Resolve(null, "en-GB") == "en-GB" && Resolve(null, "sv-SE") == "en-US" &&
+            Resolve(null, "pt-PT") == "pt-PT" && Resolve(null, "zh-CN") == "zh-CN" && Resolve(null, "zh-TW") == "en-US",
             "Automatic uses supported system languages and falls back to English.");
         Assert(Resolve("en", "ru-RU") == "en-US" && Resolve("ru", "en-GB") == "ru" && Resolve("ru", "ru-RU") == "ru-RU",
             "An explicit language takes precedence over the Windows display language, keeping Windows' region when it matches.");
-        Assert(Resolve("xx-unknown", "de-DE") == "en-US" && Resolve("xx-unknown", "ru-RU") == "ru-RU",
+        Assert(Resolve("xx-unknown", "sv-SE") == "en-US" && Resolve("xx-unknown", "ru-RU") == "ru-RU",
             "A language this build does not carry follows Windows.");
         Assert(settings.InterfaceLanguage is null,
             "An absent language choice follows the system language.");

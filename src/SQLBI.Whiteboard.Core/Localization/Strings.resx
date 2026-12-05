@@ -1857,7 +1857,7 @@
   </data>
   <data name="Toolbar_PanTooltip" xml:space="preserve">
     <value>Pan (H). Hold Space, or drag with the right or middle button, to pan with any tool</value>
-    <comment>H is the keyboard shortcut of the Pan tool and Space is a key; keep both as they are.</comment>
+    <comment>H is the keyboard shortcut of the Pan tool and stays as it is; write the Space key the way keyboards in your language name it.</comment>
   </data>
   <data name="Toolbar_PenTooltip" xml:space="preserve">
     <value>Pen</value>

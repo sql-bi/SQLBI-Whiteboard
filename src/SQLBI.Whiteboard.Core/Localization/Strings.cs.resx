@@ -1,0 +1,1950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>O aplikaci SQLBI Whiteboard</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>Je k dispozici verze {0}.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Verze {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>Oblast {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>Přehled</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>Vykreslování přehledu</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>Zápis souboru</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>Snímek</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} b.</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, na šířku</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>Export se nezdařil</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>Pořadí kreslení</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>Upravitelný</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>Exportovat do PDF</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>Exportovat do PowerPointu</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Letter, na šířku</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>Jeden snímek na oblast</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>Stránky</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>Dokument PDF|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>Obrázek</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>Prezentace PowerPoint|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>Pořadí čtení</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>Snímky</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>Standardní (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>Tabule bez názvu</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>Vektor</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>Celá tabule na jednom snímku</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>Širokoúhlý (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>Formátování {0}</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>Formátování {0} zatím není k dispozici</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>Hlasujte na GitHubu pro formátování a automatické rozpoznávání jazyka {0}. Přidejte k úvodnímu příspěvku problému reakci palec nahoru, abyste nám pomohli tomuto jazyku dát přednost.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>Obrázek</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>Zkratka {0} se už používá. Uvolněte ji v druhé aplikaci nebo v Předvolbách zvolte jinou.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>Vybrané okno bylo zavřeno. Zvolte jiné okno.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>Sloupce: {0}</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>{0} neobsahuje nic k importu.</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>Soubor {0} má neuložené změny z {1}, které zůstaly po neočekávaném ukončení aplikace SQLBI Whiteboard.&#10;&#10;Otevřít tyto změny místo uloženého souboru? Volbou Ne se otevře uložený soubor a změny se zahodí.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>Soubor {0} je příliš velký na import jako text.</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>Bloková šipka</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>Kaligrafie</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>LiveView nelze přidat</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>Výběr nelze zkopírovat</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>LiveView nelze odpojit</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>Soubor nelze přetáhnout</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>Výběr nelze duplikovat</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>LiveView nelze zmrazit</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>Nelze přejít do okna LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>Import se nezdařil</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>Obrázek nelze importovat</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Microsoft Whiteboard nelze importovat</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>Tabuli nelze importovat</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>Nelze otevřít</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>Tabuli nelze otevřít</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>Obsah schránky nelze vložit</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>Export nelze připravit</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>LiveView nelze znovu připojit</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>Klávesovou zkratku LiveView nelze zaregistrovat</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>Předchozí relaci nelze obnovit</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>LiveView nelze obnovit</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>Nelze se vrátit do LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>Tabuli nelze uložit</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>Zdroj LiveView nelze vybrat</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>Vytvořit novou tabuli? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>Vlastní</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>Tažením na prázdném plátně nakreslíte laso</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>Tažením na prázdném plátně nakreslíte obdélník</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>Exportovat</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>Přejít do zdrojového okna. {0} přepíná mezi ním a aplikací Whiteboard.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>Importovat</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Import z Microsoft Whiteboard</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>Import z PowerPointu</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>Soubory k importu|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|Prezentace PowerPoint|*.pptx|Export z Microsoft Whiteboard|*.zip|Import do Whiteboard|*.wimport|Obrázky|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>Laso</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>Laso. Podržením nebo dalším klepnutím přepnete na obdélník</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>Zachytávání LiveView selhalo</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>Cíl LiveView</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>Otevřít tuto tabuli? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>Otevřít tuto prezentaci jako novou tabuli? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>Otevřít tento import? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>Otevřít tento export z Microsoft Whiteboard jako novou tabuli? Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>Pero</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>Zaoblený obdélník</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>Uložit tabuli</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>Uložit tabuli jako</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>Vybrat</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>Vybrat. Podržením nebo dalším klepnutím přepnete na laso</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>Velikost {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>Snímek {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>Aplikace SQLBI Whiteboard byla neočekávaně ukončena, když byla otevřená tabule.&#10;&#10;Obnovit ji? Volbou Ne se zahodí.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>Aplikace SQLBI Whiteboard byla neočekávaně ukončena s otevřenými tabulemi (celkem {0}). Nejnovější z nich lze obnovit nyní, ostatní se nabídnou při příštím spuštění.&#10;&#10;Obnovit ji? Volbou Ne se zahodí.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>Výuka</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>Zdrojové okno nelze jednoznačně určit. Zachytávání LiveView je stále k dispozici.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>Zdrojové okno nelze aktivovat. Mohlo být zavřeno; znovu připojte LiveView a vyberte ho znovu.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>Na tabuli není nic k exportu.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>Tyto objekty nemají v aplikaci SQLBI Whiteboard obdobu a nebyly importovány:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Dokument Whiteboard|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Dokument Whiteboard|*.wboard|Import do Whiteboard|*.wimport|Prezentace PowerPoint|*.pptx|Export z Microsoft Whiteboard|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>Funkce Windows Graphics Capture není v tomto počítači podporována.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>Místní vykreslovací modul diagramů není k dispozici. Zkontrolujte WebView2 Runtime a restartujte Whiteboard.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard vykreslí nejvýše 16 diagramů v jednom kontejneru Markdown.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[Obrázek: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Vykreslování diagramu Mermaid…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>Konfigurační direktivy diagramu nejsou podporovány.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>Do tohoto bloku kódu zadejte zdrojový kód diagramu Mermaid.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard přijme nejvýše 12 000 znaků na diagram.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>Vykreslování diagramu bylo zrušeno.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid nemůže tento diagram vykreslit. Zkontrolujte jeho syntaxi.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>Vykreslovací modul diagramů byl ukončen.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>Místní soubory diagramů chybí nebo je nelze číst. Znovu sestavte nebo přeinstalujte Whiteboard.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>Místní vykreslovací modul diagramů se zastavil. Restartujte Whiteboard a zkuste to znovu.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>Čeká příliš mnoho diagramů. Restartujte Whiteboard a zkuste to znovu.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0} není export z Microsoft Whiteboard.</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>Vlastní objekt&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>Položky skupin</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Komponenta Loop</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Komponenta Loop]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>Položky šablon</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>Pracovní položka</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>Kreslení myší je zapnuté, takže levé tlačítko používá nástroj vybraný na panelu nástrojů. Kontejner přesunete nebo změníte jeho velikost tažením s podrženou klávesou Ctrl; dvojitým kliknutím s klávesou Ctrl ho přizpůsobíte plátnu. Pro posun táhněte pravým nebo prostředním tlačítkem, táhněte s podrženým mezerníkem nebo stiskněte H pro nástroj Posun.</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>Kreslení myší je vypnuté, takže myš posouvá, přibližuje a přesouvá kontejnery, ale nekreslí. Pro posun táhněte pravým nebo prostředním tlačítkem, táhněte s podrženým mezerníkem nebo stiskněte H pro nástroj Posun. Kreslení zapnete v části Nápověda &gt; Předvolby &gt; Vstup.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} z {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>Tabule</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>Připojování k PowerPointu</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>Import prezentace PowerPoint vyžaduje v tomto počítači PowerPoint z Microsoft 365.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>Otevírání prezentace</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>Načítání snímků</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>Spouštění PowerPointu</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>skryté: {0}</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>Šířka {0} pixelů</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>Řádek pro každý oddíl</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>Hotovo</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>Všechny snímky v této prezentaci jsou skryté.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>Přesně tak, jak ho vykreslí PowerPoint, v pevné velikosti</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>Rozložení</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>Jeden sloupec</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>Jeden řádek</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>Obrázky</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint ji nemohl otevřít.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>Ostré při jakémkoli přiblížení, vykreslené z písem prezentace</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>Snímek {0} z {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>Snímek 1 z {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG, nebo PNG pro snímek, jehož písma chybí</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>Předchozí obsah schránky nebylo možné vrátit.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>Výplň: {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>Šipka</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>B</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>Tučné</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>Přenést blíž</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>Přenést do popředí</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>Kopírovat</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>Zakřivená šipka</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>Odstranit</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>Duplikovat</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>Pevné</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>Písmo</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>Kurzíva</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>Ponechat každý konec tam, kam byl umístěn</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>Čára</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>Přesunout každý konec na stranu přivrácenou k druhému</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>Bez výplně</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>Přesunout dál</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>Přesunout do pozadí</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>Otočit o 45° proti směru hodinových ručiček</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>Otočit o 45° po směru hodinových ručiček</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>Psát do tvaru</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>U</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>Podtržení</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>Zmrazit</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>Zmrazit vybrané LiveView</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>Skrýt rámce a jejich názvy</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>Skrýt mřížku za tabulí</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>Ponechat tyto nástroje na přesouvatelné paletě</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>Skrýt návrhové nástroje a vrátit se do režimu {0}</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>Vrátit tyto nástroje zpět do tohoto řádku</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>Obnovit</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>Obnovit vybrané LiveView</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>Zobrazit za tabulí jemnou mřížku</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>Zobrazit rámce a jejich názvy</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>Zapnout návrhové nástroje</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. Snímek {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>SVG neobsahuje nic k vykreslení.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>Kód {0}</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>Kód DAX</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>Kód DAX pro {0}</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>Kód KQL</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>Kód KQL pro {0}</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>Prostý text</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>Kód SQL</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>Kód SQL pro {0}</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>{0} obsahuje neuložené změny</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>Vrátit se k tabuli a pokračovat.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>Vrátit se k tabuli. Jediná volba, při které zůstane kanál LiveView připojený.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>Zapsat změny do {0}.</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>V {0} nebylo možné nic rozdělit: text je tam menší, než je požadováno.</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, a další ({0})</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>Jedna stránka na oblast</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>Nejprve stránka s přehledem</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>Nejprve snímek s přehledem</value>
+  </data>
+  <data name="Export_PageCount_One" xml:space="preserve">
+    <value>{0} stránka</value>
+  </data>
+  <data name="Export_PageCount_Few" xml:space="preserve">
+    <value>{0} stránky</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0} stránek</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>Vykreslování stránky {0} z {1}</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>Vykreslování snímku {0} z {1}</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>oblast {0} na {1} %</value>
+  </data>
+  <data name="Export_SlideCount_One" xml:space="preserve">
+    <value>{0} snímek</value>
+  </data>
+  <data name="Export_SlideCount_Few" xml:space="preserve">
+    <value>{0} snímky</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>{0} snímků</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>Nejmenší text na stránce</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>Nejmenší text na snímku</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, první z nich přehled</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>Celá tabule na jedné stránce</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>{0} v této prezentaci</value>
+  </data>
+  <data name="Import_MissingFonts_One" xml:space="preserve">
+    <value>{0} snímek používá obrázek, protože jeho písma nejsou v tomto počítači.</value>
+  </data>
+  <data name="Import_MissingFonts_Few" xml:space="preserve">
+    <value>{0} snímky používají obrázek, protože jejich písma nejsou v tomto počítači.</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>{0} snímků používá obrázek, protože jejich písma nejsou v tomto počítači.</value>
+  </data>
+  <data name="Import_MissingVector_One" xml:space="preserve">
+    <value>{0} snímek používá obrázek, protože PowerPoint neposkytl jeho SVG.</value>
+  </data>
+  <data name="Import_MissingVector_Few" xml:space="preserve">
+    <value>{0} snímky používají obrázek, protože PowerPoint neposkytl jejich SVG.</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>{0} snímků používá obrázek, protože PowerPoint neposkytl jejich SVG.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>Tato prezentace žádné nemá</value>
+  </data>
+  <data name="Import_SectionCount_One" xml:space="preserve">
+    <value>{0} oddíl</value>
+  </data>
+  <data name="Import_SectionCount_Few" xml:space="preserve">
+    <value>{0} oddíly</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>{0} oddílů</value>
+  </data>
+  <data name="Import_SlideCount_One" xml:space="preserve">
+    <value>{0} snímek</value>
+  </data>
+  <data name="Import_SlideCount_Few" xml:space="preserve">
+    <value>{0} snímky</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>{0} snímků</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>Purpurová</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>Mátová</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>Téměř černá</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>Oranžová</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>Růžová</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>Blankytná</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>Modrozelená</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>Rumělková</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>Žlutá</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Diagramy Mermaid vyžadují Microsoft Edge WebView2 Runtime, který v tomto počítači není nainstalovaný. Nainstalujte ho a restartujte Whiteboard. Odkaz ke stažení najdete v častých dotazech na whiteboard.sqlbi.com.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>Aplikace</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>Komentář</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>Odkaz</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>Seznam</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>Vložená aplikace (AppIframeHost)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>Vlastní prvek (CustomElement)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>Rámec</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>Skupina (GroupFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>Hostovaný objekt (HostedFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Objekt Loop (LoopObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>Reakce</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>Tabulka</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>Starší šablona (LegacyTemplate)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>Neznámé</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>Pracovní položka (WorkItem)</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>Text: {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>Ponechat nástroj</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>Vrátit se k výběru</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>Ponechat nástroj nechá nástroj tvaru, spojnice nebo textu aktivní, takže další tažení nakreslí další stejný objekt. Vrátit se k výběru přepne zpět na Vybrat, jakmile je nakreslen jeden objekt, a ten zůstane vybraný, takže další tažení ho přesune místo kreslení dalšího.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>vložit&#10;vložení&#10;tvar&#10;spojnice&#10;konektor&#10;text&#10;nástroj&#10;podržet&#10;vybrat&#10;výběr&#10;po</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>Zda nástroj Vložení zůstane pro další tažení</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>Po vložení objektu</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>Jen objekty celé uvnitř</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>Objekty částečně uvnitř</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>Objekty částečně uvnitř vybere vše, čeho se oblast dotkne, takže rychlým tahem zachytíte celý diagram. Jen objekty celé uvnitř vybere tah nebo objekt, jen když je celý uvnitř, takže můžete vybrat jednu věc mezi ostatními.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>vybrat&#10;výběr&#10;oblast&#10;obdélník&#10;rámeček&#10;laso&#10;uvnitř&#10;částečně&#10;zcela&#10;celý</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>Zda musí být objekt celý uvnitř oblasti</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>Oblast vybírá</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>Zapnuto</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>Tabule</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>Vstup</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>Laserové ukazovátko</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>Výběr</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>Spuštění</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>Panel nástrojů</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>Aktualizace</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>Jednou denně se aplikace zeptá GitHubu, zda existuje novější vydané sestavení. Neodesílá žádný identifikátor počítače. Instalace z Microsoft Store aktualizuje Store a tento dotaz nikdy neprovádějí.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>aktualizace&#10;aktualizovat&#10;verze&#10;github&#10;stáhnout&#10;stažení&#10;vydání</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>Jednou denně se zeptat GitHubu, zda existuje novější sestavení</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>Kontrolovat nové verze</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>hloubka&#10;přenést blíž&#10;přesunout dál&#10;duplikovat&#10;pořadí&#10;pořadí vrstev&#10;vrstva&#10;vlastní</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>Přenést blíž, Přesunout dál a Duplikovat</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>Hloubka a duplikace</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>vložit&#10;tvar&#10;spojnice&#10;konektor&#10;text&#10;paleta&#10;otočení&#10;rotace&#10;úchyt&#10;vlastní</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>Karta a paleta Vložení, nástroje tvarů, spojnic a textu</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>Návrhové nástroje</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Po 20 sekundách bez vstupu perem, dotykem, myší nebo klávesnicí v aplikaci Whiteboard vyplní monitor, aniž by převzala fokus. Práce v jiné aplikaci odpočet nerestartuje. F11 a Esc ukončí režim celé obrazovky jako obvykle a restartují 20 sekund.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>celá obrazovka&#10;fullscreen&#10;automaticky&#10;nečinnost&#10;neaktivita&#10;20 sekund&#10;pozadí&#10;fokus&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>Vyplnit monitor po 20 sekundách bez vstupu</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>Při nečinnosti přejít na celou obrazovku</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>Ignorovat</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>Rekurzivně</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>Jednou</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>Ignorovat ponechá výběr, který vytvořila oblast. Jednou navíc jednou přidá to, čeho se výběr dotýká, takže se zahrne popisek vedle obrázku. Rekurzivně opakuje, dokud už nic nepřibude, takže jeden tah vybere celý propojený diagram.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>vybrat&#10;výběr&#10;rozšířit&#10;dotyk&#10;dotýkající&#10;zvětšit&#10;rekurzivní&#10;propojený&#10;soused&#10;sousední</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>Zda se výběr rozšíří na to, čeho se dotýká</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>Rozšířit na dotýkající se</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>výběr&#10;tah&#10;laso&#10;oblast&#10;rozšířit&#10;dotyk&#10;vlastní</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>Výběr tahů klepnutím, laso, dvě nastavení výběru</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>Rozšířený výběr</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>Zapnuto</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>Když není rozpoznáno pero</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>Vypnuto ponechá jeden prst pro posouvání tabule. Zapnuto způsobí, že jeden prst kreslí aktuálním nástrojem, a přidá Gumu a Posun na panel nástrojů. Když není rozpoznáno pero kreslí jen na počítači, kde Windows nehlásí žádné pero.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>prst&#10;dotyk&#10;pero&#10;kreslit&#10;kreslení&#10;tablet&#10;stylus&#10;digitizér</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>Zda jeden prst kreslí, nebo posouvá</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>Kreslení prstem</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>Tečky</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>Čáry</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>Čáry nebo Tečky vykreslí jemnou mřížku pod vším na obrazovce, nikdy však v exportu, náhledu ani miniatuře v Průzkumníkovi.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>mřížka&#10;čáry&#10;tečky&#10;pozadí&#10;tabule&#10;přiblížení&#10;milimetrový papír&#10;čtverečkovaný</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>Jemná mřížka z čar nebo teček za tabulí</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>Mřížka na pozadí</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>Pixely při přiblížení 100 %. Platí pro další soubor .wimport a nepřeuspořádá existující kontejnery. Výchozí hodnota je 32 px.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>import&#10;wimport&#10;vodorovné&#10;horizontální&#10;rozestup&#10;mezera&#10;pixely&#10;rozložení</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>Mezera mezi importovanými kontejnery v řádku</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>Vodorovné rozestupy</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>Pixely při přiblížení 100 %, měřeno pod nejvyšší položkou předchozího řádku. Platí pro explicitní zalomení řádku a automatické zalamování v dalším souboru .wimport. Výchozí hodnota je 32 px.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>import&#10;wimport&#10;svislé&#10;vertikální&#10;rozestup&#10;mezera&#10;pixely&#10;řádek&#10;řádka&#10;rozložení</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>Mezera mezi importovanými řádky</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>Svislé rozestupy</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>Při vypnutí pocházejí tvary, spojnice a text z karty Vložení na pásu karet a podržení tlačítka Vybrat přepíná, co nakreslí tažení na prázdném plátně. Při zapnutí získá plovoucí panel nástrojů vedle tlačítka Vybrat tlačítko Vložit, jehož rozevírací nabídka nabízí totéž, a na tlačítku Vybrat šipku s volbami Obdélník a Laso.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>vložit&#10;tvar&#10;panel nástrojů&#10;laso&#10;vybrat&#10;šipka&#10;rozevírací nabídka&#10;tlačítko</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>Tlačítko Vložit a šipka Laso na širším panelu nástrojů</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>Vložit a Laso na panelu nástrojů</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>Při zapnutí obsahuje panel devět tvarů, tři spojnice a Text na dosah během kreslení. Úchytem podél jeho levého okraje ho přetáhnete kamkoli v okně myší, perem nebo prstem.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>vložit&#10;paleta&#10;tvar&#10;spojnice&#10;konektor&#10;text&#10;připnout&#10;plovoucí&#10;přesunout&#10;přetáhnout</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>Přesouvatelná paleta s tvary, spojnicemi a textem</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>Paleta Vložení</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;slábnutí&#10;mizení&#10;doznívání&#10;stopa</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>Jak dlouho stopa po podržení mizí</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>Doba mizení</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>Každý tah zvlášť</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>Sdílené mezi tahy</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>Zda nový tah udrží předchozí stopu viditelnou, nebo spustí vlastní časovač.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>laser&#10;podržení&#10;sdílené&#10;tah</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>Zda nový tah udrží předchozí stopu viditelnou</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>Podržení</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;mizení&#10;podržení&#10;stopa&#10;doba&#10;trvání</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>Jak dlouho zůstane laser po zvednutí plně viditelný</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>Doba stopy</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>Silná</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>Slabá</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>Střední</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>Pero při rychlém klepnutí hlásí malý tlak. Každá možnost ukazuje takové klepnutí nad pevným tahem. Možnosti ztenčují lehké klepnutí v různé míře a pevný tah nemění.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>laser&#10;síla&#10;tloušťka&#10;šířka&#10;tlak&#10;stopa</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>Jak moc se ztenčí lehký dotyk</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>Síla stopy</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>V aplikaci Whiteboard přejde do zdrojového okna vybraného LiveView nebo naposledy navštíveného. Z jakékoli jiné aplikace nebo virtuální plochy se vrátí do aplikace Whiteboard a obnoví toto LiveView. Jiná aplikace, která používá stejné klávesy, je nedostane, dokud LiveView zobrazuje okno.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;zkratka&#10;klávesová zkratka&#10;klávesnice&#10;klávesy&#10;přepnout&#10;zdroj&#10;okno&#10;návrat&#10;virtuální plocha&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Přepínat mezi aplikací Whiteboard a oknem LiveView</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>Zkratka zdrojového okna</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>Vlastní</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>Návrh</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>Výuka</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>Návrh nabízí všechny nástroje. Výuka ponechá nástroje pro poznámky a laso a ostatní skryje. Vlastní používá níže uvedené skupiny.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>režim&#10;výuka&#10;vyučování&#10;návrh&#10;vlastní&#10;jednoduchý&#10;skrýt&#10;nástroje&#10;vložit</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>Které návrhové ovládací prvky tabule nabízí</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>Režim</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>Zapnuto</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>Když není pero ani dotyková obrazovka</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>Vypnuto ponechá levé tlačítko pro přesouvání kontejnerů a změnu jejich velikosti. Zapnuto způsobí, že kreslí aktuálním nástrojem, a přidá Gumu a Posun na panel nástrojů; kontejner pak přesunete klávesou Ctrl s levým tlačítkem. Když není pero ani dotyková obrazovka kreslí jen na počítači, kde Windows nehlásí ani jedno.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>myš&#10;kreslit&#10;kreslení&#10;ukazatel&#10;bez pera&#10;digitizér&#10;levé tlačítko&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>Co dělá levé tlačítko myši</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>Kreslení myší</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>Zastaví zachytávání, když je v popředí jiná aplikace, a ponechá viditelný poslední snímek. LiveView, která jste pozastavili ručně, zůstanou pozastavená. Dialogová okna aplikace Whiteboard se nepočítají jako přepnutí aplikace.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;zachytávání&#10;pozastavit&#10;obnovit&#10;fokus&#10;pozadí&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>Po návratu obnovit dříve aktivní LiveView</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Pozastavit, když Whiteboard ztratí fokus</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>Laser</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>Rovná čára</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>Podržte boční tlačítko pro Laser, nebo ho podržte před začátkem tahu pro Rovnou čáru. Uvolněním akci ukončíte; stisknutí uprostřed tahu Rovnou čáru nespustí. Zadní konec a horní tlačítko vždy gumují.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>pero&#10;boční tlačítko&#10;tlačítko&#10;laser&#10;rovná&#10;čára&#10;shift&#10;stylus&#10;guma&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>Co dělá podržení bočního tlačítka</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>Tlačítko pera</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>Vymazat hledání</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>Žádné nastavení neodpovídá.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (nepřipojeno)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>Další informace o: {0}</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>Posunout dolů</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>Posunout nahoru</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>Hlavní monitor</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>Hledat nastavení</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>Předvolby</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq, pokud je k dispozici</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>vlastnost&#10;vlastnosti&#10;panel&#10;barva&#10;tloušťka&#10;výplň&#10;písmo&#10;nabídka&#10;vlastní</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>Panel nad výběrem: barva, tloušťka, výplň a písmo</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>Panel vlastností</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>Vrátí se k tabuli, která byla otevřená při posledním zavření aplikace, se stejným přiblížením a pozicí; při vypnutí začne každé spuštění prázdnou tabulí. Kontejner LiveView se vrátí jako svůj poslední snímek a vyžaduje Znovu připojit.</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>relace&#10;obnovit&#10;znovu otevřít&#10;automatické ukládání&#10;zotavit&#10;pád&#10;spuštění&#10;poslední</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>Vrátit se k tomu, co bylo otevřené při posledním zavření</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>Znovu otevřít poslední tabuli</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>Zapnuto</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>Při vypnutí je Guma na panelu nástrojů, jen když ji tam přidá kreslení prstem nebo myší, protože zadní konec pera už gumuje. Při zapnutí tam zůstane i pro pero, což je jediný způsob, jak se ke Gumě dostat s perem bez zadního konce. V kompaktních rozloženích se připojí k řadě nástrojů a v Duální paletě je pod paletou. Posun to neovlivní a na panelu nástrojů zůstane, jen když ho tam přidá něco jiného.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>guma&#10;panel nástrojů&#10;tlačítko&#10;pero&#10;gumovat&#10;mazat&#10;bez gumy</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>Ponechat ji na panelu nástrojů pro pero bez gumy</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>Vždy zobrazit Gumu</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>Vložení zkouší formáty shora dolů a použije první, který text přijme. Prostý text přijme jakýkoli text a je poslední, takže kód a Markdown se rozpoznají dříve. Přesuňte ho na začátek, pokud chcete vkládat vždy prostý text. Rozpoznané přípony souborů (.dax, .sql, .kql, .txt) si jazyk ponechají. Jazyky, které zvolíte ručně u kontejneru, v tomto seznamu nejsou.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>úryvek&#10;jazyk&#10;dax&#10;sql&#10;kql&#10;vložit&#10;formát&#10;text&#10;pořadí</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>Jako který formát se vložený text zkusí nejdřív</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>Pořadí formátů úryvků</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>Při příštím spuštění aplikace vyplní aktuální monitor a skryje záhlaví a karty. F11 v této relaci dál přepíná. Ctrl+F11 skryje rámec okna bez vyplnění monitoru.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>celá obrazovka&#10;fullscreen&#10;f11&#10;maximalizovat</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>Při spuštění vyplnit monitor a skrýt rámec okna</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>Spustit na celé obrazovce</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>monitor&#10;displej&#10;cintiq&#10;wacom&#10;obrazovka</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>Který displej okno použije při spuštění</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>Otevřít na</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>Když je Kreslení myší vypnuté a vyberete nástroj na panelu nástrojů myší, nabídne se jeho zapnutí. Dotaz se zobrazí jednou za relaci a už nikdy, pokud nabídku trvale odmítnete.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>myš&#10;nabídka&#10;výzva&#10;dialog&#10;panel nástrojů&#10;navrhnout&#10;zeptat</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>Zeptat se jednou za relaci, když je kreslení myší vypnuté</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>Nabídnout kreslení myší, když myš vybere nástroj</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>Šipka na tlačítku Pero</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>Duální paleta</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>Ikony vedle velikostí</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>Duální paleta ponechá viditelné barvy a velikosti obou nástrojů. Ostatní rozložení používají kompaktní panel a panel pro jeden nástroj.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>panel nástrojů&#10;rozložení&#10;kaligrafie&#10;paleta&#10;šipka</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>Jak jsou uspořádané barvy a velikosti</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>Rozložení</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>Dole uprostřed</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>Vlevo dole</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>Vpravo dole</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>Vlevo nahoře</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>Vpravo nahoře</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>Vpravo nahoře udrží panel nástrojů při nahrávání pod obvyklým obrazem přednášejícího v obraze.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>panel nástrojů&#10;pozice&#10;umístění&#10;pip&#10;obraz v obraze</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>Ve kterém rohu je panel nástrojů</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>Pozice</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>Automaticky (jazyk systému)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>jazyk&#10;lokalizace&#10;národní prostředí&#10;čeština&#10;angličtina&#10;ruština&#10;restart&#10;překlad</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>Nový jazyk se projeví po restartování aplikace Whiteboard</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>Jazyk rozhraní</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Při spuštění upozorní, když Windows nehlásí pero ani dotykovou obrazovku, a vysvětlí, co místo pera nabízí Kreslení myší. Vypněte to, pokud se upozornění zobrazuje na počítači, který je má.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>pero&#10;dotyk&#10;dotyková obrazovka&#10;digitizér&#10;tablet&#10;myš&#10;upozornění&#10;varování&#10;spuštění</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Při spuštění upozornit, když Windows nehlásí digitizér</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>Upozornit, když není čím kreslit</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>Kosočtverec</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>Elipsa</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>Rovnoběžník</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>Pětiúhelník</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>Obdélník</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>Kapsle</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>Trojúhelník</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>Oblasti se dělí, dokud jejich text nemá tuto velikost. Oblast, kterou rozdělit nelze, se zmenší a označí.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>Dělit, dokud text nemá tuto velikost; jinak zmenšit a označit.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>Upravitelný: obrázky a text jako objekty, rukopis navrchu.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>Prázdné místo této šířky při přiblížení 1 odděluje oblasti.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>Prázdné místo této šířky v pixelech obrazovky při přiblížení 1 odděluje dvě oblasti.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Exportovat…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>Zápatí: název tabule, datum, stránka</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Formát</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>Mezera mezi oblastmi</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>Pořadí</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>Nejprve snímek s přehledem</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>Obsah stránky</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>Velikost stránky</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>Obrázek je přesný. Upravitelný umístí obrázky a textové kontejnery na snímek jako objekty a rukopis jako jeden obrázek nad nimi.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>Obrázek je přesný. Vektor vykreslí rukopis jako křivky a text jako vybíratelný text, ostrý při jakémkoli přiblížení.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>Příprava náhledu</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>Obsah snímku</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>Velikost snímku</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>Snímky</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>Nejmenší text na snímku</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>Textové kontejnery do poznámek</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>Vektor: rukopis jako křivky, vybíratelný text, ostrý při jakémkoli přiblížení.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>Hlasovat na GitHubu</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Systém Windows nemohl otevřít prohlížeč. Zkopírujte místo toho adresu:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>Název rámce</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>Název snímku na jeho kartě a na exportovaném snímku.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>Plátno tabule</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>Kaligrafie</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>Tažením přesunete paletu</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>Guma</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>Zmrazit LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>Přejít do zdrojového okna LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>Přejít do zdrojového okna</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>Zvýrazňovač</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>Vložit</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>Vložit tvar</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>Laserové ukazovátko</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>Posun</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>Posun (H). Podržením mezerníku nebo tažením pravým či prostředním tlačítkem posouváte s jakýmkoli nástrojem</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>Pero</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>Vrátit tyto nástroje do řádku Vložení</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>Obdélník nebo laso</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>Obnovit LiveView</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>Vybrat</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>Vybrat. Podržením nebo dalším klepnutím přepnete na laso</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>Typ úryvku</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>Kopírovat cesty</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>Některé soubory nelze importovat</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>Tyto soubory chyběly nebo je nebylo možné číst, a proto byly přeskočeny.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>Tuto zprávu už nezobrazovat</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>Kreslit myší?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>Zapnout režim myši</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard je navržen pro pero a dotykovou obrazovku. Pokud chcete raději používat myš, můžete v Předvolbách zapnout Kreslení myší.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>Levé tlačítko pak používá vybraný nástroj a klávesa Ctrl s levým tlačítkem přesouvá kontejner a mění jeho velikost. Pro posun táhněte pravým nebo prostředním tlačítkem, táhněte s podrženým mezerníkem nebo stiskněte H pro nástroj Posun. Myš nehlásí tlak, takže se rukopis kreslí stejnou šířkou. Na chování pera se nic nemění.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>Myš nehlásí tlak, takže se čára kreslí stejnou šířkou – jediným nástrojem, jehož šířka se dál mění, je Kaligrafie, protože ji určuje rychlost. Pero by přidalo tlak, zadní gumu, odmítání dlaně a indikátor při najetí, který ukazuje, co by udělalo klepnutí.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>Tuto zprávu už nezobrazovat</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>Nebylo nalezeno pero ani dotyková obrazovka</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard je určen pro kreslení perem nebo prstem. Windows v tomto počítači nehlásí žádný pérový tablet ani dotykovou obrazovku.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>Rámec kolem každého snímku</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>Změnit počet pixelů na šířku snímku, který se importuje jako PNG</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>Importovat</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>Import z PowerPointu</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>Zahrnout skryté snímky</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>Rozložení</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>Rozlišení PNG:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>Obrázky</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>O aplikaci</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>O aplikaci SQLBI Whiteboard</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>Přidat rámec: snímek nakreslený na tabuli, který Export použije tak, jak je</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>Přidat na tuto tabuli prezentaci PowerPoint, obrázek nebo recept .wimport</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>Přidat LiveView</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>Šipka</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>Šipka</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>Přenést blíž</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>Přenést vybraný kontejner do popředí</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>Přenést výběr o úroveň blíž</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>Do popředí</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>Jen plátno</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>Vymazat tahy</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>Kliknutím na tabuli napíšete popisek</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>Kopírovat</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>Kopírovat</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>Zakřivená</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>Návrh</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>Kosočtverec</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>Odpojit</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>Odpojit vybrané LiveView. Poslední snímek zůstane; Znovu připojit obnoví živý přenos.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte obdélník</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte trojúhelník</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte kapsli</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte pětiúhelník</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte rovnoběžník</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte kosočtverec</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte zaoblený obdélník</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte čáru</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte zakřivenou šipku</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte blokovou šipku</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte elipsu</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>Tažením na tabuli nakreslíte šipku</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>Ú_pravy</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>Elipsa</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>Exportovat</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>Exportovat do PowerPointu nebo PDF</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>_Soubor</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>Rámec</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>Zmrazit</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>Zmrazit nebo obnovit vybrané LiveView</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>Celá obrazovka</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>Celá obrazovka</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>Mřížka</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>_Nápověda</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>Skrýt rámce a jejich názvy</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>Skrýt záhlaví a karty, zachovat velikost okna</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>Importovat</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>_Vložení</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>Ponechat tyto nástroje na přesouvatelné paletě</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>Čára</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>Nový</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>Teď ne</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>Paleta</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>Rovnoběžník</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>Vložit</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>Vložit</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>Pětiúhelník</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>Předvolby</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>Znovu připojit</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>Znovu připojit vybrané LiveView</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>Obdélník</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>Znovu</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>Znovu</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>Odebrat z tabule všechny tahy rukopisu</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>Zaoblený</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>Uložit jako</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>Uložit jako</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>Přesunout dál</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>Přesunout vybraný kontejner do pozadí</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>Přesunout výběr o úroveň dál</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>Do pozadí</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>Zobrazit za tabulí jemnou mřížku</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>Rámce</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>Kapsle</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>Trojúhelník</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>Zapnout návrhové nástroje</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>Zpět</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>_Zobrazení</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>Pero nebo kaligrafie</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>Zahodit změny</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>Ponechat na příště</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>Soubor zůstane beze změny. Tato tabule se vrátí při příštím spuštění.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>Uložit</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>Zahodit je a ponechat soubor ve stavu posledního uložení.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>Neuložené změny</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>Je k dispozici SQLBI Whiteboard {0}.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1} %</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

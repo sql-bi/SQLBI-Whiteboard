@@ -1,0 +1,1932 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Over SQLBI Whiteboard</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>Versie {0} is beschikbaar.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Versie {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>Gebied {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>Overzicht</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>Het overzicht weergeven</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>Het bestand schrijven</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>Dia</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} pt</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, liggend</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>Kan niet exporteren</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>Tekenvolgorde</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>Bewerkbaar</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>Exporteren naar PDF</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>Exporteren naar PowerPoint</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Letter, liggend</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>Eén dia per gebied</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>Pagina's</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>PDF-document|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>Afbeelding</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>PowerPoint-presentatie|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>Leesvolgorde</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>Dia's</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>Standaard (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>Naamloos bord</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>Vector</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>Hele bord op één dia</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>Breedbeeld (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>{0}-opmaak</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>{0}-opmaak is nog niet beschikbaar</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>Stem op GitHub voor {0}-opmaak en automatische herkenning. Geef het openingsbericht van de issue een duim omhoog, zodat we deze taal voorrang kunnen geven.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>Afbeelding</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0} is al in gebruik. Geef die sneltoets vrij in de andere toepassing of kies een andere in Voorkeuren.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>Het geselecteerde venster is gesloten. Kies een ander venster.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>{0} kolommen</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>{0} bevat niets om te importeren.</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>{0} heeft niet-opgeslagen wijzigingen van {1}, achtergebleven toen SQLBI Whiteboard onverwacht werd afgesloten.&#10;&#10;Die wijzigingen openen in plaats van het opgeslagen bestand? Als je Nee kiest, wordt het opgeslagen bestand geopend en worden de wijzigingen verwijderd.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>{0} is te groot om als tekst te importeren.</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>Blokpijl</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>Kalligrafie</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>Kan LiveView niet toevoegen</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>Kan selectie niet kopiëren</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>Kan LiveView niet loskoppelen</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>Kan bestand niet neerzetten</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>Kan de selectie niet dupliceren</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>Kan LiveView niet bevriezen</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>Kan niet naar LiveView-venster gaan</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>Kan niet importeren</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>Kan afbeelding niet importeren</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Kan Microsoft Whiteboard niet importeren</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>Kan whiteboard niet importeren</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>Kan niet openen</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>Kan bord niet openen</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>Kan inhoud van klembord niet plakken</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>Kan export niet voorbereiden</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>Kan LiveView niet opnieuw verbinden</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>Kan de LiveView-sneltoets niet registreren</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>Kan de vorige sessie niet herstellen</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>Kan LiveView niet hervatten</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>Kan niet terugkeren naar LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>Kan bord niet opslaan</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>Kan LiveView-bron niet selecteren</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>Een nieuw whiteboard maken? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>Aangepast</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>Sleep op een leeg canvas om een lasso te tekenen</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>Sleep op een leeg canvas om een rechthoek te tekenen</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>Naar bronvenster gaan. Met {0} wissel je tussen dat venster en Whiteboard.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>Importeren</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Microsoft Whiteboard importeren</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>PowerPoint importeren</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>Importeerbare bestanden|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|PowerPoint-presentatie|*.pptx|Microsoft Whiteboard-export|*.zip|Whiteboard-import|*.wimport|Afbeeldingen|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>Lasso</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>Lasso. Ingedrukt houden of nogmaals tikken voor Rechthoek</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>LiveView-opname mislukt</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>LiveView-doel</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>Dit bord openen? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>Deze presentatie openen als nieuw bord? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>Deze import openen? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>Deze Microsoft Whiteboard-export openen als nieuw bord? Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>Pen</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>Afgeronde rechthoek</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>Bord opslaan</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>Bord opslaan als</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>Selecteren. Ingedrukt houden of nogmaals tikken voor Lasso</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>Grootte {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>Dia {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>SQLBI Whiteboard is onverwacht afgesloten terwijl er een bord geopend was.&#10;&#10;Het bord herstellen? Als je Nee kiest, wordt het verwijderd.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>SQLBI Whiteboard is onverwacht afgesloten terwijl er {0} borden geopend waren. Het meest recente bord kan nu worden hersteld; de andere worden aangeboden wanneer je de app de volgende keer start.&#10;&#10;Het bord herstellen? Als je Nee kiest, wordt het verwijderd.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>Lesgeven</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>Het bronvenster kan niet eenduidig worden bepaald. LiveView-opname is nog steeds beschikbaar.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>Het bronvenster kan niet worden geactiveerd. Mogelijk is het gesloten. Verbind LiveView opnieuw om het weer te kiezen.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>Er staat niets op het bord om te exporteren.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>Deze objecten hebben geen tegenhanger in SQLBI Whiteboard en zijn niet geïmporteerd:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Whiteboard-document|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Whiteboard-document|*.wboard|Whiteboard-import|*.wimport|PowerPoint-presentatie|*.pptx|Microsoft Whiteboard-export|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>Windows Graphics Capture wordt niet ondersteund op deze computer.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>De lokale diagramweergave is niet beschikbaar. Controleer de WebView2 Runtime en start Whiteboard opnieuw.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard tekent maximaal 16 diagrammen per Markdown-container.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[Afbeelding: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Mermaid-diagram weergeven…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>Configuratie-instructies voor diagrammen worden niet ondersteund.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>Voer de Mermaid-diagrambron in dit codeblok in.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard accepteert maximaal 12.000 tekens per diagram.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>Het weergeven van het diagram is geannuleerd.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid kan dit diagram niet weergeven. Controleer de syntaxis.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>De diagramweergave is gesloten.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>De lokale diagrambestanden ontbreken of zijn onleesbaar. Bouw of installeer Whiteboard opnieuw.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>De lokale diagramweergave is gestopt. Start Whiteboard opnieuw om het nog eens te proberen.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>Er wachten te veel diagrammen. Start Whiteboard opnieuw om het nog eens te proberen.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0} is geen Microsoft Whiteboard-export.</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>Aangepast object&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>Groepsitems</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Loop-onderdeel</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Loop-onderdeel]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>Sjabloonitems</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>Werkitem</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>Tekenen met de muis is ingeschakeld, dus de linkerknop gebruikt het hulpmiddel dat op de werkbalk is geselecteerd. Houd Ctrl ingedrukt en sleep om een container te verplaatsen of het formaat ervan te wijzigen, en dubbelklik met Ctrl om een container aan het canvas aan te passen. Om te verschuiven sleep je met de rechter- of middelste knop, houd je Spatie ingedrukt en sleep je, of druk je op H voor het hulpmiddel Verschuiven.</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>Tekenen met de muis is uitgeschakeld, dus met een muis kun je verschuiven, zoomen en containers verplaatsen, maar niet tekenen. Om te verschuiven sleep je met de rechter- of middelste knop, houd je Spatie ingedrukt en sleep je, of druk je op H voor het hulpmiddel Verschuiven. Schakel tekenen in via Help &gt; Voorkeuren &gt; Invoer.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} van {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>Bord</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>Verbinden met PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>Voor het importeren van een PowerPoint-presentatie is PowerPoint van Microsoft 365 op deze pc nodig.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>De presentatie openen</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>De dia's lezen</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>PowerPoint starten</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>{0} verborgen</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>{0} pixels breed</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>Een rij per sectie</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>Gereed</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>Alle dia's in deze presentatie zijn verborgen.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>Precies zoals PowerPoint het tekent, op een vaste grootte</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>Eén kolom</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>Eén rij</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>Afbeeldingen</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint kan het niet openen.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>Scherp bij elke zoomfactor, getekend met de lettertypen van de presentatie</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>Dia {0} van {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>Dia 1 van {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG, of PNG voor een dia waarvan de lettertypen ontbreken</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>De vorige inhoud van het klembord kan niet worden teruggezet.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>Opvulling {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>Pijl</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>V</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>Vet</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>Naar voren</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>Naar voorgrond</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>Gebogen pijl</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>Dupliceren</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>Vast</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>Lettertype</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>C</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>Cursief</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>Elk uiteinde houden waar het is neergezet</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>Lijn</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>Meer</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>Elk uiteinde verplaatsen naar de kant die naar het andere wijst</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>Geen opvulling</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>Naar achteren</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>Naar achtergrond</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>45° linksom draaien</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>45° rechtsom draaien</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>Typen in de vorm</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>O</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>Onderstrepen</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>Bevriezen</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>De geselecteerde LiveView bevriezen</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>De frames en hun titels verbergen</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>Het raster achter het bord verbergen</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>Deze hulpmiddelen op een verplaatsbaar palet zetten</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>De ontwerphulpmiddelen opbergen en teruggaan naar {0}</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>Deze hulpmiddelen terugzetten op deze rij</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>Hervatten</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>De geselecteerde LiveView hervatten</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>Een licht raster achter het bord weergeven</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>De frames en hun titels weergeven</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>De ontwerphulpmiddelen inschakelen</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. Dia {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>De SVG bevat niets om te tekenen.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>{0}-code</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>DAX-code</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>DAX-code van {0}</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>KQL-code</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>KQL-code van {0}</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>Platte tekst</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>SQL-code</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>SQL-code van {0}</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>{0} heeft niet-opgeslagen wijzigingen</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>Terug naar het bord en verder werken.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>Terug naar het bord. Het enige antwoord waarbij een LiveView-feed verbonden blijft.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>De wijzigingen naar {0} schrijven.</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>Er kon niets worden opgesplitst in {0}: de tekst daar is kleiner dan gevraagd.</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, en nog {0}</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>Eén pagina per gebied</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>Eerst een overzichtspagina</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>Eerst een overzichtsdia</value>
+  </data>
+  <data name="Export_PageCount_One" xml:space="preserve">
+    <value>{0} pagina</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0} pagina's</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>Pagina {0} van {1} weergeven</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>Dia {0} van {1} weergeven</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>gebied {0} op {1}%</value>
+  </data>
+  <data name="Export_SlideCount_One" xml:space="preserve">
+    <value>{0} dia</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>{0} dia's</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>Kleinste tekst op een pagina</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>Kleinste tekst op een dia</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, waarvan de eerste een overzicht</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>Hele bord op één pagina</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>{0} in deze presentatie</value>
+  </data>
+  <data name="Import_MissingFonts_One" xml:space="preserve">
+    <value>{0} dia gebruikt een afbeelding omdat de lettertypen ervan niet op deze pc staan.</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>{0} dia's gebruiken een afbeelding omdat hun lettertypen niet op deze pc staan.</value>
+  </data>
+  <data name="Import_MissingVector_One" xml:space="preserve">
+    <value>{0} dia gebruikt een afbeelding omdat PowerPoint de SVG ervan niet heeft geleverd.</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>{0} dia's gebruiken een afbeelding omdat PowerPoint hun SVG niet heeft geleverd.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>Deze presentatie heeft er geen</value>
+  </data>
+  <data name="Import_SectionCount_One" xml:space="preserve">
+    <value>{0} sectie</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>{0} secties</value>
+  </data>
+  <data name="Import_SlideCount_One" xml:space="preserve">
+    <value>{0} dia</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>{0} dia's</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>Mint</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>Bijna zwart</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>Oranje</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>Roze</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>Hemelsblauw</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>Blauwgroen</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>Vermiljoen</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>Geel</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Voor Mermaid-diagrammen is de Microsoft Edge WebView2 Runtime nodig, maar die is niet geïnstalleerd op deze pc. Installeer deze en start Whiteboard opnieuw. De veelgestelde vragen op whiteboard.sqlbi.com bevatten een koppeling naar de download.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>App</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>Opmerking</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>Koppeling</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>Lijst</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>Ingesloten app</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>Aangepast element</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>Frame</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>Groep</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>Gehost object</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Loop-object</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>Reacties</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>Tabel</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>Verouderd sjabloon</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>Werkitem</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>Tekst {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>Hulpmiddel behouden</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>Terug naar Selecteren</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>Met Hulpmiddel behouden blijft het hulpmiddel voor vormen, verbindingslijnen of tekst actief, zodat je met de volgende sleepbeweging nog zo een tekent. Met Terug naar Selecteren wordt Selecteren weer actief zodra er één object is getekend, met dat object geselecteerd, zodat je het met de volgende sleepbeweging verplaatst in plaats van een nieuw te beginnen.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>invoegen&#10;vorm&#10;verbindingslijn&#10;connector&#10;tekst&#10;hulpmiddel&#10;gereedschap&#10;notitie&#10;selecteren&#10;na</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>Of het hulpmiddel Invoegen actief blijft voor de volgende sleepbeweging</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>Na het invoegen van een object</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>Alleen objecten die er volledig in liggen</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>Objecten die er deels in liggen</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>Met Objecten die er deels in liggen selecteer je alles wat het gebied raakt, zodat je met één snelle beweging een heel diagram oppakt. Met Alleen objecten die er volledig in liggen wordt een streek of object alleen geselecteerd als het helemaal binnen het gebied ligt, zodat je één ding tussen andere kunt uitkiezen.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>selecteren&#10;selectie&#10;gebied&#10;selectiekader&#10;kader&#10;lasso&#10;rechthoek&#10;binnen&#10;deels&#10;gedeeltelijk&#10;volledig</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>Of een object helemaal binnen het gebied moet liggen</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>Gebied selecteert</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>Bord</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>Importeren</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>Invoer</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>Laseraanwijzer</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>Selectie</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>Opstarten</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>Werkbalk</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>Updates</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>Eén keer per dag vraagt de toepassing aan GitHub of er een nieuwere uitgebrachte build bestaat. Er wordt geen computer-id verzonden. Installaties uit de Microsoft Store worden door de Store bijgewerkt en doen dit verzoek nooit.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>update&#10;bijwerken&#10;versie&#10;github&#10;download&#10;downloaden&#10;release&#10;uitgave</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>Eén keer per dag aan GitHub vragen of er een nieuwere build is</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>Controleren op nieuwe versies</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>diepte&#10;naar voren&#10;naar achteren&#10;dupliceren&#10;volgorde&#10;z-volgorde&#10;laag&#10;aangepast</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>Naar voren, Naar achteren en Dupliceren</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>Diepte en dupliceren</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>invoegen&#10;vorm&#10;verbindingslijn&#10;connector&#10;tekst&#10;palet&#10;draaien&#10;rotatie&#10;greep&#10;aangepast</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>Tabblad Invoegen en palet, hulpmiddelen voor vormen, verbindingslijnen en tekst</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>Ontwerphulpmiddelen</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Na 20 seconden zonder invoer met pen, aanraking, muis of toetsenbord in Whiteboard het scherm vullen zonder de focus over te nemen. Het gebruik van een andere app start het aftellen niet opnieuw. Met F11 en Esc verlaat je zoals gewoonlijk het volledige scherm en beginnen de 20 seconden opnieuw.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>volledig scherm&#10;volledigscherm&#10;fullscreen&#10;automatisch&#10;inactief&#10;inactiviteit&#10;20 seconden&#10;achtergrond&#10;focus&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>Het scherm vullen na 20 seconden zonder invoer</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>Volledig scherm bij inactiviteit</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>Negeren</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>Recursief</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>Eenmalig</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>Met Negeren blijft de selectie zoals het gebied die maakte. Eenmalig voegt ook één keer toe wat de selectie raakt, zodat een label naast een afbeelding wordt meegenomen. Recursief herhaalt dit tot er niets meer bij komt, zodat één streek het hele verbonden diagram selecteert.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>selecteren&#10;selectie&#10;uitbreiden&#10;raken&#10;aanraken&#10;groeien&#10;recursief&#10;verbonden&#10;buur&#10;aangrenzend</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>Of de selectie groeit met wat ze raakt</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>Uitbreiden tot wat raakt</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>selectie&#10;streek&#10;lijn&#10;lasso&#10;gebied&#10;uitbreiden&#10;raken&#10;aangepast</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>Streken selecteren door te tikken, de lasso, twee instellingen voor Selectie</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>Uitgebreide selectie</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>Als er geen pen is gedetecteerd</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>Met Uit gebruik je één vinger om het bord te verschuiven. Met Aan tekent één vinger met het huidige hulpmiddel en komen Gum en Verschuiven op de werkbalk. Met Als er geen pen is gedetecteerd teken je alleen op een computer waar Windows geen pen meldt.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>vinger&#10;aanraking&#10;aanraakscherm&#10;pen&#10;tekenen&#10;tablet&#10;stylus&#10;digitizer</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>Of één vinger tekent of verschuift</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>Tekenen met vinger</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>Stippen</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>Lijnen</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>Lijnen of Stippen tekenen een licht raster onder alles op het scherm, en nooit in een export, een voorbeeld of de miniatuur in Verkenner.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>raster&#10;lijnen&#10;stippen&#10;punten&#10;achtergrond&#10;bord&#10;zoomen&#10;ruitjespapier&#10;geruit</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>Een licht raster van lijnen of stippen achter het bord</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>Achtergrondraster</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>Pixels bij 100% zoom. Geldt voor het volgende .wimport-bestand, zonder bestaande containers te herschikken. De standaardwaarde is 32 px.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>importeren&#10;wimport&#10;horizontaal&#10;afstand&#10;tussenruimte&#10;ruimte&#10;pixels&#10;indeling</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>Ruimte tussen geïmporteerde containers in een rij</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>Horizontale afstand</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>Pixels bij 100% zoom, gemeten onder het hoogste item in de vorige rij. Geldt voor expliciete regeleinden en automatische terugloop in het volgende .wimport-bestand. De standaardwaarde is 32 px.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>importeren&#10;wimport&#10;verticaal&#10;afstand&#10;tussenruimte&#10;ruimte&#10;pixels&#10;rij&#10;regel&#10;indeling</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>Ruimte tussen geïmporteerde rijen</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>Verticale afstand</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>Met Uit komen vormen, verbindingslijnen en tekst van het tabblad Invoegen in de tabbladstrook, en bepaal je door de knop Selecteren ingedrukt te houden wat een sleepbeweging op een leeg canvas tekent. Met Aan krijgt de zwevende werkbalk naast Selecteren een knop Invoegen met een menu dat hetzelfde biedt, en een punthaak op Selecteren met Rechthoek en Lasso.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>invoegen&#10;vorm&#10;werkbalk&#10;lasso&#10;selecteren&#10;punthaak&#10;chevron&#10;menu&#10;knop</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>Een knop Invoegen en een Lasso-punthaak op een bredere werkbalk</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>Invoegen en Lasso op de werkbalk</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>Met Aan staan de negen vormen, de drie verbindingslijnen en Tekst in een deelvenster waar je ze tijdens het tekenen kunt bereiken. Met de greep langs de linkerrand sleep je het deelvenster met een muis, een pen of een vinger naar elke plek in het venster.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>invoegen&#10;palet&#10;vorm&#10;verbindingslijn&#10;connector&#10;tekst&#10;vastmaken&#10;zwevend&#10;verplaatsen&#10;slepen</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>Een verplaatsbaar palet met de vormen, verbindingslijnen en Tekst</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>Palet Invoegen</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;vervagen&#10;verdwijnen&#10;spoor</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>Hoe lang het spoor nodig heeft om na het vasthouden te verdwijnen</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>Vervaagduur</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>Elke streek apart</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>Gedeeld tussen streken</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>Of een nieuwe streek het vorige spoor zichtbaar houdt of een eigen timer start.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>laser&#10;vasthouden&#10;gedeeld&#10;streek</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>Of een nieuwe streek het vorige spoor zichtbaar houdt</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>Vasthouden</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;vervagen&#10;vasthouden&#10;spoor&#10;duur</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>Hoe lang de laser volledig zichtbaar blijft nadat je de pen optilt</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>Spoorduur</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>Dik</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>Dun</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>Normaal</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>Een pen meldt weinig druk bij een snelle tik. Elke optie toont die tik boven een stevige streek. De opties maken de lichte tik in verschillende mate dunner en laten de stevige streek ongewijzigd.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>laser&#10;dikte&#10;breedte&#10;druk&#10;spoor&#10;gewicht</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>Hoeveel een lichte aanraking wordt verdund</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>Spoordikte</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>In Whiteboard ga je naar het bronvenster van de geselecteerde LiveView, of van de laatst bezochte. Vanuit een andere toepassing of virtueel bureaublad keer je terug naar Whiteboard en wordt die LiveView hervat. Een andere toepassing die dezelfde toetsen gebruikt, ontvangt ze niet zolang een LiveView een venster toont.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;sneltoets&#10;toetscombinatie&#10;toetsenbord&#10;toetsen&#10;wisselen&#10;bron&#10;venster&#10;terugkeren&#10;virtueel bureaublad&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Wisselen tussen Whiteboard en het venster van een LiveView</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>Sneltoets voor bronvenster</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>Aangepast</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>Ontwerpen</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>Lesgeven</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>Ontwerpen biedt alle hulpmiddelen. Lesgeven behoudt de aantekeningshulpmiddelen en de lasso en verbergt de rest. Aangepast gebruikt de groepen hieronder.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>modus&#10;lesgeven&#10;les&#10;ontwerpen&#10;ontwerp&#10;aangepast&#10;eenvoudig&#10;verbergen&#10;hulpmiddelen&#10;invoegen</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>Welke ontwerpbesturingselementen het bord biedt</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>Als er geen pen of aanraakscherm is</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>Met Uit gebruik je de linkerknop om containers te verplaatsen en het formaat ervan te wijzigen. Met Aan tekent de linkerknop met het huidige hulpmiddel en komen Gum en Verschuiven op de werkbalk; met Ctrl en de linkerknop verplaats je dan een container. Met Als er geen pen of aanraakscherm is teken je alleen op een computer waar Windows geen van beide meldt.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>muis&#10;tekenen&#10;aanwijzer&#10;geen pen&#10;digitizer&#10;linkerknop&#10;linkermuisknop&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>Wat de linkermuisknop doet</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>Tekenen met muis</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>Stopt de opname zolang een andere toepassing op de voorgrond staat en houdt het laatste frame zichtbaar. LiveViews die je handmatig hebt onderbroken, blijven onderbroken. Dialoogvensters van Whiteboard tellen niet als wisselen van toepassing.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;opname&#10;onderbreken&#10;pauzeren&#10;hervatten&#10;focus&#10;achtergrond&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>Eerder actieve LiveViews hervatten wanneer je terugkeert</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Onderbreken als Whiteboard de focus verliest</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>Laser</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>Rechte lijn</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>Houd de zijknop ingedrukt voor Laser, of houd deze ingedrukt voordat je een streek begint voor Rechte lijn. Door los te laten beëindig je de actie; indrukken tijdens een streek start geen Rechte lijn. De achterkant en de bovenste knop gummen altijd.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>pen&#10;zijknop&#10;knop&#10;laser&#10;recht&#10;lijn&#10;shift&#10;stylus&#10;gum&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>Wat het ingedrukt houden van de zijknop doet</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>Penknop</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>Zoekopdracht wissen</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>Geen instellingen gevonden.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (niet verbonden)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>Meer over {0}</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>Omlaag</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>Omhoog</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>Primaire monitor</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>Instellingen zoeken</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>Voorkeuren</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq indien aanwezig</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>eigenschap&#10;balk&#10;kleur&#10;dikte&#10;opvulling&#10;vulling&#10;lettertype&#10;menu&#10;aangepast</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>De balk boven een selectie: kleur, dikte, opvulling en lettertype</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>Eigenschappenbalk</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>Terugkeren naar het bord dat geopend was toen de toepassing de laatste keer werd gesloten, op de zoomfactor en positie waar je het liet; met Uit krijg je bij elke start een leeg bord. Een LiveView-container komt terug als zijn laatste frame en moet opnieuw worden verbonden.</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>sessie&#10;herstellen&#10;opnieuw openen&#10;automatisch opslaan&#10;autosave&#10;crash&#10;vastlopen&#10;opstarten&#10;laatste</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>Terugkeren naar wat geopend was toen je de app de laatste keer sloot</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>Het laatste bord opnieuw openen</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>Met Uit staat de Gum alleen op de werkbalk als tekenen met vinger of muis hem daar zet, omdat de achterkant van de pen al gumt. Met Aan blijft hij er ook voor de pen staan; dat is de enige manier om de Gum te bereiken met een pen zonder achterkant. Hij komt in de rij hulpmiddelen in de compacte indelingen en staat onder het palet in Dubbel palet. Verschuiven wordt niet beïnvloed en staat alleen op de werkbalk als iets anders het daar zet.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>gum&#10;werkbalk&#10;knop&#10;pen&#10;gummetje&#10;gummen&#10;wissen&#10;geen gum</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>Op de werkbalk houden voor een pen zonder gum</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>Gum altijd weergeven</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>Plakken probeert de indelingen van boven naar beneden en gebruikt de eerste die de tekst accepteert. Platte tekst accepteert elke tekst en komt als laatste, zodat code en Markdown eerder worden herkend. Zet deze bovenaan om alles als platte tekst te plakken. Herkende bestandsextensies (.dax, .sql, .kql, .txt) behouden hun taal. Talen die je handmatig voor een container kiest, staan niet in deze lijst.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>fragment&#10;taal&#10;dax&#10;sql&#10;kql&#10;plakken&#10;indeling&#10;opmaak&#10;tekst&#10;volgorde</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>Als welke indeling geplakte tekst eerst wordt geprobeerd</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>Volgorde van fragmentindelingen</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>De volgende keer dat de toepassing start de huidige monitor vullen en de titel en tabbladen verbergen. F11 schakelt dit nog steeds om voor deze sessie. Ctrl+F11 verbergt de vensterrand zonder de monitor te vullen.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>volledig scherm&#10;volledigscherm&#10;fullscreen&#10;f11&#10;maximaliseren</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>Bij het starten de monitor vullen en de vensterrand verbergen</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>Starten in volledig scherm</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>monitor&#10;beeldscherm&#10;scherm&#10;cintiq&#10;wacom</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>Welk beeldscherm het venster bij het starten gebruikt</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>Openen op</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>Als Tekenen met muis is uitgeschakeld en je met de muis een hulpmiddel op de werkbalk kiest, wordt aangeboden het in te schakelen. Dit wordt één keer per sessie gevraagd, en niet meer zodra je het aanbod definitief hebt afgewezen.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>muis&#10;aanbieden&#10;vraag&#10;melding&#10;dialoogvenster&#10;werkbalk&#10;voorstellen&#10;vragen</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>Eén keer per sessie vragen zolang tekenen met muis uit is</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>Tekenen met muis aanbieden als de muis een hulpmiddel kiest</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>Punthaak op de knop Pen</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>Dubbel palet</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>Pictogrammen naast de groottes</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>Dubbel palet houdt de kleuren en groottes van beide hulpmiddelen zichtbaar. De andere indelingen gebruiken een compacte balk en een deelvenster voor één hulpmiddel.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>werkbalk&#10;indeling&#10;lay-out&#10;kalligrafie&#10;palet&#10;punthaak&#10;chevron</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>Hoe de kleuren en groottes zijn gerangschikt</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>Midden onder</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>Linksonder</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>Rechtsonder</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>Linksboven</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>Rechtsboven</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>Met Rechtsboven blijft de werkbalk onder een gebruikelijk beeld-in-beeld van de presentator tijdens een opname.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>werkbalk&#10;positie&#10;plaats&#10;plaatsing&#10;pip&#10;beeld-in-beeld</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>In welke hoek de werkbalk staat</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>Positie</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>Automatisch (systeemtaal)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>taal&#10;landinstelling&#10;nederlands&#10;russisch&#10;engels&#10;opnieuw starten&#10;vertaling</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>De nieuwe taal wordt actief nadat je Whiteboard opnieuw hebt gestart</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>Interfacetaal</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Bij het opstarten melden wanneer Windows geen pentablet en geen aanraakscherm meldt, en uitleggen wat Tekenen met muis je biedt in plaats van een pen. Schakel dit uit als de melding verschijnt op een computer die er wel een heeft.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>pen&#10;aanraking&#10;aanraakscherm&#10;touchscreen&#10;digitizer&#10;tablet&#10;muis&#10;waarschuwing&#10;melding&#10;opstarten</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Bij het opstarten melden wanneer Windows geen digitizer meldt</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>Waarschuwen als er niets is om mee te tekenen</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>Ruit</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>Ellips</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>Parallellogram</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>Vijfhoek</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>Rechthoek</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>Stadion</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>Driehoek</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>Gebieden worden opgesplitst tot hun tekst op deze grootte leesbaar is. Een gebied dat niet kan worden opgesplitst, wordt verkleind en gemarkeerd.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>Opsplitsen tot tekst zo groot is; anders verkleind en gemarkeerd.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>Bewerkbaar: afbeeldingen en tekst als objecten, inkt erboven.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>Lege ruimte van deze breedte, bij zoom 1, splitst gebieden.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>Lege ruimte van deze breedte, in schermpixels bij zoom 1, scheidt twee gebieden.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Exporteren…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>Voettekst: bordnaam, datum, pagina</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>Ruimte tussen gebieden</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>Volgorde</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>Eerst een overzichtsdia</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>Pagina-inhoud</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>Paginaformaat</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>Afbeelding is exact. Bewerkbaar zet afbeeldingen en tekstcontainers als objecten op de dia, met de inkt als één afbeelding erover.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>Afbeelding is exact. Vector tekent de inkt als paden en de tekst als selecteerbare tekst, scherp bij elke zoomfactor.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>Het voorbeeld voorbereiden</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>Dia-inhoud</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>Diaformaat</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>Dia's</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>Kleinste tekst op een dia</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>Tekstcontainers in de notities</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>Vector: inkt als paden, tekst selecteerbaar, scherp bij elke zoomfactor.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>Stemmen op GitHub</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Windows kan geen browser openen. Kopieer in plaats daarvan het adres:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>Frametitel</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>De titel van de dia, op het tabblad ervan en op de geëxporteerde dia.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>Canvas van bord</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>Kalligrafie</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>Sleep om het palet te verplaatsen</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>Gum</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>LiveView bevriezen</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>Naar LiveView-bronvenster gaan</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>Naar bronvenster gaan</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>Markeerstift</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>Invoegen</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>Een vorm invoegen</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>Laseraanwijzer</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>Verschuiven</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>Verschuiven (H). Houd Spatie ingedrukt of sleep met de rechter- of middelste knop om met elk hulpmiddel te verschuiven</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>Pen</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>Deze hulpmiddelen terugzetten op de rij Invoegen</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>Rechthoek of lasso</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>LiveView hervatten</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>Selecteren. Ingedrukt houden of nogmaals tikken voor Lasso</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>Type fragment</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>Paden kopiëren</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>Kan sommige bestanden niet importeren</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>Deze bestanden ontbraken of waren onleesbaar en zijn overgeslagen.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>Dit niet meer weergeven</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>Tekenen met een muis?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>Muismodus inschakelen</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard is ontworpen voor een pen en een aanraakscherm. Als je liever een muis gebruikt, kun je Tekenen met muis inschakelen in Voorkeuren.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>De linkerknop gebruikt dan het geselecteerde hulpmiddel, en met Ctrl en de linkerknop verplaats je een container of wijzig je het formaat ervan. Om te verschuiven sleep je met de rechter- of middelste knop, houd je Spatie ingedrukt en sleep je, of druk je op H voor het hulpmiddel Verschuiven. Een muis meldt geen druk, dus inkt wordt met een gelijkmatige breedte getekend. Aan de pen verandert niets.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>Een muis meldt geen druk, dus een lijn wordt met een gelijkmatige breedte getekend. Kalligrafie is het enige hulpmiddel dat nog varieert, omdat de breedte daarvan van de snelheid afhangt. Een pen voegt druk toe, de gum aan de achterkant, handpalmherkenning en de zweefaanwijzer die laat zien wat een tik zou doen.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>Doorgaan</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>Dit niet meer weergeven</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>Geen pen of aanraakscherm gevonden</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard is gemaakt om te tekenen met een pen of een vinger. Windows meldt geen pentablet en geen aanraakscherm op deze computer.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>Een frame rond elke dia</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>Wijzigen hoeveel pixels breed een dia wordt die als PNG binnenkomt</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>Importeren</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>PowerPoint importeren</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>Verborgen dia's opnemen</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>PNG-resolutie:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>Afbeeldingen</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>Over SQLBI Whiteboard</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>Een frame toevoegen: een dia op het bord die Export ongewijzigd gebruikt</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>Een PowerPoint-presentatie, een afbeelding of een .wimport-recept aan dit bord toevoegen</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>LiveView toevoegen</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>Pijl</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>Pijl</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>Naar voren</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>De geselecteerde container naar de voorgrond brengen</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>De selectie één niveau naar voren brengen</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>Naar voorgrond</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>Alleen canvas</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>Streken wissen</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>Klik op het bord om een label te typen</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>Gebogen</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>Ontwerp</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>Ruit</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>Loskoppelen</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>De geselecteerde LiveView loskoppelen. Het laatste frame blijft staan; Opnieuw verbinden herstelt een live feed.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>Downloaden</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een rechthoek te tekenen</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een driehoek te tekenen</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een stadionvorm te tekenen</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een vijfhoek te tekenen</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een parallellogram te tekenen</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een ruit te tekenen</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een afgeronde rechthoek te tekenen</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een lijn te tekenen</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een gebogen pijl te tekenen</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een blokpijl te tekenen</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een ellips te tekenen</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>Sleep op het bord om een pijl te tekenen</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>Be_werken</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>Ellips</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>Exporteren naar PowerPoint of PDF</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>_Bestand</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>Frame</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>Bevriezen</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>De geselecteerde LiveView bevriezen of hervatten</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>Volledig scherm</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>Volledig scherm</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>Raster</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>_Help</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>De frames en hun titels verbergen</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>Titel en tabbladen verbergen, deze venstergrootte behouden</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>Importeren</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>_Invoegen</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>Deze hulpmiddelen op een verplaatsbaar palet zetten</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>Lijn</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>Nieuw</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>Niet nu</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>Palet</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>Parallellogram</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>Plakken</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>Plakken</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>Vijfhoek</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>Voorkeuren</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>Opnieuw verbinden</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>De geselecteerde LiveView opnieuw verbinden</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>Rechthoek</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>Opnieuw</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>Opnieuw</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>Alle inktstreken van het bord verwijderen</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>Afgerond</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>Opslaan als</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>Opslaan als</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>Naar achteren</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>De geselecteerde container naar de achtergrond sturen</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>De selectie één niveau naar achteren sturen</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>Naar achtergrond</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>Een licht raster achter het bord weergeven</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>Frames weergeven</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>Stadion</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>Driehoek</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>De ontwerphulpmiddelen inschakelen</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>Ongedaan maken</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>Ongedaan maken</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>Beel_d</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>Pen of kalligrafie</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>Wijzigingen verwijderen</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>Bewaren voor later</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>Het bestand ongemoeid laten. Dit bord komt terug wanneer je de app de volgende keer start.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>Opslaan</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>De wijzigingen weggooien en het bestand houden zoals het het laatst is opgeslagen.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>SQLBI Whiteboard {0} is beschikbaar.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1}%</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>
