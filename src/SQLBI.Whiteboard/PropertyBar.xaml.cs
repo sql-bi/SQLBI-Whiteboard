@@ -331,7 +331,7 @@ public partial class PropertyBar : UserControl
         var items = new StackPanel();
         foreach ((SelectionCommand command, string name, string shortcut) in OverflowItems)
         {
-            Button item = OverflowItem(command, name, shortcut);
+            Button item = OverflowItem(command, name, Shortcuts.Display(shortcut));
             _overflowItems.Add(command, item);
             items.Children.Add(item);
         }
@@ -617,7 +617,7 @@ public partial class PropertyBar : UserControl
             Style = (Style)FindResource("PropertyBarButton"),
             Width = 52,
             Margin = new Thickness(6, 0, 0, 0),
-            ToolTip = UiStrings.Get("Code_PropertyBar_TypeInTheShapeF2"),
+            ToolTip = Shortcuts.Tooltip(UiStrings.Get("Code_PropertyBar_TypeInTheShapeF2"), "F2"),
             Content = new TextBlock
             {
                 Text = UiStrings.Get("Code_ImportDocument_Text"),

@@ -541,7 +541,7 @@
     <value>Повернуть на 45° по часовой стрелке</value>
   </data>
   <data name="Code_PropertyBar_TypeInTheShapeF2" xml:space="preserve">
-    <value>Ввести текст в фигуру (F2)</value>
+    <value>Ввести текст в фигуру</value>
   </data>
   <data name="Code_PropertyBar_U" xml:space="preserve">
     <value>Ч</value>
@@ -1116,15 +1116,6 @@
   <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
     <value>Толщина следа</value>
   </data>
-  <data name="Settings_LiveViewShortcut_Choice_ControlAltJ" xml:space="preserve">
-    <value>Ctrl+Alt+J</value>
-  </data>
-  <data name="Settings_LiveViewShortcut_Choice_ControlAltPeriod" xml:space="preserve">
-    <value>Ctrl+Alt+.</value>
-  </data>
-  <data name="Settings_LiveViewShortcut_Choice_ControlAltShiftW" xml:space="preserve">
-    <value>Ctrl+Alt+Shift+W</value>
-  </data>
   <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
     <value>На доске сочетание открывает окно выбранного или последнего посещённого источника. Из другого приложения или виртуального рабочего стола оно возвращает на доску и возобновляет захват. Пока контейнер захватывает окно, приложение перехватывает сочетание, даже если оно назначено в другой программе.</value>
   </data>
@@ -1687,7 +1678,7 @@
     <value>Копировать</value>
   </data>
   <data name="Xaml_SessionChrome_CopyCtrlC" xml:space="preserve">
-    <value>Копировать (Ctrl+C)</value>
+    <value>Копировать</value>
   </data>
   <data name="Xaml_SessionChrome_Curved" xml:space="preserve">
     <value>Изогнутая стрелка</value>
@@ -1753,7 +1744,7 @@
     <value>Экспорт</value>
   </data>
   <data name="Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE" xml:space="preserve">
-    <value>Экспорт в PowerPoint или PDF (Ctrl+E)</value>
+    <value>Экспорт в PowerPoint или PDF</value>
   </data>
   <data name="Xaml_SessionChrome_File" xml:space="preserve">
     <value>_Файл</value>
@@ -1771,7 +1762,7 @@
     <value>Полный экран</value>
   </data>
   <data name="Xaml_SessionChrome_FullScreenF11" xml:space="preserve">
-    <value>Полноэкранный режим (F11)</value>
+    <value>Полноэкранный режим</value>
   </data>
   <data name="Xaml_SessionChrome_Grid" xml:space="preserve">
     <value>Сетка</value>
@@ -1783,7 +1774,7 @@
     <value>Скрыть рамки и их заголовки</value>
   </data>
   <data name="Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow" xml:space="preserve">
-    <value>Скрыть заголовок и вкладки, сохранив размер окна (Ctrl+F11)</value>
+    <value>Скрыть заголовок и вкладки, сохранив размер окна</value>
   </data>
   <data name="Xaml_SessionChrome_Import" xml:space="preserve">
     <value>Импорт</value>
@@ -1810,7 +1801,7 @@
     <value>Открыть</value>
   </data>
   <data name="Xaml_SessionChrome_OpenCtrlO" xml:space="preserve">
-    <value>Открыть (Ctrl+O)</value>
+    <value>Открыть</value>
   </data>
   <data name="Xaml_SessionChrome_Palette" xml:space="preserve">
     <value>Палитра</value>
@@ -1822,7 +1813,7 @@
     <value>Вставить</value>
   </data>
   <data name="Xaml_SessionChrome_PasteCtrlV" xml:space="preserve">
-    <value>Вставить (Ctrl+V)</value>
+    <value>Вставить</value>
   </data>
   <data name="Xaml_SessionChrome_Pentagon" xml:space="preserve">
     <value>Пятиугольник</value>
@@ -1843,7 +1834,7 @@
     <value>Повторить</value>
   </data>
   <data name="Xaml_SessionChrome_RedoCtrlY" xml:space="preserve">
-    <value>Повторить (Ctrl+Y)</value>
+    <value>Повторить</value>
   </data>
   <data name="Xaml_SessionChrome_RemoveEveryInkStrokeFromTheBoard" xml:space="preserve">
     <value>Удалить все рукописные штрихи с доски</value>
@@ -1858,10 +1849,10 @@
     <value>Сохранить как</value>
   </data>
   <data name="Xaml_SessionChrome_SaveAsShiftF12" xml:space="preserve">
-    <value>Сохранить как (Shift+F12)</value>
+    <value>Сохранить как</value>
   </data>
   <data name="Xaml_SessionChrome_SaveCtrlS" xml:space="preserve">
-    <value>Сохранить (Ctrl+S)</value>
+    <value>Сохранить</value>
   </data>
   <data name="Xaml_SessionChrome_SendBackward" xml:space="preserve">
     <value>Переместить назад</value>
@@ -1897,7 +1888,7 @@
     <value>Отменить</value>
   </data>
   <data name="Xaml_SessionChrome_UndoCtrlZ" xml:space="preserve">
-    <value>Отменить (Ctrl+Z)</value>
+    <value>Отменить</value>
   </data>
   <data name="Xaml_SessionChrome_View" xml:space="preserve">
     <value>_Вид</value>
@@ -1928,5 +1919,23 @@
   </data>
   <data name="Updates_Available" xml:space="preserve">
     <value>Доступна новая версия SQLBI Whiteboard {0}.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
   </data>
 </root>

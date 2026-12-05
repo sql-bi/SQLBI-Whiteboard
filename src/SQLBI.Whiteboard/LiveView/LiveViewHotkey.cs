@@ -53,7 +53,7 @@ internal sealed class LiveViewHotkey : IDisposable
         Unregister();
         if (!RegisterHotKey(_source.Handle, HotkeyId, modifiers | NoRepeat, key))
             throw new Win32Exception(Marshal.GetLastWin32Error(), $"{label} is already in use. Release that shortcut in the other application, or choose another one in Preferences.")
-                .WithUserMessage("Code_LiveViewHotkey_0IsAlreadyInUseRelease", label);
+                .WithUserMessage("Code_LiveViewHotkey_0IsAlreadyInUseRelease", Shortcuts.Display(label));
         _registered = (modifiers, key);
     }
 

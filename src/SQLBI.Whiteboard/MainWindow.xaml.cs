@@ -8470,7 +8470,7 @@ public partial class MainWindow : Window
         PlayLiveViewButton.IsEnabled = !isRunning;
         JumpLiveViewButton.IsEnabled = overlayPresenter.WindowTarget is { IsAvailable: true };
         JumpLiveViewButton.ToolTip = JumpLiveViewButton.IsEnabled
-            ? UiStrings.Format("Code_MainWindow_GoToSourceWindow0Switches", LiveViewHotkey.Label(_settings.LiveViewShortcut))
+            ? UiStrings.Format("Code_MainWindow_GoToSourceWindow0Switches", Shortcuts.Display(LiveViewHotkey.Label(_settings.LiveViewShortcut)))
             : UiStrings.Get("Code_MainWindow_TheSourceWindowCouldNotBe");
         LiveViewActionsBorder.Visibility = Visibility.Visible;
         UpdateLanguageChipOverlay();

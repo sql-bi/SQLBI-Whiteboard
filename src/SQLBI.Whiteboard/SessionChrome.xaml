@@ -68,7 +68,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_OpenCtrlO}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_OpenCtrlO, Shortcut=Ctrl+O}"
                                 Tag="Open"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -85,7 +85,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_SaveCtrlS}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SaveCtrlS, Shortcut=Ctrl+S}"
                                 Tag="Save"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -102,7 +102,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_SaveAsShiftF12}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_SaveAsShiftF12, Shortcut=Shift+F12}"
                                 Tag="SaveAs"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -136,7 +136,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_ExportToPowerPointOrPDFCtrlE, Shortcut=Ctrl+E}"
                                 Tag="Export"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -158,7 +158,7 @@
                                 Visibility="Collapsed">
                         <Button x:Name="UndoButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_UndoCtrlZ}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_UndoCtrlZ, Shortcut=Ctrl+Z}"
                                 Tag="Undo"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -176,7 +176,7 @@
                         </Button>
                         <Button x:Name="RedoButton"
                                 Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_RedoCtrlY}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_RedoCtrlY, Shortcut=Ctrl+Y}"
                                 Tag="Redo"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -193,7 +193,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_CopyCtrlC}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_CopyCtrlC, Shortcut=Ctrl+C}"
                                 Tag="Copy"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -210,7 +210,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_PasteCtrlV}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_PasteCtrlV, Shortcut=Ctrl+V}"
                                 Tag="Paste"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -249,7 +249,7 @@
                                 Orientation="Horizontal"
                                 Visibility="Collapsed">
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_FullScreenF11}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_FullScreenF11, Shortcut=F11}"
                                 Tag="FullScreen"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">
@@ -266,7 +266,7 @@
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource SessionCommandButton}"
-                                ToolTip="{loc:Text Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow}"
+                                ToolTip="{loc:Text Xaml_SessionChrome_HideTitleAndTabsKeepThisWindow, Shortcut=Ctrl+F11}"
                                 Tag="CanvasOnly"
                                 Click="Command_Click">
                             <StackPanel HorizontalAlignment="Center">

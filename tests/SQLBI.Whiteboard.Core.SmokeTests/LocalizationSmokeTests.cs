@@ -86,7 +86,29 @@ internal static class LocalizationSmokeTests
         }
 
         CheckPluralRules();
+        CheckShortcuts();
         Console.WriteLine($"Localization smoke tests passed ({english.Count} strings, {languages.Length} languages besides English).");
+    }
+
+    private static void CheckShortcuts()
+    {
+        var previous = CultureInfo.CurrentUICulture;
+        CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+        try
+        {
+            if (Shortcuts.Tooltip("Open", "Ctrl+O") != "Open (Ctrl+O)" ||
+                Shortcuts.Display("Ctrl+Alt+Shift+W") != "Ctrl+Alt+Shift+W" ||
+                Shortcuts.Display("Ctrl+Alt+.") != "Ctrl+Alt+." ||
+                Shortcuts.Display("Delete") != UiStrings.Get("Key_Delete") ||
+                Shortcuts.Display("") != "")
+            {
+                throw new InvalidOperationException("Shortcuts should read as English gestures, with key names from the resources.");
+            }
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = previous;
+        }
     }
 
     private static void CheckPluralRules()

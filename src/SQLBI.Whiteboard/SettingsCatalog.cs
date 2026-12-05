@@ -535,9 +535,12 @@ internal static class SettingsCatalog
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltShiftW), TitleKey = "Settings_LiveViewShortcut_Choice_ControlAltShiftW" },
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltPeriod), TitleKey = "Settings_LiveViewShortcut_Choice_ControlAltPeriod" },
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltJ), TitleKey = "Settings_LiveViewShortcut_Choice_ControlAltJ" },
+                .. new[] { Core.Settings.LiveViewShortcut.ControlAltShiftW, Core.Settings.LiveViewShortcut.ControlAltPeriod, Core.Settings.LiveViewShortcut.ControlAltJ }
+                    .Select(shortcut => new SettingChoice
+                    {
+                        Id = shortcut.ToString(),
+                        Text = Shortcuts.Display(SQLBI.Whiteboard.LiveView.LiveViewHotkey.Label(shortcut)),
+                    }),
             ],
         },
         new()
