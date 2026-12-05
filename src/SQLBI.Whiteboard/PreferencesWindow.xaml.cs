@@ -350,9 +350,7 @@ public partial class PreferencesWindow : Window
         Func<string, FrameworkElement?> sampleFor,
         bool compact = false)
     {
-        var host = new ReflowingSegments(compact
-            ? CompactSegmentWidth
-            : StandardSegmentWidth);
+        var host = new ReflowingSegments(SegmentWidthFor(setting, compact));
         var segments = new List<ToggleButton>();
         foreach (var choice in setting.Choices)
         {
@@ -424,10 +422,12 @@ public partial class PreferencesWindow : Window
     }
 
     /// <summary>
-    /// The width below which a segment cannot hold the longest word in a label
-    /// - "Bottom" is 44px at the 12px label size, and the padding and border
-    /// take the rest - and a word too long for its line overflows and is
-    /// clipped rather than wrapped or trimmed, so it reads as a different word.
+    /// The width below which a segment cannot hold the longest English word in a
+    /// label - "Bottom" is 44px at the 12px label size, and the padding and
+    /// border take the rest. A word too long for its line overflows and is
+    /// clipped rather than wrapped or trimmed, so it reads as a different word;
+    /// <see cref="SegmentWidthFor"/> widens a row whose words are longer, as
+    /// translated labels often are.
     /// </summary>
     private const double StandardSegmentWidth = 82;
 
@@ -438,6 +438,38 @@ public partial class PreferencesWindow : Window
     /// others by the two pixels its thicker border takes.
     /// </summary>
     private const double CompactSegmentWidth = 64;
+
+    /// <summary>
+    /// What a segment adds around its label: a 3px margin and 6px of padding on
+    /// each side, the 2px border of a checked segment, and 2px to spare.
+    /// </summary>
+    private const double SegmentChrome = 24;
+
+    /// <summary>
+    /// The narrowest a row's segments can be with every word of every label
+    /// whole: the widest word, measured in the label style, plus the chrome.
+    /// Chinese, Japanese, and Korean text breaks between any two characters, so
+    /// there the widest character is what has to fit.
+    /// </summary>
+    private double SegmentWidthFor(SettingDescriptor setting, bool compact)
+    {
+        var label = new TextBlock { Style = (Style)FindResource("SettingsValueLabel") };
+        var typeface = new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch);
+        var pixelsPerDip = VisualTreeHelper.GetDpi(this).PixelsPerDip;
+        double Width(string text) => new FormattedText(
+            text, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, typeface,
+            label.FontSize, Brushes.Black, pixelsPerDip).Width;
+
+        var widest = setting.Choices
+            .SelectMany(choice => choice.Title.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries))
+            .SelectMany(word => word.Any(BreaksAnywhere) ? word.Select(c => c.ToString()) : [word])
+            .Select(Width)
+            .DefaultIfEmpty(0)
+            .Max();
+        return Math.Max(compact ? CompactSegmentWidth : StandardSegmentWidth, Math.Ceiling(widest) + SegmentChrome);
+    }
+
+    private static bool BreaksAnywhere(char c) => c is >= '\u2E80' and <= '\u9FFF' or >= '\uAC00' and <= '\uD7AF' or >= '\uF900' and <= '\uFAFF';
 
     /// <summary>
     /// A row of drawn choices that takes a second row rather than squeezing its
