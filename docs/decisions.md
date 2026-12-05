@@ -1043,8 +1043,7 @@ network requests, so a diagram's source does not leave the PC.
 
 ## 35. The interface is localized, and everything behind it stays in English
 
-**Agreed, built on `feature/localization`, not released.** It started from community pull
-request #197, which added Russian.
+**Implemented in 1.8.0.** It started from community pull request #197, which added Russian.
 
 What a person sees in the application is translated: menus, tabs, toolbars, tooltips,
 dialogs, Preferences, status and error messages, accessible names, and the PDF footer.
@@ -1087,14 +1086,14 @@ in English, because the MSI language takes part in upgrade detection.
   and default title, and the placeholder text that Microsoft Whiteboard import puts on a
   board, are written in the language Whiteboard runs in at that moment, and do not change
   if the language changes later.
-- **Fourteen languages besides English are drafted, and each is reviewed before release.**
-  Russian came with #197. Italian, Ukrainian, Spanish, Portuguese (Brazilian text, shipped as
-  `pt`), German, French, Japanese, Chinese (Simplified), Korean, Polish, Dutch, Turkish, and
-  Czech were translated by machine from the English and need a native speaker's review.
-  Review follows that order: the first six are written in scripts Segoe UI covers, and German
-  has the longest strings, so it is the layout test; Japanese, Chinese, and Korean also need
-  a check of the fonts the PDF writer uses. Right-to-left languages are out of scope, because
-  they need layout work beyond translation.
+- **Fourteen languages besides English shipped together, and native speakers review them
+  after release.** Russian came with #197. Italian, Ukrainian, Spanish, Portuguese (Brazilian
+  text, shipped as `pt`), German, French, Japanese, Chinese (Simplified), Korean, Polish,
+  Dutch, Turkish, and Czech were translated by machine from the English. They were released
+  rather than held back, because a released language is how people who speak it find it and
+  report what reads wrong; the release notes say so and ask for GitHub issues. Japanese,
+  Chinese, and Korean still need a check of the fonts the PDF writer uses. Right-to-left
+  languages are out of scope, because they need layout work beyond translation.
 - **Russian is released only together with Ukrainian.** A Russian resource file can exist
   on a branch, but a release that offers Russian also offers Ukrainian.
 

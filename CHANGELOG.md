@@ -17,6 +17,16 @@ broke. The heading is parsed by `scripts/release-notes.ps1`, so keep its shape; 
 under it is ordinary Markdown, and the renderer handles paragraphs, lists, links, `code`
 and **bold**.
 
+## 1.8.0 - 5 December 2026
+
+### Whiteboard in your language
+The interface is available in Italian, Spanish, Portuguese, German, French, Dutch, Polish,
+Czech, Turkish, Ukrainian, Russian, Japanese, Chinese (Simplified), and Korean, as well as
+English. Whiteboard follows the Windows display language, and
+**Preferences → General → Interface language** chooses another one from the next start.
+Except for Russian, the translations were made by machine and have not yet been reviewed by
+native speakers. Corrections are welcome as [GitHub issues](https://github.com/sql-bi/SQLBI-Whiteboard/issues).
+
 ## 1.7.9 - 4 December 2026
 
 ### LiveView of some window sizes
