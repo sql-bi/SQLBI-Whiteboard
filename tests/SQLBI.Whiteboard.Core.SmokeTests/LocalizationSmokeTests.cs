@@ -34,6 +34,12 @@ internal static class LocalizationSmokeTests
             throw new InvalidOperationException("The build recorded no interface language besides English.");
         }
 
+        // Decision 35: a build that offers Russian also offers Ukrainian.
+        if (languages.Any(language => language.Name == "ru") && languages.All(language => language.Name != "uk"))
+        {
+            throw new InvalidOperationException("Russian is released only together with Ukrainian (decision 35): add Strings.uk.resx.");
+        }
+
         var failures = new List<string>();
         foreach (var language in languages)
         {
