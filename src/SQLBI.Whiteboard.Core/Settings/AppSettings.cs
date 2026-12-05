@@ -172,20 +172,17 @@ public enum LiveViewShortcut
     ControlAltJ = 2,
 }
 
-public enum UiLanguage
-{
-    Automatic,
-    Russian,
-    English,
-}
-
 public sealed class AppSettings
 {
     public int Version { get; set; } = AppSettingsSerializer.CurrentVersion;
 
-    [JsonConverter(typeof(UiLanguageConverter))]
+    /// <summary>
+    /// The interface language as a culture name ("it", "pt"), or null to follow the
+    /// Windows display language.
+    /// </summary>
+    [JsonConverter(typeof(InterfaceLanguageConverter))]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public UiLanguage? InterfaceLanguage { get; set; }
+    public string? InterfaceLanguage { get; set; }
 
     public BoardMode Mode { get; set; } = BoardMode.Design;
 
@@ -351,25 +348,24 @@ public sealed class AppSettings
     public string? UpdateCheckETag { get; set; }
 }
 
-internal sealed class UiLanguageConverter : JsonConverter<UiLanguage?>
+internal sealed class InterfaceLanguageConverter : JsonConverter<string?>
 {
-    public override UiLanguage? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+    public override string? Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {
-        if (reader.TokenType == JsonTokenType.String &&
-            Enum.TryParse<UiLanguage>(reader.GetString(), ignoreCase: true, out var language) &&
-            Enum.IsDefined(language))
+        if (reader.TokenType == JsonTokenType.String)
         {
-            return language;
+            return reader.GetString() is { Length: > 0 } name ? name : null;
         }
 
-        // Keep the remaining preferences when a hand-edited or newer settings file
-        // contains a language choice that this build does not know.
+        // Keep the remaining preferences when a hand-edited settings file has
+        // something other than a name here. A name this build does not carry is
+        // kept as written, and the interface follows Windows until it is chosen again.
         reader.Skip();
         return null;
     }
 
-    public override void Write(Utf8JsonWriter writer, UiLanguage? value, JsonSerializerOptions options) =>
-        writer.WriteStringValue(value?.ToString());
+    public override void Write(Utf8JsonWriter writer, string? value, JsonSerializerOptions options) =>
+        writer.WriteStringValue(value);
 }
 
 public static class AppSettingsSerializer

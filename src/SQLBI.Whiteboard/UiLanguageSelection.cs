@@ -1,32 +1,62 @@
 using System.Globalization;
-using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
 internal static class UiLanguageSelection
 {
+    /// <summary>The Preferences choice that follows the Windows display language.</summary>
+    public const string Automatic = "Automatic";
+
     private static readonly CultureInfo English = CultureInfo.GetCultureInfo("en-US");
 
-    public static IReadOnlyList<(UiLanguage Language, CultureInfo Culture)> SupportedLanguages { get; } =
-    [
-        (UiLanguage.Russian, CultureInfo.GetCultureInfo("ru-RU")),
-        (UiLanguage.English, English),
-    ];
+    public static IReadOnlyList<CultureInfo> SupportedLanguages => UiStrings.Languages;
 
-    public static UiLanguage EffectivePreference(UiLanguage? preference) =>
-        preference ?? UiLanguage.Automatic;
-
-    public static CultureInfo ResolveCulture(UiLanguage preference, CultureInfo systemUiCulture)
+    /// <summary>
+    /// The language's own name, as a person looks for it in the list: "Italiano",
+    /// "Українська", whatever the interface language is.
+    /// </summary>
+    public static string DisplayName(CultureInfo language)
     {
-        if (preference == UiLanguage.Automatic)
+        var name = language.NativeName;
+        return name.Length == 0 ? language.Name : language.TextInfo.ToUpper(name[0]) + name[1..];
+    }
+
+    /// <summary>
+    /// The culture the interface runs in. <paramref name="preference"/> is a language's
+    /// culture name, or null to follow Windows. A name this build does not carry, such as
+    /// one written by a newer release, also follows Windows.
+    /// </summary>
+    public static CultureInfo ResolveCulture(string? preference, CultureInfo systemUiCulture)
+    {
+        // Windows' own culture is kept whenever resource fallback reaches the language
+        // from it, so pt-PT is served by "pt" and zh-CN by "zh-Hans", but zh-TW is not.
+        var served = Serves(systemUiCulture);
+        var chosen = SupportedLanguages.FirstOrDefault(language =>
+            string.Equals(language.Name, preference, StringComparison.OrdinalIgnoreCase));
+        if (chosen is null)
         {
-            // Neutral satellite resources also serve regional variants of the language.
-            return SupportedLanguages.Any(language =>
-                language.Culture.TwoLetterISOLanguageName == systemUiCulture.TwoLetterISOLanguageName)
-                ? systemUiCulture
-                : English;
+            return served is null ? English : systemUiCulture;
         }
 
-        return SupportedLanguages.FirstOrDefault(language => language.Language == preference).Culture ?? English;
+        if (served?.Name == chosen.Name)
+        {
+            return systemUiCulture;
+        }
+
+        return chosen.Name == "en" ? English : chosen;
+    }
+
+    private static CultureInfo? Serves(CultureInfo culture)
+    {
+        for (var current = culture; !Equals(current, CultureInfo.InvariantCulture); current = current.Parent)
+        {
+            if (SupportedLanguages.FirstOrDefault(language => language.Name == current.Name) is { } language)
+            {
+                return language;
+            }
+        }
+
+        return null;
     }
 }

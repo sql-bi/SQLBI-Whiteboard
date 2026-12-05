@@ -61,9 +61,16 @@ internal sealed class SettingChoice
 {
     public required string Id { get; init; }
 
-    public required string TitleKey { get; init; }
+    /// <summary>The resource with the title. Null when <see cref="Text"/> is set.</summary>
+    public string? TitleKey { get; init; }
 
-    public string Title => UiStrings.Get(TitleKey);
+    /// <summary>A title that is the same in every interface language, such as a language's own name.</summary>
+    public string? Text { get; init; }
+
+    public string Title => TitleFor(CultureInfo.CurrentUICulture);
+
+    public string TitleFor(CultureInfo culture) =>
+        Text ?? UiStrings.Get(TitleKey ?? throw new InvalidOperationException($"Choice {Id} has no title."), culture);
 
     public bool IsSeparator { get; init; }
 
@@ -246,12 +253,14 @@ internal static class SettingsCatalog
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                .. UiLanguageSelection.SupportedLanguages.Select(language => new SettingChoice
-                {
-                    Id = language.Language.ToString(),
-                    TitleKey = $"Settings_UiLanguage_Choice_{language.Language}",
-                }),
-                new() { Id = nameof(UiLanguage.Automatic), TitleKey = "Settings_UiLanguage_Choice_Automatic" },
+                .. UiLanguageSelection.SupportedLanguages
+                    .Select(language => new SettingChoice
+                    {
+                        Id = language.Name,
+                        Text = UiLanguageSelection.DisplayName(language),
+                    })
+                    .OrderBy(choice => choice.Text, StringComparer.InvariantCultureIgnoreCase),
+                new() { Id = UiLanguageSelection.Automatic, TitleKey = "Settings_UiLanguage_Choice_Automatic" },
             ],
         },
         new()
@@ -731,7 +740,7 @@ internal static class SettingsCatalog
 
         var term = query.Trim();
         return UiLanguageSelection.SupportedLanguages.Any(language =>
-            MatchesCulture(setting, term, language.Culture));
+            MatchesCulture(setting, term, language));
     }
 
     private static bool MatchesCulture(SettingDescriptor setting, string term, CultureInfo culture) =>
@@ -740,7 +749,7 @@ internal static class SettingsCatalog
         (setting.DescriptionKey is { } description && Contains(UiStrings.Get(description, culture), term)) ||
         Contains(UiStrings.Get(CategoryKey(setting.Category), culture), term) ||
         Contains(UiStrings.Get(setting.KeywordsKey, culture), term) ||
-        setting.Choices.Any(choice => Contains(UiStrings.Get(choice.TitleKey, culture), term));
+        setting.Choices.Any(choice => Contains(choice.TitleFor(culture), term));
 
     /// <summary>
     /// Whether a search found this setting only in the prose behind its

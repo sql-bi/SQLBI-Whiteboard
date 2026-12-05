@@ -1140,7 +1140,9 @@ public partial class PreferencesWindow : Window
     private string CurrentEnumId(SettingDescriptor setting) =>
         setting.Id switch
         {
-            SettingsCatalog.Ids.UiLanguage => UiLanguageSelection.EffectivePreference(_settings.InterfaceLanguage).ToString(),
+            SettingsCatalog.Ids.UiLanguage => UiLanguageSelection.SupportedLanguages
+                .FirstOrDefault(language => string.Equals(language.Name, _settings.InterfaceLanguage, StringComparison.OrdinalIgnoreCase))
+                ?.Name ?? UiLanguageSelection.Automatic,
             SettingsCatalog.Ids.Mode => _settings.Mode.ToString(),
             SettingsCatalog.Ids.LaserHoldMode => _settings.Laser.HoldMode.ToString(),
             SettingsCatalog.Ids.LaserTrailWeight => _settings.Laser.TrailWeight.ToString(),
@@ -1273,9 +1275,8 @@ public partial class PreferencesWindow : Window
 
         switch (setting.Id)
         {
-            case SettingsCatalog.Ids.UiLanguage
-                when Enum.TryParse<UiLanguage>(id, out var language):
-                _settings.InterfaceLanguage = language;
+            case SettingsCatalog.Ids.UiLanguage:
+                _settings.InterfaceLanguage = id == UiLanguageSelection.Automatic ? null : id;
                 break;
             case SettingsCatalog.Ids.Mode
                 when Enum.TryParse<BoardMode>(id, out var mode):

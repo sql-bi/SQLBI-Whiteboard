@@ -20,8 +20,7 @@ public partial class App : Application
     {
         _settings = settings;
         DocumentTextCulture = systemUiCulture;
-        var culture = UiLanguageSelection.ResolveCulture(
-            UiLanguageSelection.EffectivePreference(settings.InterfaceLanguage), systemUiCulture);
+        var culture = UiLanguageSelection.ResolveCulture(settings.InterfaceLanguage, systemUiCulture);
 
         // Generated WPF entry points load the application dictionaries before OnStartup.
         CultureInfo.CurrentUICulture = culture;

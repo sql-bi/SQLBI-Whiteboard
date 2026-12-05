@@ -22,7 +22,7 @@ internal static class PreferencesSmokeTests
             // the user's settings. One Application to a process, so every check
             // in here shares it.
             var previousDefaultUiCulture = CultureInfo.DefaultThreadCurrentUICulture;
-            var app = new App(new AppSettings { InterfaceLanguage = UiLanguage.English }, CultureInfo.CurrentUICulture);
+            var app = new App(new AppSettings { InterfaceLanguage = "en" }, CultureInfo.CurrentUICulture);
             try
             {
                 app.InitializeComponent();
@@ -55,19 +55,23 @@ internal static class PreferencesSmokeTests
         var numericCulture = CultureInfo.CurrentCulture;
         var englishUi = CultureInfo.CurrentUICulture;
         var settings = new AppSettings();
-        Assert(UiLanguageSelection.ResolveCulture(UiLanguage.Automatic, CultureInfo.GetCultureInfo("ru-RU")).Name == "ru-RU" &&
-            UiLanguageSelection.ResolveCulture(UiLanguage.Automatic, CultureInfo.GetCultureInfo("en-GB")).Name == "en-GB" &&
-            UiLanguageSelection.ResolveCulture(UiLanguage.Automatic, CultureInfo.GetCultureInfo("de-DE")).Name == "en-US",
+        static string Resolve(string? preference, string system) =>
+            UiLanguageSelection.ResolveCulture(preference, CultureInfo.GetCultureInfo(system)).Name;
+        Assert(UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "en") &&
+            UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "ru"),
+            "The build should record English and every Strings.<culture>.resx as interface languages.");
+        Assert(Resolve(null, "ru-RU") == "ru-RU" && Resolve(null, "en-GB") == "en-GB" && Resolve(null, "de-DE") == "en-US",
             "Automatic uses supported system languages and falls back to English.");
-        Assert(UiLanguageSelection.ResolveCulture(UiLanguage.English, CultureInfo.GetCultureInfo("ru-RU")).Name == "en-US" &&
-            UiLanguageSelection.ResolveCulture(UiLanguage.Russian, CultureInfo.GetCultureInfo("en-GB")).Name == "ru-RU",
-            "An explicit language takes precedence over the Windows display language.");
-        Assert(UiLanguageSelection.EffectivePreference(settings.InterfaceLanguage) == UiLanguage.Automatic,
+        Assert(Resolve("en", "ru-RU") == "en-US" && Resolve("ru", "en-GB") == "ru" && Resolve("ru", "ru-RU") == "ru-RU",
+            "An explicit language takes precedence over the Windows display language, keeping Windows' region when it matches.");
+        Assert(Resolve("xx-unknown", "de-DE") == "en-US" && Resolve("xx-unknown", "ru-RU") == "ru-RU",
+            "A language this build does not carry follows Windows.");
+        Assert(settings.InterfaceLanguage is null,
             "An absent language choice follows the system language.");
         Assert(AppSettingsSerializer.Parse("""
-            { "interfaceLanguage": "Unknown", "startFullScreen": true }
+            { "interfaceLanguage": 7, "startFullScreen": true }
             """) is { InterfaceLanguage: null, StartFullScreen: true },
-            "An unrecognized language should preserve the rest of the preferences.");
+            "A malformed language should preserve the rest of the preferences.");
 
         CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("ru-RU");
         string? saved = null;
@@ -77,12 +81,12 @@ internal static class PreferencesSmokeTests
             Assert(window.Title == "Настройки", "Russian preferences should load strings from the satellite assembly.");
             var language = Descendants(window).OfType<ComboBox>()
                 .Single(combo => AutomationProperties.GetName(combo) == "Язык интерфейса");
-            Assert(language.Items.Count == 3 && language.SelectedItem is SettingChoice selected &&
-                selected.Id == nameof(UiLanguage.Automatic), "The language picker should show Automatic and all choices.");
-            foreach (var choiceId in new[] { nameof(UiLanguage.English), nameof(UiLanguage.Russian), nameof(UiLanguage.Automatic) })
+            Assert(language.Items.Count == UiLanguageSelection.SupportedLanguages.Count + 1 && language.SelectedItem is SettingChoice selected &&
+                selected.Id == UiLanguageSelection.Automatic, "The language picker should show Automatic and all choices.");
+            foreach (var choiceId in new[] { "en", "ru", UiLanguageSelection.Automatic })
             {
                 language.SelectedItem = language.Items.OfType<SettingChoice>().Single(choice => choice.Id == choiceId);
-                Assert(saved is not null && AppSettingsSerializer.Parse(saved).InterfaceLanguage?.ToString() == choiceId,
+                Assert(saved is not null && (AppSettingsSerializer.Parse(saved).InterfaceLanguage ?? UiLanguageSelection.Automatic) == choiceId,
                     "Changing the UI language exposes the new value to the existing persistence callback.");
             }
             Assert(CultureInfo.CurrentUICulture.Name == "ru-RU" && Equals(CultureInfo.CurrentCulture, numericCulture),

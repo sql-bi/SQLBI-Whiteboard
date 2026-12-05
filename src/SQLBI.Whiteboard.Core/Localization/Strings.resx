@@ -1419,12 +1419,6 @@
   <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
     <value>Automatic (system language)</value>
   </data>
-  <data name="Settings_UiLanguage_Choice_English" xml:space="preserve">
-    <value>English</value>
-  </data>
-  <data name="Settings_UiLanguage_Choice_Russian" xml:space="preserve">
-    <value>Русский</value>
-  </data>
   <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
     <value>language&#10;locale&#10;russian&#10;english&#10;restart&#10;translation</value>
   </data>

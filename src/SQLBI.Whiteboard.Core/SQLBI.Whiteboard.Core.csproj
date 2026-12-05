@@ -3,4 +3,16 @@
     <TargetFramework>net10.0</TargetFramework>
     <NeutralLanguage>en</NeutralLanguage>
   </PropertyGroup>
+
+  <!-- Every Localization\Strings.<culture>.resx is an interface language. The list is
+       compiled into the assembly, so adding a language is adding its file. -->
+  <Target Name="AddInterfaceLanguages" BeforeTargets="GetAssemblyAttributes">
+    <ItemGroup>
+      <_InterfaceLanguageResource Include="@(EmbeddedResource->'%(Filename)')"
+                                  Condition="$([System.String]::Copy('%(EmbeddedResource.Identity)').StartsWith('Localization\Strings.')) And '%(EmbeddedResource.Extension)' == '.resx'" />
+      <_InterfaceLanguage Include="$([System.String]::Copy('%(_InterfaceLanguageResource.Identity)').Substring(8))"
+                          Condition="'%(_InterfaceLanguageResource.Identity)' != 'Strings'" />
+      <AssemblyMetadata Include="SQLBI.Whiteboard.InterfaceLanguages" Value="@(_InterfaceLanguage, ',')" />
+    </ItemGroup>
+  </Target>
 </Project>
