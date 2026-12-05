@@ -1,0 +1,291 @@
+{
+  "language": "fr",
+  "name": "Français",
+  "offer": "Cette page est disponible en français.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Aller au contenu"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Guide"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Raccourcis"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Télécharger"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Gratuit et open source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Le tableau blanc pour <span class=\"accent\">enseigner</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Une zone de dessin Windows 11 native pour le stylet, le tactile et la capture d’applications en direct. Conçue pour enseigner DAX, SQL, la modélisation de données et tout ce que vous expliquez à d’autres."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Télécharger pour Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Lire le guide <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, mises à jour automatiques"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, une seule commande"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Installation par utilisateur, sans élévation de privilèges"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "ZIP portable, sans installation"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Toutes les versions"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Vous avez exporté un tableau depuis Microsoft Whiteboard ?</strong> Ouvrez le ZIP ici, avec son encre, ses notes, ses formes et son texte. <a href=\"export-microsoft-whiteboard.html\">Ouvrir un tableau exporté</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Une matrice Power BI capturée, une mesure DAX et de l’encre rouge sur un même tableau."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Cinquante secondes sur un seul tableau."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Fonctionnalités"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Tout reste sur une seule zone de dessin"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "L’encre, le code et une application en direct au même endroit : l’explication ne s’interrompt jamais pour changer de fenêtre, que vous enregistriez un cours ou que vous soyez devant un projecteur."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Pensé pour le stylet"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Traits sensibles à la pression avec rejet de la paume, réglés pour les stylets Wacom et Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Zone de dessin illimitée"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Faites défiler au toucher, pincez pour zoomer, et ne manquez jamais de place en pleine explication."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Capture d’applications en direct"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Intégrez n’importe quelle fenêtre ou écran au tableau et continuez à dessiner par-dessus."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Formes, connecteurs et texte"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Dessinez un diagramme sur le tableau : les formes contiennent leur propre texte, et une flèche s’attache à une forme et la suit."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Sélection par zone"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Tracez un rectangle ou un lasso sur l’encre et les objets, ou appuyez sur Ctrl+A, et manipulez-les comme un tout."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Conteneurs de code"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Des blocs de texte avec coloration syntaxique pour quinze langages, le rendu du Markdown et des diagrammes Mermaid, et F6 pour mettre en forme DAX, SQL et KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Fichiers de tableau portables"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Les tableaux sont enregistrés en fichiers <code>.wboard</code>. L’Explorateur et <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> en affichent l’aperçu intégré."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Natif et à vous"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Une application Windows qui ne demande ni compte ni locataire, et n’a pas de date de fin de support."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Documentation"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "À lire ensuite"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Les pages de ce site décrivent l’application. La liste des raccourcis est celle à garder ouverte pendant une session."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Ces pages sont en anglais."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Depuis Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Ouvrez un tableau exporté de Microsoft Whiteboard au format ZIP, avec son encre, ses notes, ses formes et son texte."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Guide"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Encre, conteneurs, LiveView, DAX, SQL et KQL, et fichiers de tableau. Le déroulement réel d’une session en direct."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Raccourcis"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Chaque commande au clavier, au stylet, à la souris et au toucher sur une seule page filtrable. <kbd>F6</kbd> met en forme, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> active le laser, <kbd>F11</kbd> passe en plein écran."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Versions de Windows, stylets, comptes, version Dev ou version publiée, et comment signaler un problème."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Comparaison"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Ce que c’est, ce que ce n’est pas, et sa place à côté de Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Format d’import"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Construisez un tableau à partir de Markdown : générez des recettes <code>.wimport</code> depuis vos propres outils."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuer"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Comment une modification arrive dans le produit : pull requests, qui peut fusionner, et ce qu’une fusion publie."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Extension VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Prévisualisez les fichiers <code>.wboard</code> sans quitter l’éditeur."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Code source"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issues, versions et tout l’historique."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Conçu pour Windows 11. Nécessite Windows 10 version 2004 ou ultérieure, 64 bits."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Comparaison"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Depuis Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Nouveautés"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Format d’import"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuer"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Confidentialité"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Un tableau blanc natif Windows 11 pour enseigner DAX, SQL et la modélisation de données, avec stylet, tactile et capture d’applications en direct. Il ouvre les tableaux exportés de Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Un tableau blanc natif Windows 11 pour enseigner DAX, SQL et la modélisation de données, avec stylet, tactile et capture d’applications en direct. Il ouvre les tableaux exportés de Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard dans sa vraie fenêtre : une matrice Power BI capturée avec des marques de surligneur, une mesure DAX et des annotations au stylet rouge."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Vidéo de présentation du produit"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, cinquante secondes"
+    }
+  }
+}

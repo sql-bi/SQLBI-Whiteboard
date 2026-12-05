@@ -92,6 +92,19 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
 
+  site:
+    name: Site languages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Fails on a translation whose tags differ from the English page, and lists what each
+      # language is missing or has stale. It runs on every pull request because it takes
+      # seconds and an English edit is what makes a translation stale.
+      - name: Check the landing page translations
+        shell: pwsh
+        run: ./scripts/build-site-languages.ps1 -Mode Check
+
   build:
     name: Build and test
     needs: changes

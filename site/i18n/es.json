@@ -1,0 +1,291 @@
+{
+  "language": "es",
+  "name": "Español",
+  "offer": "Esta página está disponible en español.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Ir al contenido"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Guía"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Métodos abreviados"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Descargar"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Gratuito y de código abierto &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "La pizarra para <span class=\"accent\">enseñar</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Un lienzo nativo de Windows 11 para lápiz, entrada táctil y captura de aplicaciones en vivo. Pensado para enseñar DAX, SQL, modelado de datos y cualquier otra cosa que haya que explicar."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Descargar para Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Leer la guía <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, se actualiza automáticamente"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, un solo comando"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Instalador por usuario, sin permisos de administrador"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "ZIP portátil, sin instalación"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Todas las versiones"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>¿Una pizarra exportada de Microsoft Whiteboard?</strong> El ZIP se abre aquí, con su tinta, notas, formas y texto. <a href=\"export-microsoft-whiteboard.html\">Cómo abrir una pizarra exportada</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Una matriz de Power BI capturada, una medida DAX y tinta roja en una sola pizarra."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Cincuenta segundos en una sola pizarra."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Características"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Todo queda en un solo lienzo"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Tinta, código y una aplicación en vivo en el mismo lugar, para que la explicación no se interrumpa al cambiar de ventana, tanto al grabar una clase como frente a un proyector."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Tinta pensada para el lápiz"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Trazos sensibles a la presión con rechazo de la palma, ajustados para lápices Wacom y Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Lienzo sin límites"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Desplazamiento con el dedo, zoom con dos dedos y espacio que nunca se acaba a mitad de una explicación."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Captura de aplicaciones en vivo"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Cualquier ventana o pantalla se inserta en la pizarra y se puede seguir dibujando encima."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Formas, conectores y texto"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Diagramas dibujados en la pizarra: las formas contienen su propio texto y las flechas se anclan a una forma y la siguen."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Selección por área"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Basta con trazar un rectángulo o un lazo sobre la tinta y los objetos, o presionar Ctrl+A, para trabajar con ellos como un conjunto."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Contenedores de código"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Bloques de texto con resaltado para quince lenguajes, Markdown y diagramas de Mermaid representados, y F6 para dar formato a DAX, SQL y KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Archivos de pizarra portátiles"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Las pizarras se guardan como archivos <code>.wboard</code>. El Explorador de archivos y <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> muestran la vista previa integrada."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Nativa y bajo su control"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Una aplicación de Windows que no necesita cuenta ni inquilino y no tiene fecha de retirada."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Documentación"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Para seguir leyendo"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Las páginas de este sitio describen la aplicación. La lista de métodos abreviados es la que conviene tener abierta durante una sesión."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Estas páginas están en inglés."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Desde Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Abrir una pizarra exportada de Microsoft Whiteboard como ZIP, con su tinta, notas, formas y texto."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Guía"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Tinta, contenedores, LiveView, DAX, SQL y KQL, y archivos de pizarra. Cómo se desarrolla realmente una sesión en vivo."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Métodos abreviados"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Todos los comandos de teclado, lápiz, mouse y entrada táctil en una sola página con filtro. <kbd>F6</kbd> da formato, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> es el láser, <kbd>F11</kbd> es pantalla completa."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Preguntas frecuentes"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Versiones de Windows, lápices, cuentas, Dev frente a las versiones publicadas y cómo informar de un problema."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Comparación"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Qué es, qué no es y cómo se sitúa junto a Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Formato de importación"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Crear una pizarra a partir de Markdown: generar recetas <code>.wimport</code> con herramientas propias."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuir"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Cómo llega un cambio al producto: pull requests, quién puede hacer merge y qué publica un merge."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Extensión de VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Vista previa de archivos <code>.wboard</code> sin salir del editor."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Código fuente"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Incidencias, versiones y el historial completo."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Diseñado para Windows 11. Requiere Windows 10 versión 2004 o posterior, de 64 bits."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Preguntas frecuentes"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Comparación"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Desde Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Novedades"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Formato de importación"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuir"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Privacidad"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Una pizarra nativa de Windows 11 para enseñar DAX, SQL y modelado de datos, con lápiz, entrada táctil y captura de aplicaciones en vivo. Abre pizarras exportadas desde Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Una pizarra nativa de Windows 11 para enseñar DAX, SQL y modelado de datos, con lápiz, entrada táctil y captura de aplicaciones en vivo. Abre pizarras exportadas desde Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard en su ventana real: una matriz de Power BI capturada con marcas de resaltador, una medida DAX y anotaciones con lápiz rojo."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Avance del producto"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard en cincuenta segundos"
+    }
+  }
+}

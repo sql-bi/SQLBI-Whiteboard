@@ -16,7 +16,7 @@ itself. Do not run it to “release” anything.
 | Say what a release gives people | Add a `## <version> - <date>` section to `CHANGELOG.md`, in the same pull request that bumps `VersionPrefix`. The **Release notes** check fails without it. That one file becomes both the GitHub release body and the [What's new](https://whiteboard.sqlbi.com/changelog.html) page. |
 | Promote that build to a full release | Approve the **Release** stage of the same Azure run. Nothing is rebuilt. |
 | Ship a VS Code extension update | Bump `version` in `vscode/sqlbi-whiteboard/package.json` in a pull request and merge. The **Publish VS Code extension** Action publishes `sqlbi.sqlbi-whiteboard` if that version is not already on the Marketplace. To retry: Actions → **Publish VS Code extension** → **Run workflow**. |
-| Update whiteboard.sqlbi.com | Merge a change under `site/`. The **Publish site** Action deploys. To retry: Actions → **Publish site** → **Run workflow**. |
+| Update whiteboard.sqlbi.com | Merge a change under `site/`. The **Publish site** Action deploys, writing the landing page in every language of `site/i18n` on the way. To retry: Actions → **Publish site** → **Run workflow**. |
 | Rebuild brand assets | Run `scripts/build-assets.ps1` locally. Only when the artwork changes. |
 | Build a Store MSIX | `scripts/build-installer.ps1` already writes `SQLBI.Whiteboard.<version>.x64.msix`. To pack only: `scripts/build-msix.ps1`. Identity version is `VersionPrefix.0`. |
 | Submit to the Store | Nothing. Approving the **Release** stage also runs the **Store** stage, which submits that run's MSIX. To skip it for one run, clear **Submit the released MSIX to the Microsoft Store** in **Run pipeline**. Listing text is still by hand: `installer/msix/STORE-LISTING.md`. |

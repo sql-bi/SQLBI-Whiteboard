@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SQLBI Whiteboard</title>
-<meta name="description" content="A native Windows 11 whiteboard for teaching DAX, SQL, and data modeling, with pen, touch, and live application capture. It opens boards exported from Microsoft Whiteboard.">
+<meta name="description" data-i18n-attr="content:meta.description" content="A native Windows 11 whiteboard for teaching DAX, SQL, and data modeling, with pen, touch, and live application capture. It opens boards exported from Microsoft Whiteboard.">
 
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -12,14 +12,15 @@
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="SQLBI Whiteboard">
-<meta property="og:description" content="A native Windows 11 whiteboard for teaching DAX, SQL, and data modeling, with pen, touch, and live application capture. It opens boards exported from Microsoft Whiteboard.">
+<meta property="og:description" data-i18n-attr="content:meta.ogDescription" content="A native Windows 11 whiteboard for teaching DAX, SQL, and data modeling, with pen, touch, and live application capture. It opens boards exported from Microsoft Whiteboard.">
 <meta property="og:url" content="https://whiteboard.sqlbi.com/">
 <meta property="og:image" content="https://whiteboard.sqlbi.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
+<!-- languages:alternates -->
 </head>
 <body>
-<a class="skip" href="#get">Skip to content</a>
+<a class="skip" href="#get" data-i18n="nav.skip">Skip to content</a>
 
 <div class="topbar">
   <div class="wrap">
@@ -28,9 +29,9 @@
       <span>SQLBI Whiteboard</span>
     </a>
     <nav class="topnav" aria-label="Site">
-      <a href="guide.html">Guide</a>
-      <a href="shortcuts.html">Shortcuts</a>
-      <a class="cta" href="#get" aria-current="page">Download</a>
+      <a href="guide.html" data-i18n="nav.guide">Guide</a>
+      <a href="shortcuts.html" data-i18n="nav.shortcuts">Shortcuts</a>
+      <a class="cta" href="#get" aria-current="page" data-i18n="nav.download">Download</a>
     </nav>
   </div>
 </div>
@@ -38,10 +39,12 @@
 <header class="hero" id="get">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="pill"><span class="dot"></span> Free and open source &middot; Windows</span>
+      <p class="notice language-offer" id="language-offer" hidden></p>
 
-      <h1>The whiteboard for <span class="accent">teaching</span></h1>
-      <p class="tagline">A native Windows 11 canvas for pen, touch, and live application capture. Built for teaching DAX, SQL, data modeling, and anything else you explain to people.</p>
+      <span class="pill" data-i18n="hero.pill"><span class="dot"></span> Free and open source &middot; Windows</span>
+
+      <h1 data-i18n="hero.title">The whiteboard for <span class="accent">teaching</span></h1>
+      <p class="tagline" data-i18n="hero.tagline">A native Windows 11 canvas for pen, touch, and live application capture. Built for teaching DAX, SQL, data modeling, and anything else you explain to people.</p>
 
       <div class="actions">
         <div class="cta-row">
@@ -49,25 +52,25 @@
                Without scripting this stays a link to the releases page, which always works. -->
           <a class="download" id="download" href="https://github.com/sql-bi/SQLBI-Whiteboard/releases">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
-            Download for Windows
+            <span data-i18n="hero.download">Download for Windows</span>
           </a>
-          <a class="ghost" href="guide.html">Read the guide <span class="arrow">&rarr;</span></a>
+          <a class="ghost" href="guide.html" data-i18n="hero.readGuide">Read the guide <span class="arrow">&rarr;</span></a>
         </div>
         <p class="meta" id="meta"></p>
         <p class="alternates">
-          <a href="https://apps.microsoft.com/detail/9NN5N0L2TMTF">Microsoft Store, updates automatically</a>
+          <a href="https://apps.microsoft.com/detail/9NN5N0L2TMTF" data-i18n="hero.store">Microsoft Store, updates automatically</a>
           <span class="sep">&middot;</span>
-          <a href="faq.html#winget">winget, one command</a>
+          <a href="faq.html#winget" data-i18n="hero.winget">winget, one command</a>
           <span class="sep">&middot;</span>
-          <a id="user-installer" href="https://github.com/sql-bi/SQLBI-Whiteboard/releases">Per-user installer, no elevation</a>
+          <a id="user-installer" href="https://github.com/sql-bi/SQLBI-Whiteboard/releases" data-i18n="hero.userInstaller">Per-user installer, no elevation</a>
           <span class="sep">&middot;</span>
-          <a id="portable" href="https://github.com/sql-bi/SQLBI-Whiteboard/releases">Portable ZIP, no install</a>
+          <a id="portable" href="https://github.com/sql-bi/SQLBI-Whiteboard/releases" data-i18n="hero.portable">Portable ZIP, no install</a>
           <span class="sep">&middot;</span>
-          <a href="https://github.com/sql-bi/SQLBI-Whiteboard/releases">All releases</a>
+          <a href="https://github.com/sql-bi/SQLBI-Whiteboard/releases" data-i18n="hero.allReleases">All releases</a>
         </p>
       </div>
 
-      <p class="notice"><strong>Exported a board from Microsoft Whiteboard?</strong> Open the ZIP here, with its ink, notes, shapes, and text. <a href="export-microsoft-whiteboard.html">How to open an exported board</a></p>
+      <p class="notice" data-i18n="hero.msWhiteboard"><strong>Exported a board from Microsoft Whiteboard?</strong> Open the ZIP here, with its ink, notes, shapes, and text. <a href="export-microsoft-whiteboard.html">How to open an exported board</a></p>
 
       <p class="notice" id="notice" hidden></p>
     </div>
@@ -76,141 +79,142 @@
       <!-- The page draws the vector: it stays sharp at any size and weighs a
            tenth of the export. The PNGs beside it are for social cards, which
            cannot render SVG. -->
-      <img class="launch" src="hero.svg" width="1200" height="760"
+      <img class="launch" src="hero.svg" width="1200" height="760" data-i18n-attr="alt:hero.imageAlt"
            alt="SQLBI Whiteboard in its real window: a captured Power BI matrix with highlighter marks, a DAX measure, and red pen annotations.">
-      <figcaption class="launch-caption">A captured Power BI matrix, a DAX measure, and red ink on one board.</figcaption>
+      <figcaption class="launch-caption" data-i18n="hero.caption">A captured Power BI matrix, a DAX measure, and red ink on one board.</figcaption>
     </figure>
 
-    <section class="teaser" aria-label="Product teaser">
+    <section class="teaser" aria-label="Product teaser" data-i18n-attr="aria-label:teaser.label">
       <div class="teaser-frame">
         <!-- Served from this site: no third party, and it plays where embeds are
              blocked. Decision 19 in docs/decisions.md. -->
         <video controls autoplay muted loop playsinline
                poster="teaser-poster.jpg"
-               title="SQLBI Whiteboard, fifty seconds">
+               title="SQLBI Whiteboard, fifty seconds" data-i18n-attr="title:teaser.videoTitle">
           <source src="teaser-av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
           <source src="teaser-h264.mp4" type='video/mp4; codecs="avc1.640033"'>
         </video>
       </div>
-      <p class="launch-caption">Fifty seconds on one board.</p>
+      <p class="launch-caption" data-i18n="teaser.caption">Fifty seconds on one board.</p>
     </section>
   </div>
 </header>
 
 <main>
   <section class="wrap">
-    <span class="eyebrow">Features</span>
-    <h2>Everything stays on one canvas</h2>
-    <p class="section-lede">Ink, code, and a live application in the same place, so the explanation never breaks to switch windows, whether you are recording a lesson or standing at a projector.</p>
+    <span class="eyebrow" data-i18n="features.eyebrow">Features</span>
+    <h2 data-i18n="features.title">Everything stays on one canvas</h2>
+    <p class="section-lede" data-i18n="features.lede">Ink, code, and a live application in the same place, so the explanation never breaks to switch windows, whether you are recording a lesson or standing at a projector.</p>
     <ul class="features">
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/></svg></span>
-        <b>Pen-first ink</b>
-        Pressure-aware strokes with palm rejection, tuned for Wacom and Surface pens.
+        <b data-i18n="features.pen.title">Pen-first ink</b>
+        <span data-i18n="features.pen.text">Pressure-aware strokes with palm rejection, tuned for Wacom and Surface pens.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></span>
-        <b>Unbounded canvas</b>
-        Pan with touch, pinch to zoom, and never run out of room mid-explanation.
+        <b data-i18n="features.canvas.title">Unbounded canvas</b>
+        <span data-i18n="features.canvas.text">Pan with touch, pinch to zoom, and never run out of room mid-explanation.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/></svg></span>
-        <b>Live application capture</b>
-        Embed any window or display on the board and keep drawing over it.
+        <b data-i18n="features.capture.title">Live application capture</b>
+        <span data-i18n="features.capture.text">Embed any window or display on the board and keep drawing over it.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="8" height="6" rx="1.5"/><circle cx="18" cy="18" r="3.5"/><path d="M6.5 9.5v5a2 2 0 0 0 2 2h5"/></svg></span>
-        <b>Shapes, connectors, and text</b>
-        Draw a diagram on the board: shapes hold their own text, and arrows bind to one and follow it.
+        <b data-i18n="features.diagram.title">Shapes, connectors, and text</b>
+        <span data-i18n="features.diagram.text">Draw a diagram on the board: shapes hold their own text, and arrows bind to one and follow it.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M8.5 12h7"/><path d="M12 8.5v7"/></svg></span>
-        <b>Select by area</b>
-        Sweep a rectangle or a lasso over ink and objects, or press Ctrl+A, and work on them as one.
+        <b data-i18n="features.select.title">Select by area</b>
+        <span data-i18n="features.select.text">Sweep a rectangle or a lasso over ink and objects, or press Ctrl+A, and work on them as one.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>
-        <b>Code containers</b>
-        Text blocks with highlighting for fifteen languages, Markdown and Mermaid diagrams rendered, and F6 to format DAX, SQL, and KQL.
+        <b data-i18n="features.code.title">Code containers</b>
+        <span data-i18n="features.code.text">Text blocks with highlighting for fifteen languages, Markdown and Mermaid diagrams rendered, and F6 to format DAX, SQL, and KQL.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
-        <b>Portable board files</b>
-        Boards save as <code>.wboard</code> files. Explorer and <a class="nowrap" href="https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard"><svg class="ico-inline" viewBox="0 0 24 24" fill="#0098FF" aria-hidden="true"><path d="M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z"/></svg>VS Code</a> show the embedded preview.
+        <b data-i18n="features.files.title">Portable board files</b>
+        <span data-i18n="features.files.text">Boards save as <code>.wboard</code> files. Explorer and <a class="nowrap" href="https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard"><svg class="ico-inline" viewBox="0 0 24 24" fill="#0098FF" aria-hidden="true"><path d="M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z"/></svg>VS Code</a> show the embedded preview.</span>
       </li>
       <li>
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></span>
-        <b>Native and yours</b>
-        A Windows application that needs no account or tenant and has no retirement date.
+        <b data-i18n="features.native.title">Native and yours</b>
+        <span data-i18n="features.native.text">A Windows application that needs no account or tenant and has no retirement date.</span>
       </li>
     </ul>
   </section>
 
   <section class="wrap">
-    <span class="eyebrow">Documentation</span>
-    <h2>Read next</h2>
-    <p class="section-lede">The pages on this site cover the application. The shortcut list is the one to keep open during a session.</p>
+    <span class="eyebrow" data-i18n="docs.eyebrow">Documentation</span>
+    <h2 data-i18n="docs.title">Read next</h2>
+    <p class="section-lede" data-i18n="docs.lede">The pages on this site cover the application. The shortcut list is the one to keep open during a session.</p>
+    <p class="section-lede" data-i18n="docs.englishNote" data-i18n-note hidden>These pages are in English.</p>
     <div class="doclist">
       <a class="doclink" href="export-microsoft-whiteboard.html">
         <span>
-          <span class="title">From Microsoft Whiteboard</span>
-          <span class="desc">Open a board exported from Microsoft Whiteboard as a ZIP, with its ink, notes, shapes, and text.</span>
+          <span class="title" data-i18n="docs.msWhiteboard.title">From Microsoft Whiteboard</span>
+          <span class="desc" data-i18n="docs.msWhiteboard.desc">Open a board exported from Microsoft Whiteboard as a ZIP, with its ink, notes, shapes, and text.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="guide.html">
         <span>
-          <span class="title">Guide</span>
-          <span class="desc">Ink, containers, LiveView, DAX, SQL and KQL, and board files. The way a live session actually runs.</span>
+          <span class="title" data-i18n="docs.guide.title">Guide</span>
+          <span class="desc" data-i18n="docs.guide.desc">Ink, containers, LiveView, DAX, SQL and KQL, and board files. The way a live session actually runs.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="shortcuts.html">
         <span>
-          <span class="title">Shortcuts</span>
-          <span class="desc">Every key, pen, mouse, and touch command on one filterable page. <kbd>F6</kbd> formats, <kbd>Alt</kbd><span class="plus">+</span><kbd>L</kbd> is the laser, <kbd>F11</kbd> is full screen.</span>
+          <span class="title" data-i18n="docs.shortcuts.title">Shortcuts</span>
+          <span class="desc" data-i18n="docs.shortcuts.desc">Every key, pen, mouse, and touch command on one filterable page. <kbd>F6</kbd> formats, <kbd>Alt</kbd><span class="plus">+</span><kbd>L</kbd> is the laser, <kbd>F11</kbd> is full screen.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="faq.html">
         <span>
-          <span class="title">FAQ</span>
-          <span class="desc">Windows versions, pens, accounts, Dev versus released, and how to report a problem.</span>
+          <span class="title" data-i18n="docs.faq.title">FAQ</span>
+          <span class="desc" data-i18n="docs.faq.desc">Windows versions, pens, accounts, Dev versus released, and how to report a problem.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="compare.html">
         <span>
-          <span class="title">Compare</span>
-          <span class="desc">What this is, what it is not, and how it sits beside Microsoft Whiteboard.</span>
+          <span class="title" data-i18n="docs.compare.title">Compare</span>
+          <span class="desc" data-i18n="docs.compare.desc">What this is, what it is not, and how it sits beside Microsoft Whiteboard.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="wimport.html">
         <span>
-          <span class="title">Import format</span>
-          <span class="desc">Build a board from Markdown: generate <code>.wimport</code> recipes from your own tools.</span>
+          <span class="title" data-i18n="docs.wimport.title">Import format</span>
+          <span class="desc" data-i18n="docs.wimport.desc">Build a board from Markdown: generate <code>.wimport</code> recipes from your own tools.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="contribute.html">
         <span>
-          <span class="title">Contribute</span>
-          <span class="desc">How a change reaches the product: pull requests, who may merge, and what a merge publishes.</span>
+          <span class="title" data-i18n="docs.contribute.title">Contribute</span>
+          <span class="desc" data-i18n="docs.contribute.desc">How a change reaches the product: pull requests, who may merge, and what a merge publishes.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></span>
       </a>
       <a class="doclink" href="https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard">
         <span>
-          <span class="title"><svg class="brandicon" viewBox="0 0 24 24" fill="#0098FF" aria-hidden="true"><path d="M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z"/></svg>VS Code extension<span class="tag">Marketplace</span></span>
-          <span class="desc">Preview <code>.wboard</code> files without leaving the editor.</span>
+          <span class="title"><svg class="brandicon" viewBox="0 0 24 24" fill="#0098FF" aria-hidden="true"><path d="M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z"/></svg><span data-i18n="docs.vscode.title">VS Code extension</span><span class="tag">Marketplace</span></span>
+          <span class="desc" data-i18n="docs.vscode.desc">Preview <code>.wboard</code> files without leaving the editor.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
       </a>
       <a class="doclink" href="https://github.com/sql-bi/SQLBI-Whiteboard">
         <span>
-          <span class="title"><svg class="brandicon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Source code<span class="tag">GitHub</span></span>
-          <span class="desc">Issues, releases, and the full history.</span>
+          <span class="title"><svg class="brandicon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span data-i18n="docs.github.title">Source code</span><span class="tag">GitHub</span></span>
+          <span class="desc" data-i18n="docs.github.desc">Issues, releases, and the full history.</span>
         </span>
         <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
       </a>
@@ -220,25 +224,28 @@
 
 <footer>
   <div class="wrap">
-    <span>Built for Windows 11. Requires Windows 10 version 2004 or later, 64-bit.</span>
+    <span data-i18n="footer.requirements">Built for Windows 11. Requires Windows 10 version 2004 or later, 64-bit.</span>
     <span class="footlinks">
-      <a href="faq.html">FAQ</a><span class="sep">&middot;</span>
-      <a href="compare.html">Compare</a><span class="sep">&middot;</span>
-      <a href="export-microsoft-whiteboard.html">From Microsoft Whiteboard</a><span class="sep">&middot;</span>
-      <a href="changelog.html">What&rsquo;s new</a><span class="sep">&middot;</span>
-      <a href="wimport.html">Import format</a><span class="sep">&middot;</span>
-      <a href="contribute.html">Contribute</a><span class="sep">&middot;</span>
-      <a href="privacy.html">Privacy</a><span class="sep">&middot;</span>
+      <a href="faq.html" data-i18n="footer.faq">FAQ</a><span class="sep">&middot;</span>
+      <a href="compare.html" data-i18n="footer.compare">Compare</a><span class="sep">&middot;</span>
+      <a href="export-microsoft-whiteboard.html" data-i18n="footer.msWhiteboard">From Microsoft Whiteboard</a><span class="sep">&middot;</span>
+      <a href="changelog.html" data-i18n="footer.changelog">What&rsquo;s new</a><span class="sep">&middot;</span>
+      <a href="wimport.html" data-i18n="footer.wimport">Import format</a><span class="sep">&middot;</span>
+      <a href="contribute.html" data-i18n="footer.contribute">Contribute</a><span class="sep">&middot;</span>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy</a><span class="sep">&middot;</span>
       <a href="https://github.com/sql-bi/SQLBI-Whiteboard"><svg class="ico-inline" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a><span class="sep">&middot;</span>
       <a href="https://github.com/sql-bi/SQLBI-Whiteboard/blob/main/LICENSE">MIT</a><span class="sep">&middot;</span>
       <a class="sqlbi-mark" href="https://www.sqlbi.com" aria-label="SQLBI"><svg viewBox="0 0 1414.5 500" aria-hidden="true"><path d="M349.1,111.4c0-18.8-77.3-33.1-173.3-33.1S2.4,92.7,2.4,110.3v265c0,18.8,79.5,33.1,175.5,33.1s173.3-15.5,173.3-33.1V109.2ZM107.3,356.5c-23.2-2.2-46.4-4.4-69.6-7.7V310.2c23.2,2.2,46.4,4.4,69.6,5.5Zm103.8,2.3q-34.8,1.65-69.6,0V204.2h69.6Zm102.6-10c-23.2,3.3-46.4,6.6-69.6,7.7V243.9c23.2,0,46.4-1.1,69.6-2.2Z" style="fill:#eb5e5e"/><path d="M177.9,78.3c96.1,0,173.3,14.4,173.3,30.9s-77.3,30.9-173.3,30.9S2.4,125.8,2.4,109.2,81.9,78.3,177.9,78.3Z" style="fill:#d35455"/><path d="M481.6,293.6a197.51,197.51,0,0,0,88.3,21c25.4,0,54.1-4.4,54.1-21,0-17.7-26.5-26.5-55.2-30.9-42-6.6-100.5-18.8-100.5-80.6,0-62.9,56.3-79.5,110.4-79.5,49.7,0,82.8,14.4,101.6,25.4l-18.8,51.9c-15.5-9.9-46.4-21-82.8-21-25.4,0-48.6,5.5-48.6,21,0,19.9,32,21,49.7,23.2,74,12.1,106,43.1,106,91.6,0,62.9-66.2,75.1-115.9,75.1-45.3,0-81.7-11-107.1-25.4C462.8,345.5,481.6,293.6,481.6,293.6ZM939.7,493.4H877.9v-127c-12.1,5.5-27.6,6.6-43.1,6.6-72.9,0-128.1-40.9-128.1-131.4V234c0-87.2,51.9-131.4,128.1-131.4,21,0,70.7,3.3,104.9,23.2V493.4Zm-170-251.7c0,61.8,28.7,75.1,69.6,75.1,18.8,0,32-3.3,38.6-7.7V166.6c-9.9-4.4-22.1-7.7-40.9-7.7-42,0-67.3,14.4-67.3,75.1v7.7ZM977.3,6.6h64V374.3h-64V6.6Z" style="fill:currentColor"/><path d="M1077.8,6.6h61.8V109.3c12.1-5.5,27.6-6.6,43.1-6.6,72.9,0,128.1,40.9,128.1,131.4v7.7c0,88.3-51.9,131.4-128.1,131.4-21,0-70.7-3.3-104.9-23.2Zm171,227.3c0-61.8-29.7-76.1-70.6-76.1-17.7,0-32,4.4-37.5,7.7V308c8.8,4.4,22.1,7.7,40.9,7.7,42,0,67.3-14.4,67.3-75.1ZM1377,6.6c21,0,37.5,15.5,37.5,35.3s-16.6,36.4-37.5,36.4c-19.9,0-37.5-16.6-37.5-36.4S1356,6.6,1377,6.6Zm-31,109.3h61.8V373.1H1346V115.9Z" style="fill:#eb5e5e"/></svg></a>
     </span>
+    <!-- languages:switcher -->
   </div>
 </footer>
 
 <script>
   (function () {
     var REPO = 'sql-bi/SQLBI-Whiteboard';
+    // A language page sits one folder down and says so here (scripts/build-site-languages.ps1).
+    var ROOT = document.documentElement.getAttribute('data-root') || '';
 
     function pick(assets, test) {
       for (var i = 0; i < assets.length; i++) { if (test(assets[i].name)) return assets[i]; }
@@ -253,7 +260,7 @@
         document.getElementById('meta').innerHTML =
           '<strong>' + version + '</strong> &middot; ' +
           megabytes(perMachine.size) + ' &middot; ' +
-          new Date(published).toLocaleDateString(undefined, {
+          new Date(published).toLocaleDateString(document.documentElement.lang, {
             year: 'numeric', month: 'long', day: 'numeric'
           });
       }
@@ -265,7 +272,7 @@
     // is same-origin and needs no API call. It exists only when a stable release does,
     // which is exactly when the fallback below would have found one.
     function fromManifest() {
-      return fetch('stable.json', { cache: 'no-cache' })
+      return fetch(ROOT + 'stable.json', { cache: 'no-cache' })
         .then(function (response) {
           if (!response.ok) throw new Error(response.status);
           return response.json();
@@ -339,6 +346,59 @@
     if (teaser) {
       teaser.removeAttribute('autoplay');
       teaser.pause();
+    }
+  })();
+</script>
+<!-- languages:offers -->
+<script>
+  // Offers a visitor whose browser asks for another language the page in that language,
+  // once, and remembers a choice made in the footer. It never redirects: the English page
+  // stays where a link or a search result points.
+  (function () {
+    var KEY = 'sqlbi-site-language';
+    function remember(code) { try { localStorage.setItem(KEY, code); } catch (e) {} }
+    var links = document.querySelectorAll('[data-site-language]');
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener('click', function () { remember(this.getAttribute('data-site-language')); });
+    }
+
+    var data = document.getElementById('site-languages');
+    var offer = document.getElementById('language-offer');
+    if (!data || !offer) { return; }
+    var chosen = null;
+    try { chosen = localStorage.getItem(KEY); } catch (e) {}
+    if (chosen) { return; }
+
+    var languages = JSON.parse(data.textContent);
+    function serves(language, tag) {
+      var code = language.code.toLowerCase();
+      if (tag === code || tag.indexOf(code + '-') === 0) { return true; }
+      return code === 'zh-hans' && (tag === 'zh' || tag === 'zh-cn' || tag === 'zh-sg');
+    }
+    var wanted = navigator.languages || [navigator.language || ''];
+    for (var w = 0; w < wanted.length; w++) {
+      var tag = (wanted[w] || '').toLowerCase();
+      if (tag === 'en' || tag.indexOf('en-') === 0) { return; }
+      for (var l = 0; l < languages.length; l++) {
+        if (serves(languages[l], tag)) {
+          var link = document.createElement('a');
+          link.href = languages[l].url;
+          link.lang = languages[l].code;
+          link.hreflang = languages[l].code;
+          link.textContent = languages[l].text;
+          link.addEventListener('click', function () { remember(this.lang); });
+          var close = document.createElement('button');
+          close.type = 'button';
+          close.className = 'offer-close';
+          close.setAttribute('aria-label', 'Stay in English');
+          close.textContent = '\u00d7';
+          close.addEventListener('click', function () { remember('en'); offer.hidden = true; });
+          offer.appendChild(link);
+          offer.appendChild(close);
+          offer.hidden = false;
+          return;
+        }
+      }
     }
   })();
 </script>

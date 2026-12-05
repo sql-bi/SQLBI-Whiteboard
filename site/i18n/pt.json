@@ -1,0 +1,291 @@
+{
+  "language": "pt",
+  "name": "Português",
+  "offer": "Esta página está disponível em português.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Ir para o conteúdo"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Guia"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Atalhos"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Download"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Gratuito e de código aberto &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "O quadro branco para <span class=\"accent\">ensinar</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Uma tela nativa do Windows 11 para caneta, toque e captura de aplicativos ao vivo. Feita para ensinar DAX, SQL, modelagem de dados e tudo o que você explica a outras pessoas."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Download para Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Ler o guia <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, com atualização automática"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, um único comando"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Instalador por usuário, sem elevação"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "ZIP portátil, sem instalação"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Todas as versões"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Exportou um quadro do Microsoft Whiteboard?</strong> Abra o ZIP aqui, com a tinta, as notas, as formas e o texto. <a href=\"export-microsoft-whiteboard.html\">Como abrir um quadro exportado</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Uma matriz do Power BI capturada, uma medida DAX e tinta vermelha num só quadro."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Cinquenta segundos num só quadro."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Funcionalidades"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Tudo fica numa só tela"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Tinta, código e um aplicativo ao vivo no mesmo lugar, para que a explicação nunca pare para trocar de janela, seja ao gravar uma aula ou diante de um projetor."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Tinta pensada para a caneta"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Traços sensíveis à pressão com rejeição da palma da mão, ajustados para canetas Wacom e Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Tela sem limites"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Desloque com o toque, faça o gesto de pinça para o zoom e nunca fique sem espaço no meio de uma explicação."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Captura de aplicativos ao vivo"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Incorpore qualquer janela ou monitor no quadro e desenhe por cima."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Formas, conectores e texto"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Desenhe um diagrama no quadro: as formas contêm o próprio texto, e uma seta ligada a uma forma acompanha os seus movimentos."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Seleção por área"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Passe um retângulo ou um laço sobre a tinta e os objetos, ou pressione Ctrl+A, e trabalhe com eles como um só."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Contêineres de código"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Blocos de texto com realce de sintaxe para quinze linguagens, Markdown e diagramas Mermaid renderizados, e F6 para formatar DAX, SQL e KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Arquivos de quadro portáteis"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Os quadros são salvos como arquivos <code>.wboard</code>. O Explorador e o <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> mostram a pré-visualização incorporada."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Nativo e seu"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Um aplicativo do Windows que não exige conta nem locatário e não tem data de descontinuação."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Documentação"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Para ler a seguir"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "As páginas deste site tratam do aplicativo. A lista de atalhos é a que convém manter aberta durante uma sessão."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Estas páginas estão em inglês."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Do Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Abra um quadro exportado do Microsoft Whiteboard como ZIP, com a tinta, as notas, as formas e o texto."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Guia"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Tinta, contêineres, LiveView, DAX, SQL e KQL, e arquivos de quadro. Como uma sessão ao vivo realmente acontece."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Atalhos"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Todos os comandos de teclado, caneta, mouse e toque numa página filtrável. <kbd>F6</kbd> formata, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> é o laser, <kbd>F11</kbd> é a tela inteira."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Perguntas frequentes"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Versões do Windows, canetas, contas, versão Dev ou versão publicada, e como relatar um problema."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Comparação"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "O que é, o que não é e como se posiciona ao lado do Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Formato de importação"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Crie um quadro a partir de Markdown: gere receitas <code>.wimport</code> com as suas próprias ferramentas."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuir"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Como uma alteração chega ao produto: pull requests, quem pode fazer o merge e o que um merge publica."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Extensão para VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Visualize arquivos <code>.wboard</code> sem sair do editor."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Código-fonte"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issues, versões e todo o histórico."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Feito para o Windows 11. Requer o Windows 10 versão 2004 ou posterior, 64 bits."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Perguntas frequentes"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Comparação"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Do Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Novidades"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Formato de importação"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Contribuir"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Privacidade"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Um quadro branco nativo do Windows 11 para ensinar DAX, SQL e modelagem de dados, com caneta, toque e captura de aplicativos ao vivo. Abre quadros exportados do Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Um quadro branco nativo do Windows 11 para ensinar DAX, SQL e modelagem de dados, com caneta, toque e captura de aplicativos ao vivo. Abre quadros exportados do Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard na sua janela real: uma matriz do Power BI capturada e realçada com marca-texto, uma medida DAX e anotações a caneta vermelha."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Vídeo de apresentação do produto"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, cinquenta segundos"
+    }
+  }
+}

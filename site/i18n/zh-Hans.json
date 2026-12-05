@@ -1,0 +1,291 @@
+{
+  "language": "zh-Hans",
+  "name": "中文（简体）",
+  "offer": "本页面提供中文（简体）版本。",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "跳至正文"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "指南"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "快捷键"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "下载"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> 免费开源 &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "专为<span class=\"accent\">教学</span>设计的白板"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "原生 Windows 11 画布，支持笔、触控和实时应用程序捕获。为讲授 DAX、SQL、数据建模以及其他任何需要向人讲解的内容而打造。"
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "下载 Windows 版"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "阅读指南 <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store，自动更新"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget，一条命令"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "当前用户安装程序，无需管理员权限"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "便携版 ZIP，无需安装"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "所有版本"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>从 Microsoft Whiteboard 导出了白板？</strong>在这里打开该 ZIP，墨迹、便笺、形状和文本都会保留。<a href=\"export-microsoft-whiteboard.html\">如何打开导出的白板</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "捕获的 Power BI 矩阵、DAX 度量值和红色墨迹，同在一块白板上。"
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "一块白板，五十秒。"
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "功能"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "一切都在同一块画布上"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "墨迹、代码和实时应用程序同处一处，讲解不会因切换窗口而中断，无论是录制课程还是站在投影仪前。"
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "以笔为先的墨迹"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "支持压感的笔划和手掌防误触，针对 Wacom 和 Surface 笔调校。"
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "无限画布"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "触控平移、双指缩放，讲到一半也不会没有空间。"
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "实时应用程序捕获"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "将任意窗口或显示器嵌入白板，并继续在上面绘制。"
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "形状、连接符和文本"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "在白板上绘制示意图：形状可容纳自己的文本，箭头可绑定到形状并随之移动。"
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "按区域选择"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "在墨迹和对象上拖出矩形或套索，或按 Ctrl+A，将它们作为一个整体处理。"
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "代码容器"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "文本块支持十五种语言的语法高亮，可渲染 Markdown 和 Mermaid 关系图，按 F6 可格式化 DAX、SQL 和 KQL。"
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "可随身携带的白板文件"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "白板保存为 <code>.wboard</code> 文件。文件资源管理器和 <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> 会显示嵌入的预览。"
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "原生应用，归你所有"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "一款 Windows 应用程序，无需帐户或租户，也没有停用日期。"
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "文档"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "延伸阅读"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "本站页面介绍该应用程序。快捷键列表适合在讲解过程中一直开着。"
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "以下页面为英文。"
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "从 Microsoft Whiteboard 迁移"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "打开从 Microsoft Whiteboard 导出为 ZIP 的白板，墨迹、便笺、形状和文本都会保留。"
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "指南"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "墨迹、容器、LiveView、DAX、SQL 与 KQL，以及白板文件。实时讲解的实际过程。"
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "快捷键"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "所有键盘、笔、鼠标和触控命令都在一个可筛选的页面上。<kbd>F6</kbd> 用于格式化，<kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> 是激光笔，<kbd>F11</kbd> 是全屏。"
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "常见问题"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows 版本、笔、帐户、Dev 版与正式版的区别，以及如何报告问题。"
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "比较"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "它是什么、不是什么，以及它与 Microsoft Whiteboard 的关系。"
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "导入格式"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "用 Markdown 构建白板：从你自己的工具生成 <code>.wimport</code> 配方。"
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "参与贡献"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "更改如何进入产品：拉取请求、谁可以合并，以及合并后会发布什么。"
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code 扩展"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "无需离开编辑器即可预览 <code>.wboard</code> 文件。"
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "源代码"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issue、发布版本和完整历史记录。"
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "为 Windows 11 打造。需要 Windows 10 版本 2004 或更高版本（64 位）。"
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "常见问题"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "比较"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "从 Microsoft Whiteboard 迁移"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "新功能"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "导入格式"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "参与贡献"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "隐私"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "原生 Windows 11 白板，用于讲授 DAX、SQL 和数据建模，支持笔、触控和实时应用程序捕获。可打开从 Microsoft Whiteboard 导出的白板。"
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "原生 Windows 11 白板，用于讲授 DAX、SQL 和数据建模，支持笔、触控和实时应用程序捕获。可打开从 Microsoft Whiteboard 导出的白板。"
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "真实窗口中的 SQLBI Whiteboard：捕获的 Power BI 矩阵带有荧光笔标记，旁边是 DAX 度量值和红色笔批注。"
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "产品预告片"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard，五十秒"
+    }
+  }
+}

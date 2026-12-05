@@ -763,6 +763,38 @@ footer a:hover { color: var(--ink); text-decoration: underline; }
 .footlinks { display: flex; flex-wrap: wrap; gap: 4px 0; align-items: center; justify-content: flex-end; }
 .footlinks .sep { padding: 0 8px; }
 
+/* Every language of the landing page, each in its own name. Written by
+   scripts/build-site-languages.ps1 at deploy time. */
+.languages {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  align-items: center;
+}
+.languages .sep { padding: 0 8px; }
+.languages a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+
+.language-offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+.language-offer[hidden] { display: none; }
+.offer-close {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.offer-close:hover { color: var(--ink); }
+
 /* One released version. Written into changelog.html at deploy time from CHANGELOG.md,
    so the markup here is only ever h2 / h3 / p / ul. */
 .release {

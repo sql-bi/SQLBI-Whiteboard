@@ -1,0 +1,291 @@
+{
+  "language": "tr",
+  "name": "Türkçe",
+  "offer": "Bu sayfa Türkçe olarak da mevcut.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "İçeriğe geç"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Kılavuz"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Kısayollar"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "İndir"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Ücretsiz ve açık kaynak &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "<span class=\"accent\">Öğretim</span> için beyaz tahta"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Kalem, dokunma ve canlı uygulama yakalama için yerel bir Windows 11 tuvali. DAX, SQL, veri modelleme ve insanlara anlattığınız her şeyi öğretmek için tasarlandı."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Windows için indir"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Kılavuzu okuyun <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, otomatik güncellenir"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, tek komut"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Kullanıcı başına yükleyici, yönetici izni gerekmez"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Taşınabilir ZIP, kurulum gerekmez"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Tüm sürümler"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Microsoft Whiteboard’dan bir tahta mı dışarı aktardınız?</strong> ZIP dosyasını burada mürekkebi, notları, şekilleri ve metniyle birlikte açın. <a href=\"export-microsoft-whiteboard.html\">Dışarı aktarılan bir tahta nasıl açılır</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Tek bir tahtada yakalanmış bir Power BI matrisi, bir DAX ölçüsü ve kırmızı mürekkep."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Tek bir tahtada elli saniye."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Özellikler"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Her şey tek bir tuvalde kalır"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Mürekkep, kod ve canlı bir uygulama aynı yerde; ister ders kaydedin ister projektörün önünde durun, anlatım pencere değiştirmek için hiç bölünmez."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Kalem öncelikli mürekkep"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Avuç içi reddiyle basınca duyarlı darbeler; Wacom ve Surface kalemleri için ayarlandı."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Sınırsız tuval"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Dokunarak kaydırın, iki parmakla yakınlaştırın; anlatımın ortasında yeriniz hiç bitmez."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Canlı uygulama yakalama"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Herhangi bir pencereyi veya ekranı tahtaya yerleştirin ve üzerine çizmeye devam edin."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Şekiller, bağlayıcılar ve metin"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Tahtaya bir diyagram çizin: şekiller kendi metinlerini taşır, oklar bir şekle bağlanır ve onu izler."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Alana göre seçim"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Mürekkep ve nesnelerin üzerinden bir dikdörtgen veya kement çekin ya da Ctrl+A tuşlarına basın ve hepsiyle tek bir bütün olarak çalışın."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Kod kapsayıcıları"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "On beş dil için söz dizimi vurgulamalı metin blokları, işlenmiş Markdown ve Mermaid diyagramları, DAX, SQL ve KQL biçimlendirmek için F6."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Taşınabilir tahta dosyaları"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Tahtalar <code>.wboard</code> dosyası olarak kaydedilir. Dosya Gezgini ve <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> gömülü önizlemeyi gösterir."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Yerel ve sizin"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Hesap veya kiracı gerektirmeyen ve kullanımdan kaldırılma tarihi olmayan bir Windows uygulaması."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Belgeler"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Sonraki okumalar"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Bu sitedeki sayfalar uygulamayı anlatır. Oturum boyunca açık tutulacak sayfa, kısayol listesidir."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Bu sayfalar İngilizcedir."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard’dan geçiş"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Microsoft Whiteboard’dan ZIP olarak dışarı aktarılan bir tahtayı mürekkebi, notları, şekilleri ve metniyle birlikte açın."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Kılavuz"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Mürekkep, kapsayıcılar, LiveView, DAX, SQL ve KQL ile tahta dosyaları. Canlı bir oturumun gerçekte nasıl işlediği."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Kısayollar"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Tüm klavye, kalem, fare ve dokunma komutları filtrelenebilir tek bir sayfada. <kbd>F6</kbd> biçimlendirir, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> lazerdir, <kbd>F11</kbd> tam ekrandır."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "SSS"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows sürümleri, kalemler, hesaplar, Dev ile yayımlanan sürüm arasındaki fark ve sorun bildirme."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Karşılaştırma"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Bunun ne olduğu, ne olmadığı ve Microsoft Whiteboard’un yanında nerede durduğu."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "İçeri aktarma biçimi"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Markdown’dan bir tahta oluşturun: kendi araçlarınızla <code>.wimport</code> tarifleri üretin."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Katkıda bulunun"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Bir değişikliğin ürüne nasıl ulaştığı: çekme istekleri, kimin birleştirebileceği ve bir birleştirmenin neyi yayımladığı."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code uzantısı"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "<code>.wboard</code> dosyalarını düzenleyiciden çıkmadan önizleyin."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Kaynak kodu"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Sorunlar, sürümler ve tüm geçmiş."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Windows 11 için tasarlandı. Windows 10 sürüm 2004 veya üstü, 64 bit gerektirir."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "SSS"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Karşılaştırma"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard’dan geçiş"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Yenilikler"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "İçeri aktarma biçimi"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Katkıda bulunun"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Gizlilik"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "DAX, SQL ve veri modelleme öğretmek için kalem, dokunma ve canlı uygulama yakalama özellikli, yerel bir Windows 11 beyaz tahtası. Microsoft Whiteboard’dan dışarı aktarılan tahtaları açar."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "DAX, SQL ve veri modelleme öğretmek için kalem, dokunma ve canlı uygulama yakalama özellikli, yerel bir Windows 11 beyaz tahtası. Microsoft Whiteboard’dan dışarı aktarılan tahtaları açar."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "Gerçek penceresinde SQLBI Whiteboard: vurgulayıcı işaretleri olan yakalanmış bir Power BI matrisi, bir DAX ölçüsü ve kırmızı kalem notları."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Ürün tanıtımı"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, elli saniye"
+    }
+  }
+}
