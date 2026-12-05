@@ -1,0 +1,291 @@
+{
+  "language": "pl",
+  "name": "Polski",
+  "offer": "Ta strona jest dostępna w języku polskim.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Przejdź do treści"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Przewodnik"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Skróty"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Pobierz"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Bezpłatna i open source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Tablica do <span class=\"accent\">nauczania</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Natywna kanwa systemu Windows 11 do pracy piórem, dotykiem i z przechwytywaniem aplikacji na żywo. Stworzona do nauczania języków DAX i SQL, modelowania danych i wszystkiego, co wyjaśniasz innym."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Pobierz dla systemu Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Przeczytaj przewodnik <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, automatyczne aktualizacje"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, jedno polecenie"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Instalator dla użytkownika, bez uprawnień administratora"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Przenośny plik ZIP, bez instalacji"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Wszystkie wydania"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Masz tablicę wyeksportowaną z Microsoft Whiteboard?</strong> Otwórz tutaj plik ZIP z jej pismem odręcznym, notatkami, kształtami i tekstem. <a href=\"export-microsoft-whiteboard.html\">Jak otworzyć wyeksportowaną tablicę</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Przechwycona macierz Power BI, miara DAX i czerwone adnotacje na jednej tablicy."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Pięćdziesiąt sekund na jednej tablicy."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Funkcje"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Wszystko na jednej kanwie"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Pismo odręczne, kod i działająca aplikacja w jednym miejscu, więc wyjaśnienia nie przerywa przełączanie okien, niezależnie od tego, czy nagrywasz lekcję, czy stoisz przy projektorze."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Przede wszystkim pióro"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Pociągnięcia czułe na nacisk z odrzucaniem dotyku dłoni, dostrojone do piór Wacom i Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Nieograniczona kanwa"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Przesuwaj widok dotykiem, powiększaj gestem szczypania i nigdy nie zabraknie Ci miejsca w połowie wyjaśnienia."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Przechwytywanie aplikacji na żywo"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Osadź na tablicy dowolne okno lub ekran i rysuj dalej na nim."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Kształty, łączniki i tekst"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Narysuj diagram na tablicy: kształty zawierają własny tekst, a strzałki łączą się z kształtem i podążają za nim."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Zaznaczanie obszaru"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Obejmij prostokątem lub lassem pismo odręczne i obiekty albo naciśnij Ctrl+A i pracuj z nimi jak z całością."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Kontenery kodu"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Bloki tekstu z wyróżnianiem składni piętnastu języków, renderowanie Markdown i diagramów Mermaid oraz F6 do formatowania DAX, SQL i KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Przenośne pliki tablic"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Tablice są zapisywane jako pliki <code>.wboard</code>. Eksplorator i <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> wyświetlają osadzony podgląd."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Natywna i Twoja"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Aplikacja systemu Windows, która nie wymaga konta ani dzierżawy i nie ma daty wycofania."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Dokumentacja"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Czytaj dalej"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Strony tej witryny opisują aplikację. Listę skrótów warto mieć otwartą podczas sesji."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Te strony są w języku angielskim."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Z Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Otwórz tablicę wyeksportowaną z Microsoft Whiteboard jako plik ZIP, z jej pismem odręcznym, notatkami, kształtami i tekstem."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Przewodnik"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Pismo odręczne, kontenery, LiveView, DAX, SQL i KQL oraz pliki tablic. Tak naprawdę przebiega sesja na żywo."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Skróty"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Wszystkie polecenia klawiatury, pióra, myszy i dotyku na jednej stronie z filtrem. <kbd>F6</kbd> formatuje, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> to wskaźnik laserowy, <kbd>F11</kbd> to pełny ekran."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Często zadawane pytania"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Wersje systemu Windows, pióra, konta, wersja Dev a wydana oraz sposób zgłaszania problemów."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Porównanie"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Czym jest ta aplikacja, czym nie jest i jak ma się do Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Format importu"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Twórz tablice z Markdown: generuj przepisy <code>.wimport</code> we własnych narzędziach."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Współtworzenie"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Jak zmiana trafia do produktu: żądania ściągnięcia, kto może scalać i co publikuje scalenie."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Rozszerzenie VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Podgląd plików <code>.wboard</code> bez opuszczania edytora."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Kod źródłowy"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Zgłoszenia, wydania i pełna historia."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Stworzona dla systemu Windows 11. Wymaga 64-bitowego systemu Windows 10 w wersji 2004 lub nowszej."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Często zadawane pytania"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Porównanie"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Z Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Co nowego"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Format importu"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Współtworzenie"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Prywatność"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Natywna tablica dla systemu Windows 11 do nauczania DAX, SQL i modelowania danych, z obsługą pióra, dotyku i przechwytywania aplikacji na żywo. Otwiera tablice wyeksportowane z Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Natywna tablica dla systemu Windows 11 do nauczania DAX, SQL i modelowania danych, z obsługą pióra, dotyku i przechwytywania aplikacji na żywo. Otwiera tablice wyeksportowane z Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard w rzeczywistym oknie: przechwycona macierz Power BI z oznaczeniami zakreślacza, miara DAX i czerwone adnotacje piórem."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Zwiastun produktu"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard w pięćdziesiąt sekund"
+    }
+  }
+}

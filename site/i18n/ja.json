@@ -1,0 +1,291 @@
+{
+  "language": "ja",
+  "name": "日本語",
+  "offer": "このページは日本語でもご覧いただけます。",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "コンテンツへスキップ"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "ガイド"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "ショートカット"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "ダウンロード"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> 無料のオープン ソース &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "<span class=\"accent\">教える</span>ためのホワイトボード"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "ペン、タッチ、アプリケーションのライブ キャプチャに対応した Windows 11 ネイティブのキャンバス。DAX、SQL、データ モデリングなど、人に説明するあらゆる内容を教えるために作られています。"
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Windows 版をダウンロード"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "ガイドを読む <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store、自動更新"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget、コマンド 1 つ"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "ユーザー単位のインストーラー、管理者権限不要"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "ポータブル ZIP、インストール不要"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "すべてのリリース"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Microsoft Whiteboard からボードをエクスポートしましたか？</strong> その ZIP を、インク、付箋、図形、テキストを含めてここで開けます。<a href=\"export-microsoft-whiteboard.html\">エクスポートしたボードを開く方法</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "キャプチャした Power BI のマトリックス、DAX メジャー、赤いインクを 1 つのボードに。"
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "1 つのボードで 50 秒。"
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "機能"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "すべてが 1 つのキャンバスに"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "インク、コード、ライブのアプリケーションが同じ場所にあるので、ウィンドウを切り替えて説明が途切れることはありません。レッスンを録画するときも、プロジェクターの前に立つときも同じです。"
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "ペン優先のインク"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "筆圧に対応したストロークとパーム リジェクション。Wacom と Surface のペンに合わせて調整されています。"
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "無限のキャンバス"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "タッチで画面を移動し、ピンチでズーム。説明の途中でスペースが足りなくなることはありません。"
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "アプリケーションのライブ キャプチャ"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "任意のウィンドウやディスプレイをボードに埋め込み、その上に描画を続けられます。"
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "図形、コネクタ、テキスト"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "ボードに図を描けます。図形はそれぞれテキストを持ち、矢印は図形に接続して移動に追従します。"
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "範囲で選択"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "インクやオブジェクトを四角形やなげなわで囲むか、Ctrl+A を押して、まとめて操作できます。"
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "コード コンテナー"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "15 言語の構文強調表示に対応したテキスト ブロック。Markdown と Mermaid の図をレンダリングし、F6 で DAX、SQL、KQL を書式設定します。"
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "持ち運べるボード ファイル"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "ボードは <code>.wboard</code> ファイルとして保存されます。エクスプローラーと <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> で埋め込みのプレビューを表示できます。"
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "ネイティブで、あなたのもの"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "アカウントもテナントも不要で、提供終了日もない Windows アプリケーションです。"
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "ドキュメント"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "次に読む"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "このサイトのページでアプリケーションについて説明しています。セッション中はショートカットの一覧を開いておくと便利です。"
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "これらのページは英語です。"
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard から"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Microsoft Whiteboard から ZIP としてエクスポートしたボードを、インク、付箋、図形、テキストを含めて開きます。"
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "ガイド"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "インク、コンテナー、LiveView、DAX、SQL と KQL、ボード ファイル。ライブ セッションの実際の進め方。"
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "ショートカット"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "キー、ペン、マウス、タッチのすべてのコマンドを、絞り込みのできる 1 ページに。<kbd>F6</kbd> で書式設定、<kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> でレーザー、<kbd>F11</kbd> で全画面表示。"
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows のバージョン、ペン、アカウント、Dev 版とリリース版の違い、問題の報告方法。"
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "比較"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "これが何であり、何でないか、そして Microsoft Whiteboard との位置付け。"
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "インポート形式"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Markdown からボードを作成。独自のツールで <code>.wimport</code> レシピを生成できます。"
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "貢献する"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "変更が製品に届くまで。プル リクエスト、マージできる人、マージで公開されるもの。"
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code 拡張機能"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "エディターを離れずに <code>.wboard</code> ファイルをプレビューします。"
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "ソース コード"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issue、リリース、すべての履歴。"
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Windows 11 向けに作られています。Windows 10 バージョン 2004 以降 (64 ビット) が必要です。"
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "比較"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard から"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "新機能"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "インポート形式"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "貢献する"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "プライバシー"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "DAX、SQL、データ モデリングを教えるための Windows 11 ネイティブのホワイトボード。ペン、タッチ、アプリケーションのライブ キャプチャに対応し、Microsoft Whiteboard からエクスポートしたボードも開けます。"
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "DAX、SQL、データ モデリングを教えるための Windows 11 ネイティブのホワイトボード。ペン、タッチ、アプリケーションのライブ キャプチャに対応し、Microsoft Whiteboard からエクスポートしたボードも開けます。"
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "実際のウィンドウで表示した SQLBI Whiteboard。蛍光ペンで印を付けた Power BI のマトリックス、DAX メジャー、赤いペンの注釈。"
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "製品紹介動画"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard、50 秒"
+    }
+  }
+}

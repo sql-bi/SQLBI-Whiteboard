@@ -174,7 +174,11 @@ apply to all of them.
   changes. The guide says what is possible and what the result looks like. It is not the
   instruction manual, so it does not walk through commands step by step, and a figure
   caption describes what the figure shows. Steps belong on a page of their own, such as
-  `export-microsoft-whiteboard.html`, and the guide links to it.
+  `export-microsoft-whiteboard.html`, and the guide links to it. The landing page,
+  `index.html`, is also published in every language in `site/i18n`: an element with
+  `data-i18n` is translated, and changing its English shows it in English in every
+  language until the translation is updated. `scripts/build-site-languages.ps1 -Mode Extract`
+  prints the English texts with the hashes a translation records.
 - **`CHANGELOG.md`**, which becomes the GitHub release body and the What's new page, is
   plain and technically accurate: one `###` per thing a person notices, two to four lines
   each, saying what changed and what it is for. A bug entry names the symptom and the fix,

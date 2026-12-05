@@ -1,0 +1,291 @@
+{
+  "language": "ko",
+  "name": "한국어",
+  "offer": "이 페이지는 한국어로도 볼 수 있습니다.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "본문으로 건너뛰기"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "가이드"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "바로 가기 키"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "다운로드"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> 무료 오픈 소스 &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "<span class=\"accent\">강의</span>를 위한 화이트보드"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "펜, 터치, 애플리케이션 라이브 캡처를 지원하는 Windows 11 네이티브 캔버스입니다. DAX, SQL, 데이터 모델링은 물론 사람들에게 설명하는 모든 것을 가르치기 위해 만들었습니다."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Windows용 다운로드"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "가이드 읽기 <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, 자동 업데이트"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, 명령 하나"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "사용자별 설치 관리자, 관리자 권한 불필요"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "포터블 ZIP, 설치 불필요"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "모든 릴리스"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Microsoft Whiteboard에서 보드를 내보내셨나요?</strong> 잉크, 메모, 도형, 텍스트가 포함된 ZIP을 여기에서 열 수 있습니다. <a href=\"export-microsoft-whiteboard.html\">내보낸 보드를 여는 방법</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "캡처한 Power BI 행렬, DAX 측정값, 빨간 잉크를 하나의 보드에."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "하나의 보드에서 50초."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "기능"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "모든 것이 하나의 캔버스에"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "잉크, 코드, 라이브 애플리케이션이 한곳에 있으므로 창을 전환하느라 설명이 끊기지 않습니다. 강의를 녹화할 때도, 프로젝터 앞에 설 때도 마찬가지입니다."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "펜 중심의 잉크"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "필압을 인식하는 획과 손바닥 거부 기능. Wacom과 Surface 펜에 맞게 조정되었습니다."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "무한 캔버스"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "터치로 화면을 이동하고 손가락을 모아 확대/축소하며, 설명 도중 공간이 부족할 일이 없습니다."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "애플리케이션 라이브 캡처"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "어떤 창이나 디스플레이든 보드에 포함하고 그 위에 계속 그릴 수 있습니다."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "도형, 연결선, 텍스트"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "보드에 다이어그램을 그리세요. 도형은 자체 텍스트를 담고, 화살표는 도형에 연결되어 함께 움직입니다."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "영역으로 선택"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "잉크와 개체 위로 사각형이나 올가미를 그리거나 Ctrl+A를 눌러 한꺼번에 작업할 수 있습니다."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "코드 컨테이너"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "15개 언어의 구문 강조 표시를 지원하는 텍스트 블록. Markdown과 Mermaid 다이어그램을 렌더링하고, F6 키로 DAX, SQL, KQL 서식을 지정합니다."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "어디서나 여는 보드 파일"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "보드는 <code>.wboard</code> 파일로 저장됩니다. 파일 탐색기와 <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a>에서 포함된 미리 보기를 표시합니다."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "네이티브, 그리고 온전히 내 것"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "계정이나 테넌트가 필요 없고 지원 종료일도 없는 Windows 애플리케이션입니다."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "문서"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "다음 읽을거리"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "이 사이트의 페이지에서 애플리케이션을 설명합니다. 세션 중에는 바로 가기 키 목록을 열어 두면 좋습니다."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "이 페이지들은 영어로 되어 있습니다."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard에서"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Microsoft Whiteboard에서 ZIP으로 내보낸 보드를 잉크, 메모, 도형, 텍스트와 함께 엽니다."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "가이드"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "잉크, 컨테이너, LiveView, DAX, SQL과 KQL, 보드 파일. 라이브 세션이 실제로 진행되는 방식."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "바로 가기 키"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "모든 키, 펜, 마우스, 터치 명령을 필터링할 수 있는 한 페이지에. <kbd>F6</kbd>은 서식 지정, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd>은 레이저, <kbd>F11</kbd>은 전체 화면입니다."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows 버전, 펜, 계정, Dev 버전과 릴리스 버전의 차이, 문제 보고 방법."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "비교"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "이 앱이 무엇이고 무엇이 아닌지, 그리고 Microsoft Whiteboard와 어떻게 다른지."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "가져오기 형식"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Markdown으로 보드를 만드세요. 자체 도구에서 <code>.wimport</code> 레시피를 생성할 수 있습니다."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "기여하기"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "변경 사항이 제품에 반영되는 과정: 풀 리퀘스트, 병합 권한, 병합 시 게시되는 내용."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code 확장"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "편집기를 떠나지 않고 <code>.wboard</code> 파일을 미리 봅니다."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "소스 코드"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "이슈, 릴리스, 전체 기록."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Windows 11용으로 만들었습니다. Windows 10 버전 2004 이상, 64비트가 필요합니다."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "비교"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Microsoft Whiteboard에서"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "새로운 기능"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "가져오기 형식"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "기여하기"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "개인정보 보호"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "DAX, SQL, 데이터 모델링 강의를 위한 Windows 11 네이티브 화이트보드로, 펜, 터치, 애플리케이션 라이브 캡처를 지원합니다. Microsoft Whiteboard에서 내보낸 보드도 열 수 있습니다."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "DAX, SQL, 데이터 모델링 강의를 위한 Windows 11 네이티브 화이트보드로, 펜, 터치, 애플리케이션 라이브 캡처를 지원합니다. Microsoft Whiteboard에서 내보낸 보드도 열 수 있습니다."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "실제 창에서 실행 중인 SQLBI Whiteboard: 형광펜 표시가 있는 캡처된 Power BI 행렬, DAX 측정값, 빨간 펜 주석."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "제품 소개 영상"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, 50초"
+    }
+  }
+}

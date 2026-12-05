@@ -20,6 +20,10 @@ TestResults/
 # the next release goes out.
 site/stable.json
 site/dev.json
+# Written by scripts/build-site-languages.ps1 during the Pages deployment, one folder per
+# language, from site/index.html and site/i18n.
+/site/*/
+!/site/i18n/
 /tools/films/audio/samples/sample-track0.mp3
 /tools/films/audio/samples/sample-track1.mp3
 /tools/films/audio/samples/vo-alice.mp3

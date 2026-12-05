@@ -1,0 +1,291 @@
+{
+  "language": "uk",
+  "name": "Українська",
+  "offer": "Ця сторінка доступна українською мовою.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Перейти до вмісту"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Посібник"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Сполучення клавіш"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Завантажити"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Безкоштовно й з відкритим кодом &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Дошка для <span class=\"accent\">викладання</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Нативне полотно Windows 11 для пера, сенсорного введення та захоплення програм наживо. Створене для викладання DAX, SQL, моделювання даних і всього іншого, що ви пояснюєте людям."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Завантажити для Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Читати посібник <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, оновлюється автоматично"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, одна команда"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Інсталятор для поточного користувача, без прав адміністратора"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Портативний ZIP, без інсталяції"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Усі випуски"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Експортували дошку з Microsoft Whiteboard?</strong> Відкрийте ZIP тут разом із рукописними штрихами, нотатками, фігурами й текстом. <a href=\"export-microsoft-whiteboard.html\">Як відкрити експортовану дошку</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Захоплена матриця Power BI, міра DAX і червоні штрихи на одній дошці."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "П’ятдесят секунд на одній дошці."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Можливості"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Усе на одному полотні"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Рукописні штрихи, код і запущена програма в одному місці, тож пояснення не переривається через перемикання вікон, чи ви записуєте урок, чи стоїте біля проєктора."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Насамперед перо"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Штрихи з урахуванням сили натиску й ігноруванням долоні, налаштовані для пер Wacom і Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Безмежне полотно"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Панорамуйте дотиком, масштабуйте зведенням пальців, і місце посеред пояснення не закінчиться."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Захоплення програм наживо"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Вбудуйте будь-яке вікно чи екран у дошку й малюйте поверх нього."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Фігури, з’єднувачі й текст"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Малюйте діаграму на дошці: фігури містять власний текст, а стрілки прив’язуються до фігури й рухаються разом із нею."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Виділення областю"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Обведіть штрихи й об’єкти прямокутником або ласо чи натисніть Ctrl+A і працюйте з ними як з одним цілим."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Контейнери коду"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Текстові блоки з підсвічуванням синтаксису п’ятнадцяти мов, відтворення Markdown і діаграм Mermaid, а F6 форматує DAX, SQL і KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Переносні файли дошок"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Дошки зберігаються у файлах <code>.wboard</code>. Провідник і <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> показують вбудований попередній перегляд."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Нативна й ваша"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Програма для Windows, якій не потрібні ні обліковий запис, ні клієнт Microsoft і яка не має дати припинення підтримки."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Документація"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Що читати далі"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Сторінки цього сайту описують програму. Список сполучень клавіш варто тримати відкритим під час заняття."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Ці сторінки англійською мовою."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "З Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Відкрийте дошку, експортовану з Microsoft Whiteboard як ZIP, разом із рукописними штрихами, нотатками, фігурами й текстом."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Посібник"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Рукописні штрихи, контейнери, LiveView, DAX, SQL і KQL та файли дошок. Як насправді проходить живе заняття."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Сполучення клавіш"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Усі команди клавіатури, пера, миші й дотику на одній сторінці з фільтром. <kbd>F6</kbd> форматує, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> вмикає лазер, <kbd>F11</kbd> перемикає повноекранний режим."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Поширені запитання"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Версії Windows, пера, облікові записи, версії Dev і випущені версії та як повідомити про проблему."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Порівняння"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Що це таке, чим воно не є і як співіснує з Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Формат імпорту"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Створюйте дошку з Markdown: генеруйте рецепти <code>.wimport</code> власними інструментами."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Участь у розробці"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Як зміна потрапляє в продукт: запити на злиття (pull requests), хто може їх зливати і що публікує злиття."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Розширення VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Переглядайте файли <code>.wboard</code>, не виходячи з редактора."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Вихідний код"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Повідомлення про проблеми, випуски й повна історія."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Створено для Windows 11. Потрібна 64-розрядна Windows 10 версії 2004 або новішої."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Поширені запитання"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Порівняння"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "З Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Що нового"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Формат імпорту"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Участь у розробці"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Конфіденційність"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Нативна дошка для Windows 11 для викладання DAX, SQL і моделювання даних, з пером, сенсорним введенням і захопленням програм наживо. Відкриває дошки, експортовані з Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Нативна дошка для Windows 11 для викладання DAX, SQL і моделювання даних, з пером, сенсорним введенням і захопленням програм наживо. Відкриває дошки, експортовані з Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard у справжньому вікні: захоплена матриця Power BI з позначками маркером, міра DAX і червоні примітки пером."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Тизер продукту"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard за п’ятдесят секунд"
+    }
+  }
+}
