@@ -406,7 +406,7 @@ public partial class PreferencesWindow : Window
             // A picture has no text to be read out, and the label under it is
             // the choice alone - so the setting is named with it, as the switch
             // these rows replaced was named.
-            AutomationProperties.SetName(segment, $"{setting.Title}: {choice.Title}");
+            AutomationProperties.SetName(segment, UiStrings.Format("Pattern_LabelValue", setting.Title, choice.Title));
             segment.Click += (_, _) =>
             {
                 foreach (var other in segments)
@@ -1411,7 +1411,7 @@ public partial class PreferencesWindow : Window
     {
         var rounded = Math.Round(value, 2, MidpointRounding.AwayFromZero);
         var text = rounded.ToString(rounded == Math.Truncate(rounded) ? "0" : "0.##", CultureInfo.CurrentCulture);
-        return $"{text} {setting.Unit}";
+        return UiStrings.Format("Pattern_ValueUnit", text, setting.Unit);
     }
 
     private sealed class MonitorChoiceItem

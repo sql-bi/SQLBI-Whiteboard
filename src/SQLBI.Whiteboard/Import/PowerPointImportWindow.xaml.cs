@@ -105,7 +105,7 @@ public partial class PowerPointImportWindow : Window
             {
                 OpeningProgress.Maximum = report.Total;
                 OpeningProgress.Value = report.Done;
-                DeckFacts.Text = $"{report.Step}: {report.Done * 100 / report.Total}%";
+                DeckFacts.Text = UiStrings.Format("Pattern_StepPercent", report.Step, report.Done * 100 / report.Total);
             }
             else
             {
@@ -388,7 +388,7 @@ public partial class PowerPointImportWindow : Window
                 IsChecked = value.Equals(current),
                 HorizontalContentAlignment = HorizontalAlignment.Stretch,
             };
-            AutomationProperties.SetName(tile, $"{name}: {title}");
+            AutomationProperties.SetName(tile, UiStrings.Format("Pattern_LabelValue", name, title));
             tile.Click += (_, _) =>
             {
                 foreach (var other in tiles)
