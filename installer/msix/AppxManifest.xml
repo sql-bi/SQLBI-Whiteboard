@@ -32,7 +32,6 @@
 
   <Resources>
     <Resource Language="en-us" />
-    <Resource Language="ru-ru" />
   </Resources>
 
   <Dependencies>

@@ -107,6 +107,14 @@ try {
     $manifest = $manifest.Replace('__PACKAGE_NAME__', $PackageName)
     $manifest = $manifest.Replace('__PUBLISHER__', $Publisher)
     $manifest = $manifest.Replace('__VERSION__', $identityVersion)
+    # One Resource per interface language, found the way the runtime finds them: a
+    # folder holding Whiteboard's own satellite. .NET's satellite folders do not count.
+    $languages = @(Get-ChildItem $staging -Directory |
+        Where-Object { Test-Path (Join-Path $_.FullName 'SQLBI.Whiteboard.Core.resources.dll') } |
+        ForEach-Object { $_.Name } | Sort-Object)
+    $resources = (@('<Resource Language="en-us" />') + ($languages | ForEach-Object { "<Resource Language=`"$_`" />" })) -join "`r`n    "
+    $manifest = $manifest.Replace('<Resource Language="en-us" />', $resources)
+    Write-Host "    Languages     : en-us $($languages -join ' ')"
     Set-Content -Path (Join-Path $staging 'AppxManifest.xml') -Value $manifest -Encoding utf8
 
     # The taskbar resolves the targetsize-*_altform-unplated icon variants through the

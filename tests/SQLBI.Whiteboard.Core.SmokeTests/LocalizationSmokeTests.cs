@@ -6,35 +6,69 @@ using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.SmokeTests;
 
+/// <summary>
+/// Checks every interface language against the English resources. A string that is
+/// not translated yet is reported, not failed: the interface shows it in English, and a
+/// change to the English text must not wait for every translation. What a translation
+/// can break is failed: a key English no longer has, an empty value, different format
+/// arguments, or changed file patterns.
+/// </summary>
 internal static class LocalizationSmokeTests
 {
     public static void Run()
     {
         var resources = new ResourceManager("SQLBI.Whiteboard.Core.Localization.Strings", typeof(UiStrings).Assembly);
         var english = ReadResourceSet(resources, CultureInfo.InvariantCulture);
-        var russian = ReadResourceSet(resources, CultureInfo.GetCultureInfo("ru"));
-
-        if (!english.Keys.ToHashSet(StringComparer.Ordinal).SetEquals(russian.Keys))
+        var languages = UiStrings.Languages.Where(language => language.Name != "en").ToArray();
+        if (languages.Length == 0)
         {
-            var missing = english.Keys.Except(russian.Keys, StringComparer.Ordinal);
-            var extra = russian.Keys.Except(english.Keys, StringComparer.Ordinal);
-            throw new InvalidOperationException($"Russian resource keys differ. Missing: {string.Join(", ", missing)}. Extra: {string.Join(", ", extra)}.");
+            throw new InvalidOperationException("The build recorded no interface language besides English.");
         }
 
-        foreach (var (key, value) in english)
+        var failures = new List<string>();
+        foreach (var language in languages)
         {
-            if (string.IsNullOrWhiteSpace(russian[key]) ||
-                !FormatArguments(value).SequenceEqual(FormatArguments(russian[key])))
+            var translated = ReadResourceSet(resources, language);
+            failures.AddRange(translated.Keys.Except(english.Keys, StringComparer.Ordinal)
+                .Select(key => $"{language.Name}: '{key}' is not an English resource."));
+
+            foreach (var (key, value) in translated.Where(item => english.ContainsKey(item.Key)))
             {
-                throw new InvalidOperationException($"Russian resource '{key}' has an empty value or mismatched format arguments.");
+                if (string.IsNullOrWhiteSpace(value))
+                {
+                    failures.Add($"{language.Name}: '{key}' is empty.");
+                }
+                else if (!FormatArguments(english[key]).SequenceEqual(FormatArguments(value)))
+                {
+                    failures.Add($"{language.Name}: '{key}' has different format arguments than English.");
+                }
+                else if (!SameFileFilter(english[key], value))
+                {
+                    failures.Add($"{language.Name}: file filter '{key}' changed its patterns or lost a description.");
+                }
             }
+
+            var missing = english.Keys.Where(key => !translated.ContainsKey(key)).Order(StringComparer.Ordinal).ToArray();
+            Console.WriteLine(missing.Length == 0
+                ? $"Localization: {language.Name} has all {english.Count} strings."
+                : $"Localization: {language.Name} shows {missing.Length} of {english.Count} strings in English: {string.Join(", ", missing.Take(10))}{(missing.Length > 10 ? ", ..." : "")}");
         }
 
-        AssertResource("About_Close", "ru-RU", "Закрыть");
+        if (failures.Count > 0)
+        {
+            throw new InvalidOperationException("Interface translations are broken:" + Environment.NewLine + string.Join(Environment.NewLine, failures));
+        }
+
+        // A language this build does not carry falls back to English. Greenlandic stands
+        // in for it because nobody plans to ship it.
         AssertResource("About_Close", "en-US", "Close");
-        AssertResource("About_Close", "de-DE", "Close");
-        CheckFileFilters(english, russian);
-        Console.WriteLine($"Localization smoke tests passed ({english.Count} resource pairs).");
+        AssertResource("About_Close", "kl-GL", "Close");
+        foreach (var language in languages.Where(language => ReadResourceSet(resources, language).ContainsKey("About_Close")))
+        {
+            AssertResource("About_Close", language.Name, ReadResourceSet(resources, language)["About_Close"]);
+        }
+
+        Console.WriteLine($"Localization smoke tests passed ({english.Count} strings, {languages.Length} languages besides English).");
     }
 
     private static Dictionary<string, string> ReadResourceSet(ResourceManager resources, CultureInfo culture) =>
@@ -62,20 +96,23 @@ internal static class LocalizationSmokeTests
         }
     }
 
-    private static void CheckFileFilters(Dictionary<string, string> english, Dictionary<string, string> russian)
+    /// <summary>
+    /// A file dialog filter alternates descriptions and patterns. A translation may
+    /// change the descriptions only.
+    /// </summary>
+    private static bool SameFileFilter(string english, string translated)
     {
-        foreach (var (key, value) in english.Where(item => item.Value.Contains("|*.", StringComparison.Ordinal)))
+        if (!english.Contains("|*.", StringComparison.Ordinal))
         {
-            var original = value.Split('|');
-            var translated = russian[key].Split('|');
-            if (translated.Length != original.Length || translated.Length % 2 != 0 ||
-                translated.Where((segment, index) => index % 2 == 0
-                    ? string.IsNullOrWhiteSpace(segment)
-                    : segment != original[index]).Any())
-            {
-                throw new InvalidOperationException($"Russian file filter '{key}' has changed file patterns or an empty description.");
-            }
+            return true;
         }
+
+        var original = english.Split('|');
+        var segments = translated.Split('|');
+        return segments.Length == original.Length && segments.Length % 2 == 0 &&
+            !segments.Where((segment, index) => index % 2 == 0
+                ? string.IsNullOrWhiteSpace(segment)
+                : segment != original[index]).Any();
     }
 
     private sealed class CapturedArgument(int index, List<(int Index, string? Format)> items) : IFormattable
