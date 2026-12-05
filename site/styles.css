@@ -795,6 +795,12 @@ footer a:hover { color: var(--ink); text-decoration: underline; }
 }
 .offer-close:hover { color: var(--ink); }
 
+/* Japanese has no spaces, and a heading broken between any two characters splits a
+   word; auto-phrase breaks between phrases where the browser can tell them apart.
+   Korean separates words with spaces and is set with keep-all. */
+:lang(ja) h1, :lang(ja) h2, :lang(ja) .doclink .title { word-break: auto-phrase; }
+:lang(ko) { word-break: keep-all; }
+
 /* One released version. Written into changelog.html at deploy time from CHANGELOG.md,
    so the markup here is only ever h2 / h3 / p / ul. */
 .release {
