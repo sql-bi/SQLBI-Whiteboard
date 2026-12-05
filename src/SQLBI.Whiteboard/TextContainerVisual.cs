@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Windows;
 using System.Windows.Media;
@@ -172,7 +171,7 @@ internal static class TextContainerVisual
 
         FormattedText title = new(
             cachedVisual.Title,
-            CultureInfo.CurrentUICulture,
+            App.DocumentTextCulture,
             FlowDirection.LeftToRight,
             TitleTypeface,
             Math.Max(1, TitleFontSize * scale),
@@ -236,7 +235,7 @@ internal static class TextContainerVisual
         double pixelsPerDip,
         ITextLanguageService language) => new(
             string.IsNullOrEmpty(text) ? " " : text,
-            CultureInfo.CurrentUICulture,
+            App.DocumentTextCulture,
             FlowDirection.LeftToRight,
             new Typeface(
                 new FontFamily(language.FontFamilyName),

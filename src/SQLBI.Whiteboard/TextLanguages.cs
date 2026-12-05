@@ -5,6 +5,7 @@ using SQLBI.Whiteboard.Dax;
 using SQLBI.Whiteboard.Highlighting;
 using SQLBI.Whiteboard.Kql;
 using SQLBI.Whiteboard.SqlServer;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -108,7 +109,7 @@ internal static class TextLanguageRegistry
     private sealed class PlainTextLanguageService : ITextLanguageService
     {
         public string Id => TextLanguageIds.Plain;
-        public string DisplayName => "Plain text";
+        public string DisplayName => UiStrings.Get("TextContainer_PlainText");
         public string FontFamilyName => "Segoe UI";
         public bool CanFormat => false;
         public bool CanDetect => true;
@@ -118,7 +119,7 @@ internal static class TextLanguageRegistry
         public Uri? FormattingRequestUri => null;
 
         public TextLanguageAnalysis Analyze(string source, string fallbackTitle) => new(
-            string.IsNullOrWhiteSpace(fallbackTitle) ? "Text" : fallbackTitle,
+            string.IsNullOrWhiteSpace(fallbackTitle) ? UiStrings.Get("Board_Text") : fallbackTitle,
             []);
 
         public bool TryFormat(string source, int columns, out string formatted)
@@ -135,7 +136,7 @@ internal static class TextLanguageRegistry
     private sealed class PromptTextLanguageService : ITextLanguageService
     {
         public string Id => TextLanguageIds.Prompt;
-        public string DisplayName => "Prompt";
+        public string DisplayName => UiStrings.Get("TextContainer_Prompt");
         public string FontFamilyName => "Segoe UI";
         public bool CanFormat => false;
         public bool CanDetect => false;
@@ -144,7 +145,7 @@ internal static class TextLanguageRegistry
         public bool UseBackgroundAnalysis => false;
         public Uri? FormattingRequestUri => null;
 
-        public TextLanguageAnalysis Analyze(string source, string fallbackTitle) => new("Prompt", []);
+        public TextLanguageAnalysis Analyze(string source, string fallbackTitle) => new(UiStrings.Get("TextContainer_Prompt"), []);
 
         public bool TryFormat(string source, int columns, out string formatted)
         {
@@ -207,8 +208,8 @@ internal static class TextLanguageRegistry
         {
             string? objectName = DaxLanguageEngine.DefinedObjectName(source);
             string title = string.IsNullOrWhiteSpace(objectName)
-                ? "DAX Code"
-                : $"DAX Code of {objectName}";
+                ? UiStrings.Get("TextContainer_DaxTitle")
+                : UiStrings.Format("TextContainer_DaxObjectTitle", objectName);
             StyledTextSpan[] spans = DaxLanguageEngine.Classify(source)
                 .Select(span => new StyledTextSpan(
                     span.Start,
@@ -307,8 +308,8 @@ internal static class TextLanguageRegistry
 
             SqlServerTextAnalysis analysis = SqlServerLanguageEngine.Analyze(source);
             string title = string.IsNullOrWhiteSpace(analysis.DefinedObjectName)
-                ? "SQL Code"
-                : $"SQL Code of {analysis.DefinedObjectName}";
+                ? UiStrings.Get("TextContainer_SqlTitle")
+                : UiStrings.Format("TextContainer_SqlObjectTitle", analysis.DefinedObjectName);
             StyledTextSpan[] spans = analysis.Spans
                 .Select(span => new StyledTextSpan(
                     span.Start,
@@ -418,8 +419,8 @@ internal static class TextLanguageRegistry
 
             KqlTextAnalysis analysis = KqlLanguageEngine.Analyze(source);
             string title = string.IsNullOrWhiteSpace(analysis.DefinedObjectName)
-                ? "KQL Code"
-                : $"KQL Code of {analysis.DefinedObjectName}";
+                ? UiStrings.Get("TextContainer_KqlTitle")
+                : UiStrings.Format("TextContainer_KqlObjectTitle", analysis.DefinedObjectName);
             StyledTextSpan[] spans = analysis.Spans
                 .Select(span => new StyledTextSpan(
                     span.Start,
@@ -501,7 +502,7 @@ internal static class TextLanguageRegistry
     {
         private readonly Uri? _formattingRequestUri =
             TextLanguageIds.FormattingRequestUrl(id) is { } url ? new Uri(url) : null;
-        private readonly string _title = $"{displayName} Code";
+        private readonly string _title = UiStrings.Format("TextContainer_CodeTitle", displayName);
         private readonly object _cacheLock = new();
         private string? _cachedSource;
         private TextLanguageAnalysis? _cachedAnalysis;

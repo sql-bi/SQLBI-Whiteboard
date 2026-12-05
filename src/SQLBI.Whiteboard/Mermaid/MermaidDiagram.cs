@@ -1,6 +1,7 @@
 using System.Windows.Media;
 using Markdig.Syntax;
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -24,10 +25,10 @@ internal static class MermaidSource
 
     public static string? Validate(string source)
     {
-        if (source.Length > MaximumCharacters) return "Whiteboard accepts up to 12,000 characters per diagram.";
+        if (source.Length > MaximumCharacters) return UiStrings.Get("Mermaid_DiagramTooLong");
         if (source.Contains("%%{", StringComparison.Ordinal) || source.TrimStart().StartsWith("---", StringComparison.Ordinal))
-            return "Diagram configuration directives are not supported.";
-        if (string.IsNullOrWhiteSpace(source)) return "Enter Mermaid diagram source inside this code block.";
+            return UiStrings.Get("Mermaid_DirectivesNotSupported");
+        if (string.IsNullOrWhiteSpace(source)) return UiStrings.Get("Mermaid_EmptyDiagramHint");
         // The bundled engine owns syntax detection, including aliases and beta types.
         return null;
     }

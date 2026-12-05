@@ -7,6 +7,7 @@ using System.Windows.Controls.Primitives;
 using System.Windows.Input;
 using System.Windows.Media;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Import;
 
@@ -64,23 +65,23 @@ public partial class PowerPointImportWindow : Window
     {
         // Each tile shows its description. A tooltip is not used, because pen and touch
         // input cannot hover.
-        AddTiles(PicturesChoices, "Pictures", _pictures, value => _pictures = value, OnPicturesChanged,
+        AddTiles(PicturesChoices, UiStrings.Get("PowerPointImport_PicturesGroupName"), _pictures, value => _pictures = value, OnPicturesChanged,
         [
-            (SlidePictures.Auto, TextTile("Auto", "SVG, or PNG for a slide whose fonts are missing")),
-            (SlidePictures.Svg, TextTile("SVG", "Sharp at any zoom, drawn from the deck's fonts")),
-            (SlidePictures.Png, TextTile("PNG", "Exactly as PowerPoint draws it, at a fixed size")),
+            (SlidePictures.Auto, TextTile(UiStrings.Get("PowerPointImport_Auto"), UiStrings.Get("PowerPointImport_AutoDescription"))),
+            (SlidePictures.Svg, TextTile("SVG", UiStrings.Get("PowerPointImport_SvgDescription"))),
+            (SlidePictures.Png, TextTile("PNG", UiStrings.Get("PowerPointImport_PngDescription"))),
         ]);
 
-        AddTiles(LayoutChoices, "Layout", _arrangement, value => _arrangement = value, onChanged: null,
+        AddTiles(LayoutChoices, UiStrings.Get("PowerPointImport_LayoutGroupName"), _arrangement, value => _arrangement = value, onChanged: null,
         [
-            (SlideArrangement.RowPerSection, DrawnTile(RowPerSectionSample(), "A row per section")),
-            (SlideArrangement.OneRow, DrawnTile(OneRowSample(), "One row")),
-            (SlideArrangement.OneColumn, DrawnTile(OneColumnSample(), "One column")),
+            (SlideArrangement.RowPerSection, DrawnTile(RowPerSectionSample(), UiStrings.Get("PowerPointImport_RowPerSection"))),
+            (SlideArrangement.OneRow, DrawnTile(OneRowSample(), UiStrings.Get("PowerPointImport_OneRow"))),
+            (SlideArrangement.OneColumn, DrawnTile(OneColumnSample(), UiStrings.Get("PowerPointImport_OneColumn"))),
         ]);
 
         foreach (var width in PowerPointImportSettings.PngWidthChoices)
         {
-            ResolutionCombo.Items.Add(new Choice($"{width} pixels wide", width));
+            ResolutionCombo.Items.Add(new Choice(UiStrings.Format("PowerPointImport_PixelWidth", width), width));
         }
 
         ResolutionCombo.SelectedItem = ResolutionCombo.Items.OfType<Choice>()
@@ -104,7 +105,7 @@ public partial class PowerPointImportWindow : Window
             {
                 OpeningProgress.Maximum = report.Total;
                 OpeningProgress.Value = report.Done;
-                DeckFacts.Text = $"{report.Step}: {report.Done * 100 / report.Total}%";
+                DeckFacts.Text = UiStrings.Format("Pattern_StepPercent", report.Step, report.Done * 100 / report.Total);
             }
             else
             {
@@ -120,9 +121,9 @@ public partial class PowerPointImportWindow : Window
         {
             Cursor = null;
             OpeningProgress.Visibility = Visibility.Collapsed;
-            DeckFacts.Text = "PowerPoint could not open it.";
-            Summary.Text = exception.Message;
-            CancelButton.Content = "Close";
+            DeckFacts.Text = UiStrings.Get("PowerPointImport_CouldNotOpen");
+            Summary.Text = exception.UserMessage();
+            CancelButton.Content = UiStrings.Get("PowerPointImport_Close");
             return;
         }
         finally
@@ -141,15 +142,18 @@ public partial class PowerPointImportWindow : Window
 
         var info = _deck.Info;
         var hidden = info.Slides.Count(slide => slide.Hidden);
-        var facts = new List<string> { Count(info.Slides.Count, "slide") };
+        var facts = new List<string>
+        {
+            UiStrings.FormatCount("Import_SlideCount", info.Slides.Count),
+        };
         if (hidden > 0)
         {
-            facts.Add($"{hidden} hidden");
+            facts.Add(UiStrings.Format("PowerPointImport_HiddenCount", hidden));
         }
 
         if (info.Sections.Count > 1)
         {
-            facts.Add(Count(info.Sections.Count, "section"));
+            facts.Add(UiStrings.FormatCount("Import_SectionCount", info.Sections.Count));
         }
 
         OpeningProgress.Visibility = Visibility.Collapsed;
@@ -158,7 +162,9 @@ public partial class PowerPointImportWindow : Window
         // The switch is always shown, so its position does not change between decks.
         // It is disabled when the deck has no hidden slides.
         HiddenSwitch.IsEnabled = hidden > 0;
-        HiddenHint.Text = hidden > 0 ? $"{Count(hidden, "slide")} in this deck" : "This deck has none";
+        HiddenHint.Text = hidden > 0
+            ? UiStrings.Format("Import_HiddenSlideHint", UiStrings.FormatCount("Import_SlideCount", hidden))
+            : UiStrings.Get("Import_NoHiddenSlides");
         Options.IsEnabled = true;
         ImportButton.IsEnabled = info.Slides.Count > 0;
         ImportButton.Focus();
@@ -213,7 +219,7 @@ public partial class PowerPointImportWindow : Window
         var slides = _deck.Info.Slides.Where(slide => _settings.IncludeHidden || !slide.Hidden).ToArray();
         if (slides.Length == 0)
         {
-            Summary.Text = "Every slide in this deck is hidden.";
+            Summary.Text = UiStrings.Get("PowerPointImport_AllSlidesHidden");
             return;
         }
 
@@ -227,7 +233,7 @@ public partial class PowerPointImportWindow : Window
             var progress = new Progress<int>(done =>
             {
                 Progress.Value = done;
-                Summary.Text = $"Slide {Math.Min(done + 1, slides.Length)} of {slides.Length}";
+                Summary.Text = UiStrings.Format("PowerPointImport_ProgressStatus", Math.Min(done + 1, slides.Length), slides.Length);
             });
             pictures = await _deck.ExportAsync(
                 slides,
@@ -247,7 +253,7 @@ public partial class PowerPointImportWindow : Window
         catch (Exception exception)
         {
             clipboard?.Restore();
-            Summary.Text = exception.Message;
+            Summary.Text = exception.UserMessage();
             SetBusy(false, 0);
             return;
         }
@@ -265,17 +271,17 @@ public partial class PowerPointImportWindow : Window
         var capture = pictures.Count(picture => picture.Fallback == SlideFallback.Capture);
         if (fonts > 0)
         {
-            notes.Add($"{Count(fonts, "slide")} {(fonts == 1 ? "uses" : "use")} a picture because {(fonts == 1 ? "its" : "their")} fonts are not on this PC.");
+            notes.Add(UiStrings.FormatCount("Import_MissingFonts", fonts));
         }
 
         if (capture > 0)
         {
-            notes.Add($"{Count(capture, "slide")} {(capture == 1 ? "uses" : "use")} a picture because PowerPoint did not provide {(capture == 1 ? "its" : "their")} SVG.");
+            notes.Add(UiStrings.FormatCount("Import_MissingVector", capture));
         }
 
         if (!restored)
         {
-            notes.Add("What was on the clipboard before could not be put back.");
+            notes.Add(UiStrings.Get("PowerPointImport_ClipboardNotRestored"));
         }
 
         if (notes.Count == 0)
@@ -289,7 +295,7 @@ public partial class PowerPointImportWindow : Window
         SetBusy(false, 0);
         Options.IsEnabled = false;
         Summary.Text = string.Join(Environment.NewLine, notes);
-        ImportButton.Content = "Done";
+        ImportButton.Content = UiStrings.Get("PowerPointImport_Done");
         CancelButton.Visibility = Visibility.Collapsed;
     }
 
@@ -356,7 +362,7 @@ public partial class PowerPointImportWindow : Window
         Progress.Value = 0;
         if (busy)
         {
-            Summary.Text = $"Slide 1 of {total}";
+            Summary.Text = UiStrings.Format("PowerPointImport_FirstSlideStatus", total);
         }
     }
 
@@ -382,7 +388,7 @@ public partial class PowerPointImportWindow : Window
                 IsChecked = value.Equals(current),
                 HorizontalContentAlignment = HorizontalAlignment.Stretch,
             };
-            AutomationProperties.SetName(tile, $"{name}: {title}");
+            AutomationProperties.SetName(tile, UiStrings.Format("Pattern_LabelValue", name, title));
             tile.Click += (_, _) =>
             {
                 foreach (var other in tiles)
@@ -470,7 +476,6 @@ public partial class PowerPointImportWindow : Window
         return PreferencesWindow.SampleFrame(scene);
     }
 
-    private static string Count(int count, string noun) => count == 1 ? $"1 {noun}" : $"{count} {noun}s";
 
     // Title and IsSeparator are what the settings combo's item template binds,
     // so a choice here is drawn like one in Preferences.

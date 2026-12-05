@@ -1,0 +1,1914 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>SQLBI Whiteboard 정보</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>버전 {0}을(를) 사용할 수 있습니다.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>버전 {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>영역 {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>개요</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>개요 렌더링 중</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>파일 쓰는 중</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>슬라이드</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0}pt</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, 가로</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>내보낼 수 없음</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>그린 순서</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>편집 가능</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>PDF로 내보내기</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>PowerPoint로 내보내기</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Letter, 가로</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>영역당 슬라이드 1개</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>페이지</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>PDF 문서|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>그림</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>PowerPoint 프레젠테이션|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>읽는 순서</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>슬라이드</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>표준(4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>제목 없는 보드</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>벡터</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>보드 전체를 슬라이드 1개에</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>와이드스크린(16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>{0} 서식</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>{0} 서식 지정은 아직 사용할 수 없습니다</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>GitHub에서 {0} 서식 지정 및 자동 감지에 투표하세요. 이슈의 첫 게시물에 엄지척 반응을 추가하면 이 언어의 우선순위를 정하는 데 도움이 됩니다.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>이미지</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>텍스트</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0}은(는) 이미 사용 중입니다. 다른 애플리케이션에서 해당 바로 가기 키를 해제하거나 기본 설정에서 다른 키를 선택하세요.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>선택한 창이 닫혔습니다. 다른 창을 선택하세요.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>{0}열</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>{0}에 가져올 항목이 없습니다.</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>{0}에 SQLBI Whiteboard가 예기치 않게 종료되면서 남은 저장되지 않은 변경 내용({1})이 있습니다.&#10;&#10;저장된 파일 대신 이 변경 내용을 여시겠습니까? '아니요'를 선택하면 저장된 파일이 열리고 변경 내용은 삭제됩니다.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>{0}은(는) 너무 커서 텍스트로 가져올 수 없습니다.</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>블록 화살표</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>캘리그래피</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>LiveView를 추가할 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>선택 영역을 복사할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>LiveView 연결을 끊을 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>파일을 놓을 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>선택 영역을 복제할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>LiveView를 고정할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>LiveView 창으로 이동할 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>가져올 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>이미지를 가져올 수 없음</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Microsoft Whiteboard를 가져올 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>화이트보드를 가져올 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>열 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>보드를 열 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>클립보드 내용을 붙여 넣을 수 없음</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>내보내기를 준비할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>LiveView를 다시 연결할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>LiveView 바로 가기 키를 등록할 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>이전 세션을 복원할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>LiveView를 다시 시작할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>LiveView로 돌아갈 수 없음</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>보드를 저장할 수 없음</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>LiveView 원본을 선택할 수 없음</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>새 화이트보드를 만드시겠습니까? 저장되지 않은 변경 내용은 모두 손실됩니다.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>사용자 지정</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>빈 캔버스에서 끌어 올가미 그리기</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>빈 캔버스에서 끌어 사각형 그리기</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>내보내기</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>원본 창으로 이동합니다. {0}을(를) 누르면 원본 창과 Whiteboard 사이를 전환합니다.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Microsoft Whiteboard 가져오기</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>PowerPoint 가져오기</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>가져올 수 있는 파일|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|PowerPoint 프레젠테이션|*.pptx|Microsoft Whiteboard 내보내기 파일|*.zip|Whiteboard 가져오기 파일|*.wimport|이미지|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>올가미</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>올가미. 길게 누르거나 다시 탭하면 사각형</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>LiveView 캡처 실패</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>LiveView 대상</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>이 보드를 여시겠습니까? 저장되지 않은 변경 내용은 모두 손실됩니다.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>이 프레젠테이션을 새 보드로 여시겠습니까? 저장되지 않은 변경 내용은 모두 손실됩니다.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>이 가져오기 파일을 여시겠습니까? 저장되지 않은 변경 내용은 모두 손실됩니다.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>이 Microsoft Whiteboard 내보내기 파일을 새 보드로 여시겠습니까? 저장되지 않은 변경 내용은 모두 손실됩니다.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>펜</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>모서리가 둥근 사각형</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>보드 저장</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>다른 이름으로 보드 저장</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>선택. 길게 누르거나 다시 탭하면 올가미</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>크기 {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>슬라이드 {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>보드가 열려 있는 동안 SQLBI Whiteboard가 예기치 않게 종료되었습니다.&#10;&#10;복구하시겠습니까? '아니요'를 선택하면 삭제됩니다.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>보드 {0}개가 열려 있는 상태에서 SQLBI Whiteboard가 예기치 않게 종료되었습니다. 가장 최근 보드는 지금 복구할 수 있으며, 나머지는 다음에 시작할 때 복구할 수 있습니다.&#10;&#10;복구하시겠습니까? '아니요'를 선택하면 삭제됩니다.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>강의</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>원본 창을 하나로 특정할 수 없습니다. LiveView 캡처는 계속 사용할 수 있습니다.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>원본 창을 활성화할 수 없습니다. 창이 닫혔을 수 있습니다. LiveView를 다시 연결하여 창을 다시 선택하세요.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>보드에 내보낼 내용이 없습니다.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>다음 개체는 SQLBI Whiteboard에 대응하는 항목이 없어 가져오지 않았습니다.&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Whiteboard 문서|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Whiteboard 문서|*.wboard|Whiteboard 가져오기 파일|*.wimport|PowerPoint 프레젠테이션|*.pptx|Microsoft Whiteboard 내보내기 파일|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>이 컴퓨터에서는 Windows Graphics Capture가 지원되지 않습니다.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>로컬 다이어그램 렌더러를 사용할 수 없습니다. WebView2 Runtime을 확인하고 Whiteboard를 다시 시작하세요.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard는 Markdown 컨테이너 하나에 다이어그램을 최대 16개까지 그립니다.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[이미지: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Mermaid 다이어그램 렌더링 중…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>다이어그램 구성 지시문은 지원되지 않습니다.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>이 코드 블록 안에 Mermaid 다이어그램 소스를 입력하세요.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard는 다이어그램당 최대 12,000자까지 허용합니다.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>다이어그램 렌더링이 취소되었습니다.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid에서 이 다이어그램을 렌더링할 수 없습니다. 구문을 확인하세요.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>다이어그램 렌더러가 닫혔습니다.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>로컬 다이어그램 파일이 없거나 읽을 수 없습니다. Whiteboard를 다시 빌드하거나 다시 설치하세요.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>로컬 다이어그램 렌더러가 중지되었습니다. 다시 시도하려면 Whiteboard를 다시 시작하세요.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>대기 중인 다이어그램이 너무 많습니다. 다시 시도하려면 Whiteboard를 다시 시작하세요.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0}은(는) Microsoft Whiteboard 내보내기 파일이 아닙니다.</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>사용자 지정 개체&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>그룹 항목</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Loop 구성 요소</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Loop 구성 요소]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>템플릿 항목</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>작업 항목</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>마우스 그리기가 켜져 있으므로 왼쪽 단추는 도구 모음에서 선택한 도구를 사용합니다. 컨테이너를 이동하거나 크기를 조정하려면 Ctrl 키를 누른 채 끌고, 컨테이너를 캔버스에 맞추려면 Ctrl 키를 누른 채 두 번 클릭합니다. 화면을 이동하려면 오른쪽 또는 가운데 단추로 끌거나, Space 키를 누른 채 끌거나, H 키를 눌러 화면 이동 도구를 사용합니다.</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>마우스 그리기가 꺼져 있으므로 마우스로 화면 이동, 확대/축소, 컨테이너 이동은 할 수 있지만 그리기는 할 수 없습니다. 화면을 이동하려면 오른쪽 또는 가운데 단추로 끌거나, Space 키를 누른 채 끌거나, H 키를 눌러 화면 이동 도구를 사용합니다. 그리기는 도움말 &gt; 기본 설정 &gt; 입력에서 켤 수 있습니다.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0}/{1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>보드</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>PowerPoint에 연결 중</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>PowerPoint 프레젠테이션을 가져오려면 이 PC에 Microsoft 365의 PowerPoint가 있어야 합니다.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>프레젠테이션 여는 중</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>슬라이드 읽는 중</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>PowerPoint 시작 중</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>숨김 {0}개</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>너비 {0}픽셀</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>구역당 한 행</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>자동</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>완료</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>이 프레젠테이션의 모든 슬라이드가 숨겨져 있습니다.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>PowerPoint에서 그리는 그대로, 고정 크기로</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>한 열</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>한 행</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>그림</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint에서 열 수 없습니다.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>어떤 배율에서도 선명하며, 프레젠테이션의 글꼴로 그림</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>슬라이드 {0}/{1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>슬라이드 1/{0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG, 글꼴이 없는 슬라이드는 PNG</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>이전 클립보드 내용을 복원할 수 없습니다.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>{0} 채우기</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>가</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>화살표</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>가</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>굵게</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>앞으로 가져오기</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>맨 앞으로 가져오기</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>곡선 화살표</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>복제</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>고정</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>글꼴</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>가</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>기울임꼴</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>각 끝을 놓은 위치에 유지</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>선</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>더 보기</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>각 끝을 상대편을 향한 면으로 이동</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>채우기 없음</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>뒤로 보내기</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>맨 뒤로 보내기</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>시계 반대 방향으로 45° 회전</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>시계 방향으로 45° 회전</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>도형에 텍스트 입력</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>가</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>밑줄</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>고정</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>선택한 LiveView 고정</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>프레임과 제목 숨기기</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>보드 뒤의 눈금 숨기기</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>이 도구를 이동할 수 있는 팔레트에 두기</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>디자인 도구를 치우고 {0} 모드로 돌아가기</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>이 도구를 이 행으로 되돌리기</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>다시 시작</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>선택한 LiveView 다시 시작</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>보드 뒤에 흐린 눈금 표시</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>프레임과 제목 표시</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>디자인 도구 켜기</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. 슬라이드 {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>SVG에 그릴 내용이 없습니다.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>{0} 코드</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>DAX 코드</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>{0}의 DAX 코드</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>KQL 코드</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>{0}의 KQL 코드</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>일반 텍스트</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>프롬프트</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>SQL 코드</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>{0}의 SQL 코드</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>{0}에 저장되지 않은 변경 내용이 있습니다</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>보드로 돌아가 계속 작업합니다.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>보드로 돌아갑니다. LiveView 피드 연결을 유지하는 유일한 선택입니다.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>변경 내용을 {0}에 저장합니다.</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>{0}에서는 텍스트가 요청한 크기보다 작아 나눌 수 있는 부분이 없습니다.</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, 외 {0}개</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>영역당 페이지 1개</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>개요 페이지 먼저</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>개요 슬라이드 먼저</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0}페이지</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>페이지 {0}/{1} 렌더링 중</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>슬라이드 {0}/{1} 렌더링 중</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>영역 {0}({1}%)</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>슬라이드 {0}개</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>페이지의 최소 텍스트 크기</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>슬라이드의 최소 텍스트 크기</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, 첫 번째는 개요</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>보드 전체를 페이지 1개에</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>이 프레젠테이션에 {0}</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>슬라이드 {0}개는 글꼴이 이 PC에 없어 그림을 사용합니다.</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>슬라이드 {0}개는 PowerPoint에서 SVG를 제공하지 않아 그림을 사용합니다.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>이 프레젠테이션에는 없음</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>구역 {0}개</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>슬라이드 {0}개</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>자홍</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>민트</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>거의 검정</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>주황</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>분홍</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>하늘색</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>청록</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>주홍</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>노랑</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Mermaid 다이어그램에는 Microsoft Edge WebView2 Runtime이 필요하지만 이 PC에 설치되어 있지 않습니다. 설치한 후 Whiteboard를 다시 시작하세요. whiteboard.sqlbi.com의 FAQ에 다운로드 링크가 있습니다.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>앱</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>메모</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>링크</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>목록</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>앱 호스트</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>사용자 지정 요소</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>프레임</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>그룹 개체</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>호스팅된 개체</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Loop 개체</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>반응</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>표</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>레거시 템플릿</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>작업 항목</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>{0} 텍스트</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>도구 유지</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>선택으로 돌아가기</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>도구 유지를 선택하면 도형, 연결선 또는 텍스트 도구가 계속 활성화되어 다음에 끌 때 같은 개체를 하나 더 그립니다. 선택으로 돌아가기를 선택하면 개체를 하나 그리자마자 그 개체가 선택된 상태로 선택 도구로 돌아가므로, 다음에 끌면 새 개체를 그리지 않고 그 개체를 이동합니다.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>삽입&#10;도형&#10;연결선&#10;텍스트&#10;도구&#10;스티커 메모&#10;선택&#10;이후&#10;insert&#10;shape&#10;connector&#10;text&#10;tool&#10;sticky&#10;select&#10;after</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>다음에 끌 때 삽입 도구를 유지할지 여부</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>개체 삽입 후</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>완전히 안쪽에 있는 개체만</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>일부라도 안쪽에 있는 개체</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>일부라도 안쪽에 있는 개체를 선택하면 영역에 닿는 모든 것이 선택되므로 빠르게 쓸어서 다이어그램 전체를 선택할 수 있습니다. 완전히 안쪽에 있는 개체만을 선택하면 획이나 개체 전체가 영역 안에 있을 때만 선택되므로 여러 개체 중 하나만 골라낼 수 있습니다.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>선택&#10;영역&#10;고무줄&#10;올가미&#10;윤곽 선택&#10;안쪽&#10;일부&#10;완전히&#10;select&#10;selection&#10;area&#10;rubber&#10;band&#10;lasso&#10;marquee&#10;inside&#10;partly&#10;fully</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>개체가 영역 안에 완전히 들어가야 하는지 여부</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>영역 선택 방식</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>보드</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>입력</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>레이저 포인터</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>모드</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>시작</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>도구 모음</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>하루에 한 번 GitHub에 더 새로운 릴리스 빌드가 있는지 확인합니다. 컴퓨터 식별자는 보내지 않습니다. Microsoft Store에서 설치한 경우 Store에서 업데이트하므로 이 요청을 보내지 않습니다.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>업데이트&#10;버전&#10;깃허브&#10;다운로드&#10;릴리스&#10;새 버전&#10;update&#10;version&#10;github&#10;download&#10;release</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>하루에 한 번 GitHub에 새 빌드가 있는지 확인</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>새 버전 확인</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>깊이&#10;앞으로&#10;뒤로&#10;복제&#10;순서&#10;Z 순서&#10;정렬&#10;사용자 지정&#10;depth&#10;forward&#10;backward&#10;duplicate&#10;order&#10;z-order&#10;custom</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>앞으로 가져오기, 뒤로 보내기, 복제</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>순서 및 복제</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>삽입&#10;도형&#10;연결선&#10;텍스트&#10;팔레트&#10;회전&#10;핸들&#10;사용자 지정&#10;insert&#10;shape&#10;connector&#10;text&#10;palette&#10;rotation&#10;handle&#10;custom</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>삽입 탭과 팔레트, 도형, 연결선, 텍스트 도구</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>디자인 도구</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Whiteboard에서 펜, 터치, 마우스, 키보드 입력이 20초 동안 없으면 포커스를 가져오지 않고 모니터를 채웁니다. 다른 앱을 사용해도 카운트다운은 다시 시작되지 않습니다. F11 키와 Esc 키를 누르면 평소처럼 전체 화면이 해제되고 20초가 다시 시작됩니다.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>전체 화면&#10;전체화면&#10;자동&#10;유휴&#10;비활성&#10;20초&#10;백그라운드&#10;포커스&#10;f11&#10;fullscreen&#10;full screen&#10;automatic&#10;idle&#10;inactivity&#10;20 seconds&#10;background&#10;focus</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>입력이 20초 동안 없으면 모니터 채우기</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>유휴 상태일 때 전체 화면으로 전환</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>무시</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>반복</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>한 번</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>무시를 선택하면 영역으로 만든 선택이 그대로 유지됩니다. 한 번을 선택하면 선택 항목에 닿는 개체를 한 번 더 추가하므로 그림 옆의 레이블도 포함됩니다. 반복을 선택하면 더 추가할 개체가 없을 때까지 반복하므로 획 하나로 연결된 다이어그램 전체를 선택할 수 있습니다.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>선택&#10;확장&#10;닿는&#10;접촉&#10;늘리기&#10;반복&#10;재귀&#10;연결&#10;인접&#10;select&#10;selection&#10;extend&#10;touching&#10;grow&#10;recursive&#10;connected&#10;neighbour&#10;neighbor</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>선택이 닿아 있는 개체까지 확장되는지 여부</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>닿아 있는 개체로 확장</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>선택&#10;획&#10;올가미&#10;영역&#10;확장&#10;닿는&#10;사용자 지정&#10;selection&#10;stroke&#10;lasso&#10;area&#10;extend&#10;touching&#10;custom</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>탭으로 획 선택, 올가미, 선택 설정 두 가지</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>확장 선택</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>펜이 감지되지 않을 때</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>끔을 선택하면 한 손가락은 보드 화면 이동에 사용됩니다. 켬을 선택하면 한 손가락으로 현재 도구를 사용해 그리고 도구 모음에 지우개와 화면 이동이 표시됩니다. 펜이 감지되지 않을 때를 선택하면 Windows에서 펜이 없다고 보고하는 컴퓨터에서만 그립니다.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>손가락&#10;터치&#10;펜&#10;그리기&#10;태블릿&#10;스타일러스&#10;디지타이저&#10;finger&#10;touch&#10;pen&#10;draw&#10;tablet&#10;stylus&#10;digitizer</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>한 손가락으로 그릴지 화면을 이동할지 여부</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>손가락 그리기</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>점</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>선</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>선 또는 점을 선택하면 화면의 모든 항목 아래에 흐린 눈금을 그립니다. 내보내기, 미리 보기, 파일 탐색기 미리 보기 이미지에는 그리지 않습니다.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>눈금&#10;격자&#10;그리드&#10;선&#10;점&#10;배경&#10;보드&#10;확대/축소&#10;모눈종이&#10;방안지&#10;grid&#10;lines&#10;dots&#10;background&#10;board&#10;zoom&#10;graph paper&#10;squared</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>보드 뒤의 흐린 선 또는 점 눈금</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>배경 눈금</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>100% 확대/축소 기준 픽셀입니다. 다음 .wimport 파일부터 적용되며 기존 컨테이너는 다시 배치하지 않습니다. 기본값은 32px입니다.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>가져오기&#10;wimport&#10;가로&#10;간격&#10;여백&#10;픽셀&#10;레이아웃&#10;import&#10;horizontal&#10;spacing&#10;gap&#10;pixels&#10;layout</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>한 행에서 가져온 컨테이너 사이의 간격</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>가로 간격</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>100% 확대/축소 기준 픽셀이며, 이전 행에서 가장 높은 항목의 아래쪽부터 잽니다. 다음 .wimport 파일의 명시적 줄 바꿈과 자동 줄 바꿈에 적용됩니다. 기본값은 32px입니다.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>가져오기&#10;wimport&#10;세로&#10;간격&#10;여백&#10;픽셀&#10;행&#10;줄&#10;레이아웃&#10;import&#10;vertical&#10;spacing&#10;gap&#10;pixels&#10;row&#10;line&#10;layout</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>가져온 행 사이의 간격</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>세로 간격</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>끄면 도형, 연결선, 텍스트는 탭 표시줄의 삽입 탭에서 가져오고, 선택 단추를 길게 누르면 빈 캔버스에서 끌 때 그리는 항목이 바뀝니다. 켜면 부동 도구 모음의 선택 옆에 삽입 단추가 추가되어 플라이아웃에서 같은 항목을 제공하고, 선택에 사각형과 올가미를 제공하는 갈매기형 단추가 추가됩니다.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>삽입&#10;도형&#10;도구 모음&#10;올가미&#10;선택&#10;갈매기형&#10;플라이아웃&#10;단추&#10;버튼&#10;insert&#10;shape&#10;toolbar&#10;lasso&#10;select&#10;chevron&#10;flyout&#10;button</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>더 넓은 도구 모음의 삽입 단추와 올가미 갈매기형 단추</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>도구 모음의 삽입 및 올가미</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>켜면 그리는 동안 손이 닿는 곳에 도형 9개, 연결선 3개, 텍스트를 담은 패널이 표시됩니다. 왼쪽 가장자리의 손잡이를 마우스, 펜 또는 손가락으로 끌어 창의 아무 곳으로나 옮길 수 있습니다.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>삽입&#10;팔레트&#10;도형&#10;연결선&#10;텍스트&#10;고정&#10;부동&#10;이동&#10;끌기&#10;insert&#10;palette&#10;shape&#10;connector&#10;text&#10;pin&#10;float&#10;move&#10;drag</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>도형, 연결선, 텍스트가 있는 이동 가능한 팔레트</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>삽입 팔레트</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>레이저&#10;페이드&#10;사라짐&#10;감쇠&#10;잔상&#10;자취&#10;laser&#10;fade&#10;decay&#10;trail</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>유지 시간이 끝난 후 자취가 사라지는 데 걸리는 시간</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>사라지는 시간</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>초</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>획마다 따로</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>획 간 공유</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>새 획이 이전 자취를 유지할지, 자체 타이머를 시작할지 정합니다.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>레이저&#10;유지&#10;공유&#10;획&#10;laser&#10;hold&#10;shared&#10;stroke</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>새 획이 이전 자취를 유지할지 여부</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>유지</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>레이저&#10;감쇠&#10;유지&#10;자취&#10;잔상&#10;시간&#10;laser&#10;decay&#10;hold&#10;trail&#10;duration</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>펜을 뗀 후 레이저가 완전히 보이는 시간</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>자취 지속 시간</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>초</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>굵게</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>가늘게</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>펜은 빠르게 탭하면 압력을 거의 보고하지 않습니다. 각 옵션은 그런 탭을 힘 있게 그은 획 위에 보여 줍니다. 옵션마다 가벼운 탭을 가늘게 하는 정도가 다르며, 힘 있게 그은 획은 바뀌지 않습니다.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>레이저&#10;굵기&#10;두께&#10;너비&#10;압력&#10;자취&#10;laser&#10;weight&#10;thickness&#10;width&#10;pressure&#10;trail</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>가벼운 터치를 얼마나 가늘게 할지</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>자취 굵기</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>Whiteboard에서는 선택한 LiveView 또는 마지막으로 방문한 LiveView의 원본 창으로 이동합니다. 다른 애플리케이션이나 가상 데스크톱에서는 Whiteboard로 돌아가 해당 LiveView를 다시 시작합니다. LiveView가 창을 표시하는 동안에는 같은 키를 사용하는 다른 애플리케이션이 이 키를 받지 못합니다.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;라이브 뷰&#10;바로 가기&#10;단축키&#10;키보드&#10;키&#10;전환&#10;원본&#10;창&#10;돌아가기&#10;가상 데스크톱&#10;ctrl&#10;alt&#10;live view&#10;shortcut&#10;hotkey&#10;keyboard&#10;keys&#10;switch&#10;source&#10;window&#10;return&#10;virtual desktop</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Whiteboard와 LiveView 창 간 전환</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>원본 창 바로 가기 키</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>사용자 지정</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>디자인</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>강의</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>디자인은 모든 도구를 제공합니다. 강의는 주석 도구와 올가미만 남기고 나머지를 숨깁니다. 사용자 지정은 아래 그룹을 사용합니다.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>모드&#10;강의&#10;교육&#10;디자인&#10;사용자 지정&#10;간단&#10;숨기기&#10;도구&#10;삽입&#10;mode&#10;teaching&#10;design&#10;custom&#10;simple&#10;hide&#10;tools&#10;insert</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>보드에서 제공할 디자인 컨트롤</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>모드</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>펜이나 터치스크린이 없을 때</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>끔을 선택하면 왼쪽 단추로 컨테이너를 이동하고 크기를 조정합니다. 켬을 선택하면 왼쪽 단추로 현재 도구를 사용해 그리고 도구 모음에 지우개와 화면 이동이 표시되며, 이때 컨테이너는 Ctrl 키와 왼쪽 단추로 이동합니다. 펜이나 터치스크린이 없을 때를 선택하면 Windows에서 둘 다 없다고 보고하는 컴퓨터에서만 그립니다.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>마우스&#10;그리기&#10;포인터&#10;펜 없음&#10;디지타이저&#10;왼쪽 단추&#10;왼쪽 버튼&#10;ctrl&#10;mouse&#10;draw&#10;drawing&#10;pointer&#10;no pen&#10;digitizer&#10;left button</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>마우스 왼쪽 단추의 동작</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>마우스 그리기</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>다른 애플리케이션이 포그라운드에 있는 동안 캡처를 중지하고 마지막 프레임을 계속 표시합니다. 수동으로 일시 중지한 LiveView는 일시 중지 상태로 유지됩니다. Whiteboard 대화 상자는 애플리케이션 전환으로 간주하지 않습니다.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;라이브 뷰&#10;캡처&#10;일시 중지&#10;다시 시작&#10;포커스&#10;백그라운드&#10;GPU&#10;live view&#10;capture&#10;pause&#10;resume&#10;focus&#10;background</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>돌아오면 이전에 활성 상태였던 LiveView 다시 시작</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Whiteboard가 포커스를 잃으면 일시 중지</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>레이저</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>직선</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>레이저를 사용하려면 측면 단추를 길게 누르고, 직선을 그리려면 획을 시작하기 전에 길게 누릅니다. 단추를 놓으면 동작이 끝나며, 획을 그리는 도중에 누르면 직선이 시작되지 않습니다. 펜 반대쪽 끝과 위쪽 단추는 항상 지웁니다.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>펜&#10;측면 단추&#10;배럴&#10;단추&#10;버튼&#10;레이저&#10;직선&#10;선&#10;shift&#10;스타일러스&#10;지우개&#10;와콤&#10;wacom&#10;cintiq&#10;pen&#10;barrel&#10;button&#10;laser&#10;straight&#10;line&#10;stylus&#10;eraser</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>측면 단추를 길게 누를 때의 동작</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>펜 단추</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>검색 지우기</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>일치하는 설정이 없습니다.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0}(연결되지 않음)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>{0} 자세히</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>아래로 이동</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>위로 이동</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>주 모니터</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>설정 검색</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>기본 설정</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq(있는 경우)</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>속성&#10;표시줄&#10;색&#10;색상&#10;두께&#10;채우기&#10;글꼴&#10;메뉴&#10;사용자 지정&#10;property&#10;bar&#10;color&#10;thickness&#10;fill&#10;font&#10;menu&#10;custom</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>선택 영역 위의 표시줄: 색, 두께, 채우기, 글꼴</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>속성 표시줄</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>애플리케이션을 마지막으로 닫을 때 열려 있던 보드를 마지막 확대/축소 배율과 위치 그대로 다시 엽니다. 끄면 시작할 때마다 빈 보드가 열립니다. LiveView 컨테이너는 마지막 프레임으로 돌아오며 다시 연결해야 합니다.</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>세션&#10;복원&#10;다시 열기&#10;자동 저장&#10;복구&#10;충돌&#10;시작&#10;마지막&#10;session&#10;restore&#10;reopen&#10;autosave&#10;recover&#10;crash&#10;startup&#10;last</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>마지막으로 닫을 때 열려 있던 내용으로 돌아가기</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>마지막 보드 다시 열기</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>끄면 펜 반대쪽 끝으로 이미 지울 수 있으므로 손가락 그리기나 마우스 그리기가 켜져 있을 때만 도구 모음에 지우개가 표시됩니다. 켜면 펜을 사용할 때도 지우개가 표시되며, 반대쪽 끝이 없는 펜으로 지우개를 사용하는 유일한 방법입니다. 간단한 레이아웃에서는 도구 행에 들어가고, 이중 팔레트에서는 팔레트 아래에 놓입니다. 화면 이동은 영향을 받지 않으며 다른 설정에 의해 표시될 때만 도구 모음에 남습니다.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>지우개&#10;도구 모음&#10;단추&#10;버튼&#10;펜&#10;지우기&#10;지우개 없음&#10;eraser&#10;toolbar&#10;button&#10;pen&#10;rubber&#10;erase&#10;no eraser</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>지우개가 없는 펜을 위해 도구 모음에 유지</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>항상 지우개 표시</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>붙여넣기는 위에서 아래로 형식을 시도하여 텍스트를 받아들이는 첫 번째 형식을 사용합니다. 일반 텍스트는 모든 텍스트를 받아들이므로 마지막에 있어 코드와 Markdown이 먼저 인식됩니다. 항상 일반 텍스트로 붙여 넣으려면 맨 위로 옮기세요. 인식되는 파일 확장명(.dax, .sql, .kql, .txt)은 해당 언어를 유지합니다. 컨테이너에서 직접 선택한 언어는 이 목록에 없습니다.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>코드 조각&#10;스니펫&#10;언어&#10;dax&#10;sql&#10;kql&#10;붙여넣기&#10;형식&#10;텍스트&#10;순서&#10;snippet&#10;language&#10;paste&#10;format&#10;text&#10;order</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>붙여 넣은 텍스트에 먼저 시도할 형식</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>코드 조각 형식 순서</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>다음에 애플리케이션을 시작할 때 현재 모니터를 채우고 제목과 탭을 숨깁니다. 이번 세션에서는 F11 키로 계속 전환할 수 있습니다. Ctrl+F11 키를 누르면 모니터를 채우지 않고 창 요소를 숨깁니다.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>전체 화면&#10;전체화면&#10;f11&#10;최대화&#10;fullscreen&#10;full screen&#10;maximize</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>시작할 때 모니터를 채우고 창 요소 숨기기</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>전체 화면으로 시작</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>모니터&#10;디스플레이&#10;화면&#10;와콤&#10;cintiq&#10;wacom&#10;monitor&#10;display&#10;screen</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>시작할 때 창을 표시할 디스플레이</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>열 위치</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>마우스 그리기가 꺼져 있을 때 마우스로 도구 모음에서 도구를 선택하면 마우스 그리기를 켜도록 제안합니다. 세션당 한 번 묻고, 다시 묻지 않도록 거절한 후에는 묻지 않습니다.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>마우스&#10;제안&#10;프롬프트&#10;대화 상자&#10;도구 모음&#10;추천&#10;묻기&#10;mouse&#10;offer&#10;prompt&#10;dialog&#10;toolbar&#10;suggest&#10;ask</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>마우스 그리기가 꺼져 있으면 세션당 한 번 묻기</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>마우스로 도구를 선택하면 마우스 그리기 제안</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>펜 단추의 갈매기형 단추</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>이중 팔레트</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>크기 칩 옆의 아이콘</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>이중 팔레트는 두 도구의 색과 크기를 모두 표시합니다. 다른 레이아웃은 간단한 표시줄과 단일 도구 패널을 사용합니다.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>도구 모음&#10;레이아웃&#10;캘리그래피&#10;팔레트&#10;갈매기형&#10;toolbar&#10;layout&#10;calligraphy&#10;palette&#10;chevron</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>색과 크기를 배열하는 방식</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>가운데 아래</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>왼쪽 아래</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>오른쪽 아래</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>왼쪽 위</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>오른쪽 위</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>오른쪽 위를 선택하면 녹화 중에 일반적인 발표자 PIP(화면 속 화면) 아래에 도구 모음이 놓입니다.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>도구 모음&#10;위치&#10;배치&#10;pip&#10;화면 속 화면&#10;toolbar&#10;position&#10;placement</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>도구 모음을 놓을 모서리</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>자동(시스템 언어)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>언어&#10;로캘&#10;러시아어&#10;영어&#10;한국어&#10;다시 시작&#10;번역&#10;language&#10;locale&#10;russian&#10;english&#10;restart&#10;translation</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>새 언어는 Whiteboard를 다시 시작한 후 적용됩니다</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>인터페이스 언어</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Windows에서 펜 태블릿과 터치스크린이 모두 없다고 보고하면 시작할 때 알리고, 펜 대신 마우스 그리기로 할 수 있는 작업을 알려 줍니다. 펜이나 터치스크린이 있는 컴퓨터에서 알림이 표시되면 이 설정을 끄세요.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>펜&#10;터치&#10;터치스크린&#10;디지타이저&#10;태블릿&#10;마우스&#10;경고&#10;알림&#10;시작&#10;pen&#10;touch&#10;touchscreen&#10;digitizer&#10;tablet&#10;mouse&#10;warning&#10;notice&#10;startup</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Windows에서 디지타이저가 없다고 보고하면 시작할 때 알림</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>그릴 수 있는 장치가 없으면 경고</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>다이아몬드</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>타원</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>평행 사변형</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>오각형</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>사각형</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>알약형</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>삼각형</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>텍스트가 이 크기로 읽힐 때까지 영역을 나눕니다. 나눌 수 없는 영역은 축소하고 표시합니다.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>텍스트가 이 크기가 될 때까지 나눕니다. 안 되면 축소하고 표시합니다.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>편집 가능: 이미지와 텍스트는 개체로, 잉크는 맨 위에.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>100% 배율에서 이 너비의 빈 공간이 영역을 나눕니다.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>100% 배율의 화면 픽셀 기준으로 이 너비의 빈 공간이 두 영역을 구분합니다.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>내보내기</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>내보내기…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>바닥글: 보드 이름, 날짜, 페이지</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>형식</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>영역 간 간격</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>순서</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>개요 슬라이드 먼저</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>페이지 내용</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>페이지 크기</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>그림은 정확하게 재현합니다. 편집 가능은 이미지와 텍스트 컨테이너를 슬라이드에 개체로 넣고, 잉크는 그 위에 그림 하나로 넣습니다.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>그림은 정확하게 재현합니다. 벡터는 잉크를 경로로, 텍스트를 선택 가능한 텍스트로 그려 어떤 배율에서도 선명합니다.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>미리 보기 준비 중</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>슬라이드 내용</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>슬라이드 크기</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>슬라이드</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>슬라이드의 최소 텍스트 크기</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>슬라이드 노트에 텍스트 컨테이너 포함</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>벡터: 잉크는 경로로, 텍스트는 선택 가능, 어떤 배율에서도 선명.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>GitHub에서 투표</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Windows에서 브라우저를 열 수 없습니다. 대신 다음 주소를 복사하세요.</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>프레임 제목</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>슬라이드 제목으로, 탭과 내보낸 슬라이드에 표시됩니다.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>보드 캔버스</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>캘리그래피</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>끌어서 팔레트 이동</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>지우개</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>LiveView 고정</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>LiveView 원본 창으로 이동</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>원본 창으로 이동</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>형광펜</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>삽입</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>도형 삽입</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>레이저 포인터</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>화면 이동</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>화면 이동(H). 어떤 도구에서든 Space 키를 누르고 있거나 오른쪽 또는 가운데 단추로 끌어서 화면 이동</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>펜</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>이 도구를 삽입 행으로 되돌리기</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>사각형 또는 올가미</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>LiveView 다시 시작</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>선택</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>선택. 길게 누르거나 다시 탭하면 올가미</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>코드 조각 유형</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>경로 복사</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>일부 파일을 가져올 수 없음</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>다음 파일은 없거나 읽을 수 없어 건너뛰었습니다.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>다시 표시 안 함</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>마우스로 그리시겠습니까?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>마우스 모드 사용</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard는 펜과 터치스크린용으로 설계되었습니다. 마우스를 사용하려면 기본 설정에서 마우스 그리기를 켤 수 있습니다.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>그러면 왼쪽 단추는 선택한 도구를 사용하고, Ctrl 키와 왼쪽 단추로 컨테이너를 이동하고 크기를 조정합니다. 화면을 이동하려면 오른쪽 또는 가운데 단추로 끌거나, Space 키를 누른 채 끌거나, H 키를 눌러 화면 이동 도구를 사용합니다. 마우스는 압력을 보고하지 않으므로 잉크가 일정한 굵기로 그려집니다. 펜 동작은 바뀌지 않습니다.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>마우스는 압력을 보고하지 않으므로 선이 일정한 굵기로 그려집니다. 캘리그래피는 굵기가 속도에 따라 정해지므로 굵기가 여전히 달라지는 유일한 도구입니다. 펜을 사용하면 압력, 뒤쪽 지우개, 손바닥 터치 무시, 탭했을 때의 동작을 미리 보여 주는 호버 표시기를 사용할 수 있습니다.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>계속</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>다시 표시 안 함</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>펜이나 터치스크린을 찾을 수 없음</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard는 펜이나 손가락으로 그리도록 만들어졌습니다. Windows에서 이 컴퓨터에 펜 태블릿과 터치스크린이 없다고 보고합니다.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>각 슬라이드 주위에 프레임</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>PNG로 가져오는 슬라이드의 가로 픽셀 수 변경</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>PowerPoint 가져오기</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>숨겨진 슬라이드 포함</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>레이아웃</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>PNG 해상도:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>그림</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>SQLBI Whiteboard 정보</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>프레임 추가: 보드에 그리는 슬라이드이며, 내보내기에서 그대로 사용됩니다</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>이 보드에 PowerPoint 프레젠테이션, 이미지 또는 .wimport 레시피 추가</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>LiveView 추가</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>화살표</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>화살표</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>앞으로 가져오기</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>선택한 컨테이너를 맨 앞으로 가져오기</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>선택 항목을 한 단계 앞으로 가져오기</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>맨 앞으로 가져오기</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>캔버스만</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>획 지우기</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>보드를 클릭하여 레이블 입력</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>곡선</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>디자인</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>다이아몬드</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>연결 끊기</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>선택한 LiveView의 연결을 끊습니다. 마지막 프레임은 남아 있으며, 다시 연결을 누르면 라이브 피드가 복원됩니다.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>다운로드</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>보드에서 끌어 사각형 그리기</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>보드에서 끌어 삼각형 그리기</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>보드에서 끌어 알약형 그리기</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>보드에서 끌어 오각형 그리기</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>보드에서 끌어 평행 사변형 그리기</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>보드에서 끌어 다이아몬드 그리기</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>보드에서 끌어 모서리가 둥근 사각형 그리기</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>보드에서 끌어 선 그리기</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>보드에서 끌어 곡선 화살표 그리기</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>보드에서 끌어 블록 화살표 그리기</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>보드에서 끌어 타원 그리기</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>보드에서 끌어 화살표 그리기</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>편집(_E)</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>타원</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>내보내기</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>PowerPoint 또는 PDF로 내보내기</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>파일(_F)</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>프레임</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>고정</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>선택한 LiveView 고정 또는 다시 시작</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>전체 화면</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>전체 화면</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>눈금</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>도움말(_H)</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>프레임과 제목 숨기기</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>제목과 탭을 숨기고 현재 창 크기 유지</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>삽입(_I)</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>이 도구를 이동할 수 있는 팔레트에 두기</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>선</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>새로 만들기</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>나중에</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>팔레트</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>평행 사변형</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>오각형</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>기본 설정</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>다시 연결</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>선택한 LiveView 다시 연결</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>사각형</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>다시 실행</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>다시 실행</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>보드에서 모든 잉크 획 제거</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>둥근 사각형</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>다른 이름으로 저장</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>다른 이름으로 저장</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>뒤로 보내기</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>선택한 컨테이너를 맨 뒤로 보내기</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>선택 항목을 한 단계 뒤로 보내기</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>맨 뒤로 보내기</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>보드 뒤에 흐린 눈금 표시</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>프레임 표시</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>알약형</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>텍스트</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>삼각형</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>디자인 도구 켜기</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>실행 취소</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>실행 취소</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>보기(_V)</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>펜 또는 캘리그래피</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>변경 내용 삭제</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>다음을 위해 보관</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>파일은 그대로 둡니다. 다음에 시작할 때 이 보드가 다시 열립니다.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>변경 내용을 버리고 파일을 마지막으로 저장한 상태로 유지합니다.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>저장되지 않은 변경 내용</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>SQLBI Whiteboard {0}을(를) 사용할 수 있습니다.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1}%</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

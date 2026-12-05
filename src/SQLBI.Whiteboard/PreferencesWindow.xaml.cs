@@ -10,6 +10,7 @@ using System.Windows.Shapes;
 using System.Windows.Threading;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -94,7 +95,7 @@ public partial class PreferencesWindow : Window
             var button = new ToggleButton
             {
                 Style = (Style)FindResource("SettingsCategoryButton"),
-                Content = category,
+                Content = SettingsCatalog.CategoryTitle(category),
                 Tag = category,
                 IsChecked = category == _selectedCategory,
             };
@@ -138,7 +139,7 @@ public partial class PreferencesWindow : Window
                     var heading = new TextBlock
                     {
                         Style = (Style)FindResource("SettingsHeading"),
-                        Text = setting.Category.ToUpperInvariant(),
+                        Text = SettingsCatalog.CategoryTitle(setting.Category).ToUpperInvariant(),
                     };
                     if (firstHeading)
                     {
@@ -175,7 +176,7 @@ public partial class PreferencesWindow : Window
 
         var highlight = (Brush)FindResource("SettingsHighlightBrush");
         var start = 0;
-        while (text.IndexOf(term, start, StringComparison.OrdinalIgnoreCase) is var hit && hit >= 0)
+        while (SettingsCatalog.MatchIndex(text, term, start) is var hit && hit >= 0)
         {
             if (hit > start)
             {
@@ -232,9 +233,9 @@ public partial class PreferencesWindow : Window
         var disclosure = new ToggleButton
         {
             Style = (Style)FindResource("SettingsDisclosure"),
-            ToolTip = $"More about {setting.Title}",
+            ToolTip = UiStrings.Format("Settings_PreferencesWindow_More", setting.Title),
         };
-        AutomationProperties.SetName(disclosure, $"More about {setting.Title}");
+        AutomationProperties.SetName(disclosure, UiStrings.Format("Settings_PreferencesWindow_More", setting.Title));
         disclosure.Checked += (_, _) => detail.Visibility = Visibility.Visible;
         disclosure.Unchecked += (_, _) => detail.Visibility = Visibility.Collapsed;
 
@@ -349,9 +350,7 @@ public partial class PreferencesWindow : Window
         Func<string, FrameworkElement?> sampleFor,
         bool compact = false)
     {
-        var host = new ReflowingSegments(compact
-            ? CompactSegmentWidth
-            : StandardSegmentWidth);
+        var host = new ReflowingSegments(SegmentWidthFor(setting, compact));
         var segments = new List<ToggleButton>();
         foreach (var choice in setting.Choices)
         {
@@ -405,7 +404,7 @@ public partial class PreferencesWindow : Window
             // A picture has no text to be read out, and the label under it is
             // the choice alone - so the setting is named with it, as the switch
             // these rows replaced was named.
-            AutomationProperties.SetName(segment, $"{setting.Title}: {choice.Title}");
+            AutomationProperties.SetName(segment, UiStrings.Format("Pattern_LabelValue", setting.Title, choice.Title));
             segment.Click += (_, _) =>
             {
                 foreach (var other in segments)
@@ -423,10 +422,12 @@ public partial class PreferencesWindow : Window
     }
 
     /// <summary>
-    /// The width below which a segment cannot hold the longest word in a label
-    /// - "Bottom" is 44px at the 12px label size, and the padding and border
-    /// take the rest - and a word too long for its line overflows and is
-    /// clipped rather than wrapped or trimmed, so it reads as a different word.
+    /// The width below which a segment cannot hold the longest English word in a
+    /// label - "Bottom" is 44px at the 12px label size, and the padding and
+    /// border take the rest. A word too long for its line overflows and is
+    /// clipped rather than wrapped or trimmed, so it reads as a different word;
+    /// <see cref="SegmentWidthFor"/> widens a row whose words are longer, as
+    /// translated labels often are.
     /// </summary>
     private const double StandardSegmentWidth = 82;
 
@@ -437,6 +438,38 @@ public partial class PreferencesWindow : Window
     /// others by the two pixels its thicker border takes.
     /// </summary>
     private const double CompactSegmentWidth = 64;
+
+    /// <summary>
+    /// What a segment adds around its label: a 3px margin and 6px of padding on
+    /// each side, the 2px border of a checked segment, and 2px to spare.
+    /// </summary>
+    private const double SegmentChrome = 24;
+
+    /// <summary>
+    /// The narrowest a row's segments can be with every word of every label
+    /// whole: the widest word, measured in the label style, plus the chrome.
+    /// Chinese, Japanese, and Korean text breaks between any two characters, so
+    /// there the widest character is what has to fit.
+    /// </summary>
+    private double SegmentWidthFor(SettingDescriptor setting, bool compact)
+    {
+        var label = new TextBlock { Style = (Style)FindResource("SettingsValueLabel") };
+        var typeface = new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch);
+        var pixelsPerDip = VisualTreeHelper.GetDpi(this).PixelsPerDip;
+        double Width(string text) => new FormattedText(
+            text, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight, typeface,
+            label.FontSize, Brushes.Black, pixelsPerDip).Width;
+
+        var widest = setting.Choices
+            .SelectMany(choice => choice.Title.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries))
+            .SelectMany(word => word.Any(BreaksAnywhere) ? word.Select(c => c.ToString()) : [word])
+            .Select(Width)
+            .DefaultIfEmpty(0)
+            .Max();
+        return Math.Max(compact ? CompactSegmentWidth : StandardSegmentWidth, Math.Ceiling(widest) + SegmentChrome);
+    }
+
+    private static bool BreaksAnywhere(char c) => c is >= '\u2E80' and <= '\u9FFF' or >= '\uAC00' and <= '\uD7AF' or >= '\uF900' and <= '\uFAFF';
 
     /// <summary>
     /// A row of drawn choices that takes a second row rather than squeezing its
@@ -879,12 +912,12 @@ public partial class PreferencesWindow : Window
             var from = index;
             var up = CreateOrderButton(
                 "ChevronUpGeometry",
-                "Move up",
+                UiStrings.Get("Settings_PreferencesWindow_MoveUp"),
                 enabled: from > 0,
                 () => MoveSnippetFormat(from, from - 1, host));
             var down = CreateOrderButton(
                 "ChevronDownGeometry",
-                "Move down",
+                UiStrings.Get("Settings_PreferencesWindow_MoveDown"),
                 enabled: from < order.Count - 1,
                 () => MoveSnippetFormat(from, from + 1, host));
             Grid.SetColumn(up, 1);
@@ -912,6 +945,7 @@ public partial class PreferencesWindow : Window
                 Data = (System.Windows.Media.Geometry)FindResource(geometryKey),
             },
         };
+        AutomationProperties.SetName(button, toolTip);
         button.Click += (_, _) =>
         {
             if (!_suppressChange)
@@ -983,6 +1017,7 @@ public partial class PreferencesWindow : Window
         {
             Style = (Style)FindResource("SettingsComboBox"),
         };
+        AutomationProperties.SetName(combo, setting.Title);
         foreach (var choice in setting.Choices)
         {
             combo.Items.Add(choice);
@@ -1023,12 +1058,12 @@ public partial class PreferencesWindow : Window
             new()
             {
                 Kind = StartupMonitorKind.WacomIfPresent,
-                Title = "Wacom / Cintiq if present",
+                Title = UiStrings.Get("Settings_PreferencesWindow_WacomMonitor"),
             },
             new()
             {
                 Kind = StartupMonitorKind.Primary,
-                Title = "Primary monitor",
+                Title = UiStrings.Get("Settings_PreferencesWindow_PrimaryMonitor"),
             },
         };
 
@@ -1058,7 +1093,7 @@ public partial class PreferencesWindow : Window
             {
                 Kind = StartupMonitorKind.Named,
                 Name = _settings.StartupMonitorName,
-                Title = $"{_settings.StartupMonitorName} (not connected)",
+                Title = UiStrings.Format("Settings_PreferencesWindow_MonitorDisconnected", _settings.StartupMonitorName),
                 IsAvailable = false,
             });
         }
@@ -1137,6 +1172,9 @@ public partial class PreferencesWindow : Window
     private string CurrentEnumId(SettingDescriptor setting) =>
         setting.Id switch
         {
+            SettingsCatalog.Ids.UiLanguage => UiLanguageSelection.SupportedLanguages
+                .FirstOrDefault(language => string.Equals(language.Name, _settings.InterfaceLanguage, StringComparison.OrdinalIgnoreCase))
+                ?.Name ?? UiLanguageSelection.Automatic,
             SettingsCatalog.Ids.Mode => _settings.Mode.ToString(),
             SettingsCatalog.Ids.LaserHoldMode => _settings.Laser.HoldMode.ToString(),
             SettingsCatalog.Ids.LaserTrailWeight => _settings.Laser.TrailWeight.ToString(),
@@ -1269,6 +1307,9 @@ public partial class PreferencesWindow : Window
 
         switch (setting.Id)
         {
+            case SettingsCatalog.Ids.UiLanguage:
+                _settings.InterfaceLanguage = id == UiLanguageSelection.Automatic ? null : id;
+                break;
             case SettingsCatalog.Ids.Mode
                 when Enum.TryParse<BoardMode>(id, out var mode):
                 _settings.Mode = mode;
@@ -1402,7 +1443,7 @@ public partial class PreferencesWindow : Window
     {
         var rounded = Math.Round(value, 2, MidpointRounding.AwayFromZero);
         var text = rounded.ToString(rounded == Math.Truncate(rounded) ? "0" : "0.##", CultureInfo.CurrentCulture);
-        return $"{text} {setting.Unit}";
+        return UiStrings.Format("Pattern_ValueUnit", text, setting.Unit);
     }
 
     private sealed class MonitorChoiceItem

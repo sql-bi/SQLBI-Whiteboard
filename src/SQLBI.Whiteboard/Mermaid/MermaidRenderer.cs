@@ -2,6 +2,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Text.Json;
 using Microsoft.Web.WebView2.Core;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -11,9 +12,7 @@ internal sealed class MermaidRenderer(
     : IMermaidRenderer, IDisposable
 {
     private const string Origin = "https://mermaid.whiteboard.invalid/";
-    internal const string MissingRuntime = "Mermaid diagrams need the Microsoft Edge WebView2 Runtime, " +
-        "which is not installed on this PC. Install it and restart Whiteboard. " +
-        "The FAQ at whiteboard.sqlbi.com links to the download.";
+    internal static string MissingRuntime => UiStrings.Get("Mermaid_MissingRuntime");
     private readonly Dictionary<string, Task<MermaidDiagram>> _cache = new(StringComparer.Ordinal);
     private readonly SemaphoreSlim _queue = new(1);
     private readonly CancellationTokenSource _lifetime = new();
@@ -27,14 +26,14 @@ internal sealed class MermaidRenderer(
 
     public Task<MermaidDiagram> RenderAsync(string source)
     {
-        if (_disposed) return Task.FromResult(MermaidDiagram.Failure("The diagram renderer has closed."));
+        if (_disposed) return Task.FromResult(MermaidDiagram.Failure(UiStrings.Get("Mermaid_RendererClosed")));
         if (MermaidSource.Validate(source) is string error) return Task.FromResult(MermaidDiagram.Failure(error));
         if (_cache.TryGetValue(source, out var cached)) return cached;
         if (_cache.Count >= 32)
         {
             var finished = _cache.FirstOrDefault(item => item.Value.IsCompleted);
             if (finished.Key is not null) _cache.Remove(finished.Key);
-            else return Task.FromResult(MermaidDiagram.Failure("Too many diagrams are waiting. Restart Whiteboard to try again."));
+            else return Task.FromResult(MermaidDiagram.Failure(UiStrings.Get("Mermaid_QueueFull")));
         }
         var task = RenderQueuedAsync(source);
         _cache.Add(source, task);
@@ -66,17 +65,17 @@ internal sealed class MermaidRenderer(
             Debug.WriteLine($"[Mermaid] rendered {source.Length} characters in {clock.ElapsedMilliseconds} ms");
             return new(image, null, svg);
         }
-        catch (OperationCanceledException) { return MermaidDiagram.Failure("Diagram rendering was cancelled."); }
+        catch (OperationCanceledException) { return MermaidDiagram.Failure(UiStrings.Get("Mermaid_RenderingCancelled")); }
         catch (Exception exception) when (exception is not OutOfMemoryException)
         {
             Debug.WriteLine($"[Mermaid] {exception}");
             if (exception is TimeoutException || _controller is null)
             {
-                _unavailable = "The local diagram renderer is unavailable. Check the WebView2 Runtime and restart Whiteboard.";
+                _unavailable = UiStrings.Get("Mermaid_RendererUnavailable");
                 _controller?.Close();
                 _controller = null;
             }
-            return MermaidDiagram.Failure(_unavailable ?? "Mermaid could not render this diagram. Check its syntax.");
+            return MermaidDiagram.Failure(_unavailable ?? UiStrings.Get("Mermaid_SyntaxError"));
         }
         finally
         {
@@ -134,7 +133,7 @@ internal sealed class MermaidRenderer(
         web.WebResourceRequested += ResourceRequested;
         web.ProcessFailed += (_, _) =>
         {
-            _unavailable = "The local diagram renderer stopped. Restart Whiteboard to try again.";
+            _unavailable = UiStrings.Get("Mermaid_RendererStopped");
             _response?.TrySetException(new InvalidOperationException("Diagram browser stopped."));
         };
         web.WebMessageReceived += (_, e) =>
@@ -194,7 +193,7 @@ internal sealed class MermaidRenderer(
         }
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
         {
-            _unavailable = "The local diagram files are missing or unreadable. Rebuild or reinstall Whiteboard.";
+            _unavailable = UiStrings.Get("Mermaid_FilesMissing");
             e.Response = _environment!.CreateWebResourceResponse(null, 404, "Not found", "");
             _response?.TrySetException(exception);
         }

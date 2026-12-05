@@ -1,8 +1,24 @@
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Settings;
 
-public readonly record struct InkSwatch(string Name, uint Argb);
+public readonly record struct InkSwatch(string Name, uint Argb)
+{
+    public string DisplayName => Name switch
+    {
+        "Near-black" => UiStrings.Get("InkColor_NearBlack"),
+        "Vermillion" => UiStrings.Get("InkColor_Vermillion"),
+        "Orange" => UiStrings.Get("InkColor_Orange"),
+        "Sky" => UiStrings.Get("InkColor_Sky"),
+        "Teal" => UiStrings.Get("InkColor_Teal"),
+        "Magenta" => UiStrings.Get("InkColor_Magenta"),
+        "Yellow" => UiStrings.Get("InkColor_Yellow"),
+        "Pink" => UiStrings.Get("InkColor_Pink"),
+        "Mint" => UiStrings.Get("InkColor_Mint"),
+        _ => Name,
+    };
+}
 
 public sealed class InkToolSettings
 {

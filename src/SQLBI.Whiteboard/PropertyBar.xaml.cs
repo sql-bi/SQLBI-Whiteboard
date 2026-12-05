@@ -6,6 +6,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -315,7 +316,7 @@ public partial class PropertyBar : UserControl
     private void BuildOverflow()
     {
         _overflowButton.Style = (Style)FindResource("PropertyBarButton");
-        _overflowButton.ToolTip = "More";
+        _overflowButton.ToolTip = UiStrings.Get("PropertyBar_MoreTooltip");
         _overflowButton.Content = new System.Windows.Shapes.Path
         {
             Width = 18,
@@ -330,7 +331,7 @@ public partial class PropertyBar : UserControl
         var items = new StackPanel();
         foreach ((SelectionCommand command, string name, string shortcut) in OverflowItems)
         {
-            Button item = OverflowItem(command, name, shortcut);
+            Button item = OverflowItem(command, name, Shortcuts.Display(shortcut));
             _overflowItems.Add(command, item);
             items.Children.Add(item);
         }
@@ -408,13 +409,13 @@ public partial class PropertyBar : UserControl
     /// </summary>
     private static IReadOnlyList<(SelectionCommand Command, string Name, string Shortcut)> OverflowItems { get; } =
     [
-        (SelectionCommand.Delete, "Delete", "Delete"),
-        (SelectionCommand.Copy, "Copy", "Ctrl+C"),
-        (SelectionCommand.Duplicate, "Duplicate", "Ctrl+D"),
-        (SelectionCommand.BringToFront, "Bring to front", string.Empty),
-        (SelectionCommand.BringForward, "Bring forward", string.Empty),
-        (SelectionCommand.SendBackward, "Send backward", string.Empty),
-        (SelectionCommand.SendToBack, "Send to back", string.Empty),
+        (SelectionCommand.Delete, UiStrings.Get("PropertyBar_Delete"), "Delete"),
+        (SelectionCommand.Copy, UiStrings.Get("PropertyBar_Copy"), "Ctrl+C"),
+        (SelectionCommand.Duplicate, UiStrings.Get("PropertyBar_Duplicate"), "Ctrl+D"),
+        (SelectionCommand.BringToFront, UiStrings.Get("PropertyBar_BringToFront"), string.Empty),
+        (SelectionCommand.BringForward, UiStrings.Get("PropertyBar_BringForward"), string.Empty),
+        (SelectionCommand.SendBackward, UiStrings.Get("PropertyBar_SendBackward"), string.Empty),
+        (SelectionCommand.SendToBack, UiStrings.Get("PropertyBar_SendToBack"), string.Empty),
     ];
 
     private PropertyBarRow BuildColorRow()
@@ -426,7 +427,7 @@ public partial class PropertyBar : UserControl
             {
                 Style = (Style)FindResource("ColorSwatchButton"),
                 Background = ToFrozenBrush(swatch.Argb),
-                ToolTip = swatch.Name,
+                ToolTip = swatch.DisplayName,
                 Tag = swatch.Argb,
             };
             button.Click += (_, _) => ColorChosen?.Invoke(swatch.Argb);
@@ -464,7 +465,7 @@ public partial class PropertyBar : UserControl
                 Height = 34,
                 Content = preview,
                 Tag = thickness,
-                ToolTip = $"Size {thickness:0}",
+                ToolTip = UiStrings.Format("Toolbar_SizeTooltip", thickness),
             };
             button.Click += (_, _) => ThicknessChosen?.Invoke(thickness);
             host.Children.Add(button);
@@ -516,7 +517,7 @@ public partial class PropertyBar : UserControl
             VerticalAlignment = VerticalAlignment.Center,
             FontFamily = new FontFamily("Segoe UI"),
             FontSize = 13,
-            ToolTip = "Font",
+            ToolTip = UiStrings.Get("PropertyBar_FontTooltip"),
         };
         fonts.SelectionChanged += (_, _) =>
         {
@@ -538,7 +539,7 @@ public partial class PropertyBar : UserControl
             VerticalAlignment = VerticalAlignment.Center,
             FontFamily = new FontFamily("Segoe UI"),
             FontSize = 13,
-            ToolTip = "Size",
+            ToolTip = UiStrings.Get("PropertyBar_SizeTooltip"),
         };
         sizes.SelectionChanged += (_, _) =>
         {
@@ -549,9 +550,9 @@ public partial class PropertyBar : UserControl
         };
         host.Children.Add(sizes);
 
-        ToggleButton bold = StyleToggle("B", "Bold", FontWeights.Bold, FontStyles.Normal, false);
-        ToggleButton italic = StyleToggle("I", "Italic", FontWeights.Normal, FontStyles.Italic, false);
-        ToggleButton underline = StyleToggle("U", "Underline", FontWeights.Normal, FontStyles.Normal, true);
+        ToggleButton bold = StyleToggle(UiStrings.Get("PropertyBar_BoldGlyph"), UiStrings.Get("PropertyBar_Bold"), FontWeights.Bold, FontStyles.Normal, false);
+        ToggleButton italic = StyleToggle(UiStrings.Get("PropertyBar_ItalicGlyph"), UiStrings.Get("PropertyBar_Italic"), FontWeights.Normal, FontStyles.Italic, false);
+        ToggleButton underline = StyleToggle(UiStrings.Get("PropertyBar_UnderlineGlyph"), UiStrings.Get("PropertyBar_Underline"), FontWeights.Normal, FontStyles.Normal, true);
         bold.Click += (_, _) => FontStyleChosen?.Invoke(LabelFontStyle.Bold, bold.IsChecked == true);
         italic.Click += (_, _) => FontStyleChosen?.Invoke(LabelFontStyle.Italic, italic.IsChecked == true);
         underline.Click += (_, _) =>
@@ -589,7 +590,7 @@ public partial class PropertyBar : UserControl
         var host = new StackPanel { Orientation = Orientation.Horizontal };
         host.Children.Add(new TextBlock
         {
-            Text = "A",
+            Text = UiStrings.Get("PropertyBar_TextColorGlyph"),
             FontFamily = new FontFamily("Georgia"),
             FontSize = 15,
             FontWeight = FontWeights.Bold,
@@ -604,7 +605,7 @@ public partial class PropertyBar : UserControl
             {
                 Style = (Style)FindResource("ColorSwatchButton"),
                 Background = ToFrozenBrush(swatch.Argb),
-                ToolTip = swatch.Name + " text",
+                ToolTip = UiStrings.Format("PropertyBar_TextColor", swatch.DisplayName),
                 Tag = swatch.Argb,
             };
             button.Click += (_, _) => TextColorChosen?.Invoke(swatch.Argb);
@@ -616,10 +617,10 @@ public partial class PropertyBar : UserControl
             Style = (Style)FindResource("PropertyBarButton"),
             Width = 52,
             Margin = new Thickness(6, 0, 0, 0),
-            ToolTip = "Type in the shape (F2)",
+            ToolTip = Shortcuts.Tooltip(UiStrings.Get("PropertyBar_EditTextTooltip"), "F2"),
             Content = new TextBlock
             {
-                Text = "Text",
+                Text = UiStrings.Get("Board_Text"),
                 FontFamily = new FontFamily("Segoe UI"),
                 FontSize = 13,
                 HorizontalAlignment = HorizontalAlignment.Center,
@@ -676,8 +677,8 @@ public partial class PropertyBar : UserControl
     private PropertyBarRow BuildRotateRow()
     {
         var host = new StackPanel { Orientation = Orientation.Horizontal };
-        host.Children.Add(RotateButton("↶", "Turn 45° anticlockwise", -45));
-        host.Children.Add(RotateButton("↷", "Turn 45° clockwise", 45));
+        host.Children.Add(RotateButton("↶", UiStrings.Get("PropertyBar_RotateLeftTooltip"), -45));
+        host.Children.Add(RotateButton("↷", UiStrings.Get("PropertyBar_RotateRightTooltip"), 45));
         return new PropertyBarRow
         {
             Content = host,
@@ -783,8 +784,9 @@ public partial class PropertyBar : UserControl
                 Style = (Style)FindResource("ColorSwatchButton"),
                 Background = fill is { } argb ? ToFrozenBrush(argb) : Brushes.Transparent,
                 ToolTip = fill is null
-                    ? "No fill"
-                    : InkPalettes.Pen.First(swatch => ShapeSettings.Tint(swatch.Argb) == fill).Name + " fill",
+                    ? UiStrings.Get("PropertyBar_NoFill")
+                    : UiStrings.Format("PropertyBar_FillTooltip",
+                        InkPalettes.Pen.First(swatch => ShapeSettings.Tint(swatch.Argb) == fill).DisplayName),
                 Tag = fill,
             };
             button.Click += (_, _) => FillChosen?.Invoke(fill);
@@ -896,8 +898,8 @@ public partial class PropertyBar : UserControl
 
     private static IReadOnlyList<(bool Auto, string Name, string Tip)> AnchorModes { get; } =
     [
-        (false, "Fixed", "Keep each end where it was dropped"),
-        (true, "Auto", "Move each end to the side facing the other"),
+        (false, UiStrings.Get("PropertyBar_FixedEnds"), UiStrings.Get("PropertyBar_FixedEndsTooltip")),
+        (true, UiStrings.Get("PowerPointImport_Auto"), UiStrings.Get("PropertyBar_AutoEndsTooltip")),
     ];
 
     /// <summary>
@@ -906,9 +908,9 @@ public partial class PropertyBar : UserControl
     /// </summary>
     public static IReadOnlyList<(ConnectorKind Kind, string Name)> ConnectorKinds { get; } =
     [
-        (ConnectorKind.Line, "Line"),
-        (ConnectorKind.Arrow, "Arrow"),
-        (ConnectorKind.CurvedArrow, "Curved arrow"),
+        (ConnectorKind.Line, UiStrings.Get("PropertyBar_LineConnector")),
+        (ConnectorKind.Arrow, UiStrings.Get("PropertyBar_ArrowConnector")),
+        (ConnectorKind.CurvedArrow, UiStrings.Get("PropertyBar_CurvedArrow")),
     ];
 
     public static string ConnectorGeometryKey(ConnectorKind kind) => kind switch

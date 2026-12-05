@@ -1,0 +1,1914 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>SQLBI Whiteboard について</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>バージョン {0} が利用可能です。</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>バージョン {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>領域 {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>概要</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>概要を描画しています</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>ファイルを書き込んでいます</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>スライド</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} pt</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4 横</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>エクスポートできませんでした</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>描画順</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>編集可能</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>PDF にエクスポート</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>PowerPoint にエクスポート</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>レター 横</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>領域ごとに 1 スライド</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>ページ</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>PDF ドキュメント|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>PowerPoint プレゼンテーション|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>読み取り順</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>スライド</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>標準 (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>無題のボード</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>ベクター</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>ボード全体を 1 スライドに</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>ワイド画面 (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>{0} の書式設定</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>{0} の書式設定はまだ利用できません</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>GitHub で {0} の書式設定と自動検出に投票してください。Issue の最初の投稿に高評価 (サムズアップ) のリアクションを付けると、この言語の優先度を決める参考になります。</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>テキスト</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0} は既に使用されています。他のアプリケーションでそのショートカットを解除するか、基本設定で別のショートカットを選択してください。</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>選択したウィンドウは閉じられました。別のウィンドウを選択してください。</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>{0} 列</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>{0} にはインポートするものがありません。</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>{0} には、SQLBI Whiteboard が予期せず終了したときに残された {1} の未保存の変更があります。&#10;&#10;保存されたファイルの代わりにこの変更を開きますか? [いいえ] を選択すると、保存されたファイルが開き、変更は破棄されます。</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>{0} はテキストとしてインポートするには大きすぎます。</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>ブロック矢印</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>カリグラフィ</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>LiveView を追加できませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>選択範囲をコピーできませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>LiveView を切断できませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>ファイルをドロップできませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>選択範囲を複製できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>LiveView を静止できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>LiveView のウィンドウに移動できませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>インポートできませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>画像をインポートできませんでした</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Microsoft Whiteboard をインポートできませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>ホワイトボードをインポートできませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>開けませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>ボードを開けませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>クリップボードの内容を貼り付けできませんでした</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>エクスポートを準備できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>LiveView を再接続できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>LiveView のショートカットを登録できませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>前回のセッションを復元できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>LiveView を再開できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>LiveView に戻れませんでした</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>ボードを保存できませんでした</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>LiveView のソースを選択できませんでした</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>新しいホワイトボードを作成しますか? 保存されていない変更は失われます。</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>空いているキャンバスをドラッグしてなげなわを描きます</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>空いているキャンバスをドラッグして四角形を描きます</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>ソース ウィンドウに移動します。{0} でソース ウィンドウと Whiteboard を切り替えます。</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Microsoft Whiteboard のインポート</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>PowerPoint のインポート</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>インポート可能なファイル|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|PowerPoint デッキ|*.pptx|Microsoft Whiteboard エクスポート|*.zip|Whiteboard インポート|*.wimport|画像|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>なげなわ</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>なげなわ。長押しするか、もう一度タップすると四角形</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>LiveView のキャプチャに失敗しました</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>LiveView ターゲット</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>このボードを開きますか? 保存されていない変更は失われます。</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>このデッキを新しいボードとして開きますか? 保存されていない変更は失われます。</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>このインポートを開きますか? 保存されていない変更は失われます。</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>この Microsoft Whiteboard エクスポートを新しいボードとして開きますか? 保存されていない変更は失われます。</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>ペン</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>角丸四角形</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>ボードの保存</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>ボードに名前を付けて保存</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>選択。長押しするか、もう一度タップするとなげなわ</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>サイズ {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>スライド {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>ボードを開いている間に SQLBI Whiteboard が予期せず終了しました。&#10;&#10;回復しますか? [いいえ] を選択すると破棄されます。</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>{0} 個のボードを開いている間に SQLBI Whiteboard が予期せず終了しました。最新のボードは今すぐ回復でき、その他のボードは次回の起動時に回復できます。&#10;&#10;回復しますか? [いいえ] を選択すると破棄されます。</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>授業</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>ソース ウィンドウを一意に特定できませんでした。LiveView のキャプチャは引き続き利用できます。</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>ソース ウィンドウをアクティブにできませんでした。閉じられた可能性があります。LiveView を再接続して、もう一度選択してください。</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>ボードにエクスポートするものがありません。</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>次のオブジェクトは SQLBI Whiteboard に対応するものがないため、インポートされませんでした:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Whiteboard ドキュメント|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Whiteboard ドキュメント|*.wboard|Whiteboard インポート|*.wimport|PowerPoint デッキ|*.pptx|Microsoft Whiteboard エクスポート|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>このコンピューターでは Windows Graphics Capture がサポートされていません。</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>ローカルの図レンダラーを利用できません。WebView2 Runtime を確認して、Whiteboard を再起動してください。</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard で描画できる図は、Markdown コンテナー 1 つにつき 16 個までです。</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[画像: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Mermaid の図を描画しています…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>図の構成ディレクティブはサポートされていません。</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>このコード ブロック内に Mermaid の図のソースを入力してください。</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard で使用できるのは、図 1 つにつき 12,000 文字までです。</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>図の描画は取り消されました。</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid でこの図を描画できませんでした。構文を確認してください。</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>図レンダラーが終了しました。</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>ローカルの図ファイルが見つからないか、読み取れません。Whiteboard をリビルドするか、再インストールしてください。</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>ローカルの図レンダラーが停止しました。Whiteboard を再起動して、もう一度お試しください。</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>待機中の図が多すぎます。Whiteboard を再起動して、もう一度お試しください。</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0} は Microsoft Whiteboard のエクスポートではありません。</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>カスタム オブジェクト&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>グループ アイテム</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Loop コンポーネント</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Loop コンポーネント]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>テンプレート アイテム</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>作業項目</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>マウス描画がオンなので、左ボタンではツール バーで選択したツールを使います。Ctrl キーを押しながらドラッグするとコンテナーを移動またはサイズ変更でき、Ctrl キーを押しながらダブルクリックするとコンテナーをキャンバスに合わせられます。画面を移動するには、右ボタンか中央ボタンでドラッグするか、Space キーを押しながらドラッグするか、H キーを押して画面移動ツールを使います。</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>マウス描画がオフなので、マウスでは画面の移動、ズーム、コンテナーの移動はできますが、描画はできません。画面を移動するには、右ボタンか中央ボタンでドラッグするか、Space キーを押しながらドラッグするか、H キーを押して画面移動ツールを使います。描画をオンにするには、[ヘルプ] &gt; [基本設定] &gt; [入力] を開きます。</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>ボード</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>PowerPoint に接続しています</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>PowerPoint デッキをインポートするには、この PC に Microsoft 365 の PowerPoint が必要です。</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>デッキを開いています</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>スライドを読み込んでいます</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>PowerPoint を起動しています</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>非表示 {0}</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>幅 {0} ピクセル</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>セクションごとに 1 行</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>このデッキのスライドはすべて非表示です。</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>PowerPoint の描画どおりに固定サイズで</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>1 列</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>1 行</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint で開けませんでした。</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>デッキのフォントで描画され、どのズームでも鮮明</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>スライド {0} / {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>スライド 1 / {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG。フォントがないスライドは PNG</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>以前のクリップボードの内容を元に戻せませんでした。</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>塗りつぶし: {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>B</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>太字</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>前面へ移動</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>最前面へ移動</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>曲線矢印</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>固定</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>フォント</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>斜体</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>各端点をドロップした位置に固定します</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>線</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>各端点を相手側に向いた辺に移動します</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>塗りつぶしなし</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>背面へ移動</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>最背面へ移動</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>左に 45° 回転</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>右に 45° 回転</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>図形に入力</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>U</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>下線</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>静止</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>選択した LiveView を静止します</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>フレームとそのタイトルを非表示にします</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>ボードの背景のグリッドを非表示にします</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>これらのツールを移動できるパレットに配置します</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>デザイン ツールを片付けて {0} に戻ります</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>これらのツールをこの行に戻します</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>選択した LiveView を再開します</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>ボードの背景に薄いグリッドを表示します</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>フレームとそのタイトルを表示します</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>デザイン ツールをオンにします</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. スライド {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>この SVG には描画するものがありません。</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>{0} コード</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>DAX コード</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>{0} の DAX コード</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>KQL コード</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>{0} の KQL コード</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>プレーン テキスト</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>プロンプト</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>SQL コード</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>{0} の SQL コード</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>{0} には保存されていない変更があります</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>ボードに戻って作業を続けます。</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>ボードに戻ります。LiveView のフィードの接続を維持できるのはこの選択肢だけです。</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>変更を {0} に書き込みます。</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>{0} は分割できませんでした。そこにあるテキストが指定より小さいためです。</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>、ほか {0} 個</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>領域ごとに 1 ページ</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>最初に概要ページ</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>最初に概要スライド</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0} ページ</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>ページ {0} / {1} を描画しています</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>スライド {0} / {1} を描画しています</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>領域 {0} ({1}%)</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>{0} スライド</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>ページ上の最小テキスト</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>スライド上の最小テキスト</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0} (最初は概要)</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>ボード全体を 1 ページに</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>このデッキに {0}</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>{0} 枚のスライドは、フォントがこの PC にないため画像を使用しています。</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>{0} 枚のスライドは、PowerPoint から SVG が提供されなかったため画像を使用しています。</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>このデッキにはありません</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>{0} セクション</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>{0} スライド</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>マゼンタ</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>ミント</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>ほぼ黒</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>オレンジ</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>ピンク</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>スカイ</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>ティール</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>朱色</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>黄</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Mermaid の図には Microsoft Edge WebView2 Runtime が必要ですが、この PC にはインストールされていません。インストールしてから Whiteboard を再起動してください。ダウンロードへのリンクは whiteboard.sqlbi.com の FAQ にあります。</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>アプリ</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>リスト</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>アプリ (AppIframeHost)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>カスタム要素 (CustomElement)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>フレーム</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>グループ (GroupFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>ホストされたオブジェクト (HostedFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Loop オブジェクト (LoopObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>リアクション</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>従来のテンプレート (LegacyTemplate)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>作業項目 (WorkItem)</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>テキスト: {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>ツールを維持</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>選択に戻る</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>[ツールを維持] では、図形、コネクタ、テキストのツールがアクティブなままになり、次にドラッグすると同じものがもう 1 つ描画されます。[選択に戻る] では、オブジェクトを 1 つ描画するとすぐに選択ツールに戻り、そのオブジェクトが選択された状態になるため、次にドラッグすると新しく描画せずにそのオブジェクトが移動します。</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>挿入&#10;図形&#10;コネクタ&#10;テキスト&#10;ツール&#10;付箋&#10;選択&#10;後&#10;insert</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>次のドラッグでも挿入ツールを使い続けるかどうか</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>オブジェクトの挿入後</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>完全に内側のオブジェクトのみ</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>一部が内側のオブジェクト</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>[一部が内側のオブジェクト] では、範囲に触れたものがすべて選択されるため、すばやく囲むだけで図全体を選択できます。[完全に内側のオブジェクトのみ] では、ストロークやオブジェクトは全体が範囲内にある場合にのみ選択されるため、ほかのものの中から 1 つだけを選び出せます。</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>選択&#10;選択範囲&#10;範囲&#10;領域&#10;ラバーバンド&#10;なげなわ&#10;投げ縄&#10;矩形&#10;内側&#10;一部&#10;完全</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>オブジェクト全体が範囲内にある必要があるかどうか</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>範囲で選択する対象</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>ボード</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>全般</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>入力</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>レーザー ポインター</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>起動</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>ツール バー</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>1 日に 1 回、新しいリリース ビルドがあるかどうかを GitHub に問い合わせます。コンピューターの識別子は送信しません。Microsoft Store からインストールした場合は Store によって更新されるため、この問い合わせは行いません。</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>更新&#10;アップデート&#10;バージョン&#10;github&#10;ダウンロード&#10;リリース</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>新しいビルドがあるかどうかを 1 日に 1 回 GitHub に確認します</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>新しいバージョンを確認する</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>重なり順&#10;前面&#10;背面&#10;複製&#10;順序&#10;z オーダー&#10;z-order&#10;カスタム</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>前面へ移動、背面へ移動、複製</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>重なり順と複製</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>挿入&#10;図形&#10;コネクタ&#10;テキスト&#10;パレット&#10;回転&#10;ハンドル&#10;カスタム</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>[挿入] タブとパレット、図形、コネクタ、テキストのツール</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>デザイン ツール</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Whiteboard でペン、タッチ、マウス、キーボードの入力が 20 秒間ないと、フォーカスを奪わずにモニター全体に表示します。他のアプリを使用してもカウントダウンはやり直しになりません。F11 キーと Esc キーではこれまでどおり全画面表示を終了し、20 秒のカウントがやり直しになります。</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>全画面&#10;全画面表示&#10;フルスクリーン&#10;fullscreen&#10;自動&#10;アイドル&#10;無操作&#10;20 秒&#10;バックグラウンド&#10;フォーカス&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>入力が 20 秒間ないとモニター全体に表示します</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>アイドル時に全画面表示にする</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>無視</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>再帰</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>1 回</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>[無視] では、範囲で選択したとおりの選択範囲を維持します。[1 回] では、選択範囲に触れているものを 1 回だけ追加するため、画像の横のラベルも含まれます。[再帰] では、追加するものがなくなるまで繰り返すため、1 本のストロークでつながった図全体が選択されます。</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>選択&#10;選択範囲&#10;拡張&#10;接触&#10;触れている&#10;広げる&#10;再帰&#10;接続&#10;つながった&#10;隣接</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>選択範囲を触れているものまで広げるかどうか</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>接触しているものに拡張</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>選択&#10;ストローク&#10;なげなわ&#10;投げ縄&#10;範囲&#10;拡張&#10;接触&#10;カスタム</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>タップでのストローク選択、なげなわ、2 つの選択の設定</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>拡張選択</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>ペンが検出されない場合</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>[オフ] では、1 本の指はボードの画面移動に使います。[オン] では、1 本の指で現在のツールを使って描画し、ツール バーに消しゴムと画面移動が追加されます。[ペンが検出されない場合] では、Windows がペンを検出しないコンピューターでのみ指で描画します。</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>指&#10;タッチ&#10;ペン&#10;描画&#10;描く&#10;タブレット&#10;スタイラス&#10;デジタイザー</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>1 本の指で描画するか画面移動するか</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>指での描画</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>点</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>線</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>[線] または [点] では、画面上のすべての背後に薄いグリッドを描画します。エクスポート、プレビュー、エクスプローラーの縮小版には描画されません。</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>グリッド&#10;格子&#10;線&#10;点&#10;ドット&#10;背景&#10;ボード&#10;ズーム&#10;方眼紙&#10;方眼</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>ボードの背後に線または点の薄いグリッドを表示します</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>背景のグリッド</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>ズーム 100% でのピクセル数です。次の .wimport ファイルに適用され、既存のコンテナーは並べ替えられません。既定値は 32 px です。</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>インポート&#10;wimport&#10;水平&#10;横&#10;間隔&#10;すき間&#10;ピクセル&#10;レイアウト</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>1 行に並ぶインポートされたコンテナーの間隔</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>水平方向の間隔</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>ズーム 100% でのピクセル数で、前の行で最も高いアイテムの下から測ります。次の .wimport ファイルの明示的な改行と自動折り返しに適用されます。既定値は 32 px です。</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>インポート&#10;wimport&#10;垂直&#10;縦&#10;間隔&#10;すき間&#10;ピクセル&#10;行&#10;改行&#10;レイアウト</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>インポートされた行の間隔</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>垂直方向の間隔</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>オフの場合、図形、コネクタ、テキストはタブ バーの [挿入] タブから使用し、[選択] ボタンを長押しすると空いているキャンバスでのドラッグで描くものが切り替わります。オンの場合、フローティング ツール バーの [選択] の横に [挿入] ボタンが追加されてそのポップアップから同じものを使用でき、[選択] に四角形となげなわを選べる山形のボタンが付きます。</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>挿入&#10;図形&#10;ツール バー&#10;ツールバー&#10;なげなわ&#10;投げ縄&#10;選択&#10;山形&#10;シェブロン&#10;ポップアップ&#10;ボタン</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>幅の広いツール バーに [挿入] ボタンとなげなわの山形ボタンを表示します</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>ツール バーに挿入となげなわを表示する</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>オンの場合、9 種類の図形、3 種類のコネクタ、テキストをまとめたパネルが表示され、描画しながら使用できます。左端のつまみをマウス、ペン、指でドラッグすると、ウィンドウ内の好きな場所に移動できます。</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>挿入&#10;パレット&#10;図形&#10;コネクタ&#10;テキスト&#10;固定&#10;フローティング&#10;移動&#10;ドラッグ</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>図形、コネクタ、テキストを含む移動可能なパレット</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>挿入パレット</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>レーザー&#10;フェード&#10;消える&#10;減衰&#10;軌跡</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>保持時間の後、軌跡が消えるまでにかかる時間</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>フェード時間</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>ストロークごとに個別</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>ストローク間で共有</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>新しいストロークで前の軌跡を残し続けるか、新しいストローク独自のタイマーを開始するかを指定します。</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>レーザー&#10;保持&#10;共有&#10;ストローク</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>新しいストロークで前の軌跡を残し続けるかどうか</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>保持</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>レーザー&#10;減衰&#10;保持&#10;軌跡&#10;時間</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>ペンを離した後、レーザーが完全に表示されたままになる時間</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>軌跡の表示時間</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>秒</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>太い</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>細い</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>すばやくタップすると、ペンが報告する筆圧はわずかです。各オプションでは、そのタップを強いストロークの上に示しています。オプションによって軽いタップを細くする度合いが異なり、強いストロークは変わりません。</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>レーザー&#10;太さ&#10;幅&#10;筆圧&#10;圧力&#10;軌跡</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>軽いタッチをどれだけ細くするか</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>軌跡の太さ</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>Whiteboard では、選択した LiveView、または最後に移動した LiveView のソース ウィンドウに移動します。他のアプリケーションや仮想デスクトップからは、Whiteboard に戻ってその LiveView を再開します。LiveView がウィンドウを表示している間は、同じキーを使う他のアプリケーションにそのキーは渡されません。</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;ライブビュー&#10;ショートカット&#10;ホットキー&#10;キーボード&#10;キー&#10;切り替え&#10;ソース&#10;ウィンドウ&#10;戻る&#10;仮想デスクトップ&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Whiteboard と LiveView のウィンドウを切り替えます</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>ソース ウィンドウのショートカット</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>デザイン</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>授業</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>[デザイン] ではすべてのツールを使用できます。[授業] では注釈ツールとなげなわを残し、それ以外を非表示にします。[カスタム] では下のグループの設定を使用します。</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>モード&#10;授業&#10;ティーチング&#10;デザイン&#10;カスタム&#10;シンプル&#10;非表示&#10;ツール&#10;挿入</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>ボードに表示するデザイン コントロール</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>ペンもタッチスクリーンもない場合</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>[オフ] では、左ボタンはコンテナーの移動とサイズ変更に使います。[オン] では、左ボタンで現在のツールを使って描画し、ツール バーに消しゴムと画面移動が追加されます。この場合、コンテナーを移動するには Ctrl キーを押しながら左ボタンを使います。[ペンもタッチスクリーンもない場合] では、Windows がどちらも検出しないコンピューターでのみ描画します。</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>マウス&#10;描画&#10;描く&#10;ポインター&#10;ペンなし&#10;デジタイザー&#10;左ボタン&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>マウスの左ボタンの動作</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>マウスでの描画</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>他のアプリケーションがフォアグラウンドにある間はキャプチャを停止し、最後のフレームを表示したままにします。手動で一時停止した LiveView は一時停止したままです。Whiteboard のダイアログはアプリケーションの切り替えとは見なされません。</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;ライブビュー&#10;キャプチャ&#10;一時停止&#10;再開&#10;フォーカス&#10;バックグラウンド&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>戻ったときに、アクティブだった LiveView を再開します</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Whiteboard がフォーカスを失ったら一時停止する</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>レーザー</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>直線</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>バレル ボタンを押し続けるとレーザー、ストロークを始める前に押し続けると直線になります。ボタンを離すと操作が終了します。ストロークの途中で押しても直線にはなりません。ペンの反対側の端と上側のボタンは常に消去に使われます。</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>ペン&#10;バレル&#10;ボタン&#10;サイド ボタン&#10;レーザー&#10;直線&#10;線&#10;shift&#10;スタイラス&#10;消しゴム&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>バレル ボタンを押し続けたときの動作</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>ペン ボタン</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>検索をクリア</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>一致する設定はありません。</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (未接続)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>{0} の詳細</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>メイン モニター</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>設定の検索</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>基本設定</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq (ある場合)</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>プロパティ&#10;バー&#10;色&#10;太さ&#10;塗りつぶし&#10;フォント&#10;メニュー&#10;カスタム</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>選択範囲の上に表示されるバー: 色、太さ、塗りつぶし、フォント</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>プロパティ バー</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>前回アプリケーションを終了したときに開いていたボードを、そのときのズームと位置で再び開きます。オフの場合は、起動するたびに空白のボードになります。LiveView コンテナーは最後のフレームで戻り、[再接続] が必要です。</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>セッション&#10;復元&#10;再度開く&#10;自動保存&#10;回復&#10;クラッシュ&#10;起動&#10;前回</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>前回終了したときに開いていたものに戻ります</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>前回のボードを再び開く</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>オフの場合、ペンの反対側の端で消去できるため、消しゴムは指またはマウスでの描画によって追加されるときにのみツール バーに表示されます。オンの場合、ペンでも消しゴムが表示されたままになり、反対側の端がないペンで消しゴムを使うにはこれが唯一の方法です。コンパクトなレイアウトではツールの列に加わり、[デュアル パレット] ではパレットの下に表示されます。画面移動には影響せず、他の設定によって追加される場合にのみツール バーに表示されます。</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>消しゴム&#10;ツール バー&#10;ツールバー&#10;ボタン&#10;ペン&#10;消去&#10;消す&#10;消しゴムなし</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>消しゴムのないペンのためにツール バーに表示したままにします</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>消しゴムを常に表示する</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>貼り付けでは上から順に形式を試し、テキストを受け付けた最初の形式を使用します。プレーン テキストはどのテキストも受け付けるため最後にあり、コードと Markdown はそれより先に認識されます。すべての貼り付けをプレーン テキストにするには、先頭に移動します。認識されるファイル拡張子 (.dax、.sql、.kql、.txt) では、その言語が維持されます。コンテナーで手動で選択する言語は、この一覧に含まれません。</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>スニペット&#10;言語&#10;dax&#10;sql&#10;kql&#10;貼り付け&#10;形式&#10;書式&#10;テキスト&#10;順序</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>貼り付けたテキストを最初にどの形式として試すか</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>スニペット形式の順序</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>次回アプリケーションを起動したときに、現在のモニター全体に表示し、タイトルとタブを非表示にします。このセッションでも F11 キーで切り替えられます。Ctrl+F11 キーでは、モニター全体に表示せずにタイトルとタブを非表示にします。</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>全画面&#10;全画面表示&#10;フルスクリーン&#10;fullscreen&#10;f11&#10;最大化</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>起動時にモニター全体に表示し、タイトルとタブを非表示にします</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>全画面表示で起動する</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>モニター&#10;ディスプレイ&#10;cintiq&#10;wacom&#10;画面</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>起動時にウィンドウを表示するディスプレイ</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>表示するモニター</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>マウス描画がオフのときに、マウスでツール バーからツールを選択すると、マウス描画をオンにするよう提案します。提案はセッションごとに 1 回で、今後表示しないことを選択した後は表示されません。</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>マウス&#10;提案&#10;プロンプト&#10;ダイアログ&#10;ツール バー&#10;ツールバー&#10;確認</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>マウス描画がオフの間、セッションごとに 1 回確認します</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>マウスでツールを選択したらマウス描画を提案する</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>ペン ボタンに山形ボタン</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>デュアル パレット</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>サイズの横にアイコン</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>[デュアル パレット] では、両方のツールの色とサイズが表示されたままになります。その他のレイアウトでは、コンパクトなバーと 1 つのツール用のパネルを使用します。</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>ツール バー&#10;ツールバー&#10;レイアウト&#10;カリグラフィ&#10;パレット&#10;山形&#10;シェブロン</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>色とサイズの配置</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>下中央</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>[右上] では、録画中によくある発表者のピクチャ イン ピクチャの下にツール バーが収まります。</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>ツール バー&#10;ツールバー&#10;位置&#10;配置&#10;ピクチャ イン ピクチャ&#10;pip</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>ツール バーを配置する隅</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>自動 (システムの言語)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>言語&#10;ロケール&#10;日本語&#10;英語&#10;ロシア語&#10;再起動&#10;翻訳&#10;language</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>新しい言語は Whiteboard の再起動後に有効になります</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>インターフェイスの言語</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Windows がペン タブレットもタッチスクリーンも検出しない場合に、起動時にそのことを通知し、ペンの代わりにマウス描画で何ができるかを説明します。ペンかタッチスクリーンがあるコンピューターで通知が表示される場合は、オフにしてください。</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>ペン&#10;タッチ&#10;タッチスクリーン&#10;デジタイザー&#10;タブレット&#10;マウス&#10;警告&#10;通知&#10;起動</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Windows がデジタイザーを検出しない場合に起動時に通知します</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>描画に使えるデバイスがない場合に警告する</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>ひし形</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>楕円</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>平行四辺形</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>五角形</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>四角形</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>カプセル形</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>三角形</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>領域は、テキストがこのサイズで読めるようになるまで分割されます。分割できない領域は縮小され、マークが付きます。</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>テキストがこのサイズになるまで分割。できなければ縮小してマーク。</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>編集可能: 画像とテキストをオブジェクトとして配置し、インクを上に重ねます。</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>ズーム 1 でこの幅の空白があると領域を分けます。</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>ズーム 1 の画面ピクセルでこの幅の空白があると、2 つの領域が分かれます。</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>エクスポート…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>フッター: ボード名、日付、ページ</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>形式</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>領域の間隔</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>順序</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>最初に概要スライド</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>ページの内容</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>ページ サイズ</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>[画像] は正確に再現します。[編集可能] では、画像とテキスト コンテナーをオブジェクトとしてスライドに配置し、インクを 1 枚の画像としてその上に重ねます。</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>[画像] は正確に再現します。[ベクター] では、インクをパス、テキストを選択可能なテキストとして描画し、どのズームでも鮮明です。</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>プレビューを準備しています</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>スライドの内容</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>スライドのサイズ</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>スライド</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>スライド上の最小テキスト</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>テキスト コンテナーをノートに含める</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>ベクター: インクはパス、テキストは選択可能、どのズームでも鮮明。</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>GitHub で投票</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Windows でブラウザーを開けませんでした。代わりにアドレスをコピーしてください:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>フレームのタイトル</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>スライドのタイトルです。タブとエクスポートしたスライドに表示されます。</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>ボードのキャンバス</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>カリグラフィ</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>ドラッグしてパレットを移動します</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>消しゴム</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>LiveView を静止</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>LiveView のソース ウィンドウに移動</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>ソース ウィンドウに移動</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>蛍光ペン</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>挿入</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>図形を挿入します</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>レーザー ポインター</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>画面移動</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>画面移動 (H)。どのツールでも、Space キーを押し続けるか、右ボタンか中央ボタンでドラッグすると画面を移動できます</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>ペン</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>これらのツールを [挿入] の行に戻します</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>四角形またはなげなわ</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>LiveView を再開</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>選択。長押しするか、もう一度タップするとなげなわ</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>スニペットの種類</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>パスをコピー</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>一部のファイルをインポートできませんでした</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>次のファイルは見つからないか読み取れなかったため、スキップされました。</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>今後このメッセージを表示しない</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>マウスで描画しますか?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>マウス モードを有効にする</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard はペンとタッチスクリーン向けに設計されています。マウスを使用したい場合は、基本設定でマウス描画をオンにできます。</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>オンにすると、左ボタンで選択したツールを使用し、Ctrl キーを押しながら左ボタンを使うとコンテナーを移動またはサイズ変更できます。画面を移動するには、右ボタンか中央ボタンでドラッグするか、Space キーを押しながらドラッグするか、H キーを押して画面移動ツールを使います。マウスは筆圧を報告しないため、インクは均一の太さで描画されます。ペンの動作は何も変わりません。</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>マウスは筆圧を報告しないため、線は均一の太さで描画されます。カリグラフィだけは速度によって太さが決まるため、太さが変化します。ペンを使うと、筆圧、後端の消しゴム、手のひらの誤認識防止、タップした場合の動作を示すホバー インジケーターが使えるようになります。</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>今後表示しない</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>ペンまたはタッチスクリーンが見つかりません</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard はペンや指で描画するために作られています。Windows では、このコンピューターにペン タブレットもタッチスクリーンも検出されていません。</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>各スライドをフレームで囲む</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>PNG として取り込むスライドの横方向のピクセル数を変更します</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>PowerPoint のインポート</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>非表示のスライドを含める</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>レイアウト</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>PNG の解像度:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>バージョン情報</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>SQLBI Whiteboard について</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>フレームを追加します。フレームはボード上に描くスライドで、エクスポートではそのまま使用されます</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>PowerPoint デッキ、画像、.wimport レシピをこのボードに追加します</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>LiveView を追加</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>矢印</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>前面へ</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>選択したコンテナーを最前面へ移動します</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>選択範囲を 1 つ前面へ移動します</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>最前面へ</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>キャンバスのみ</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>ストロークを消去</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>ボードをクリックしてラベルを入力します</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>曲線</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>デザイン</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>ひし形</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>切断</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>選択した LiveView を切断します。最後のフレームは残ります。[再接続] でライブ フィードに戻ります。</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして四角形を描きます</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして三角形を描きます</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>ボード上をドラッグしてカプセル形を描きます</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして五角形を描きます</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして平行四辺形を描きます</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>ボード上をドラッグしてひし形を描きます</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして角丸四角形を描きます</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして線を描きます</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして曲線矢印を描きます</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>ボード上をドラッグしてブロック矢印を描きます</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして楕円を描きます</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>ボード上をドラッグして矢印を描きます</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>編集(_E)</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>楕円</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>PowerPoint または PDF にエクスポート</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>ファイル(_F)</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>フレーム</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>静止</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>選択した LiveView を静止または再開します</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>全画面表示</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>全画面表示</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>グリッド</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>ヘルプ(_H)</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>フレームとそのタイトルを非表示にします</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>ウィンドウ サイズはそのままでタイトルとタブを非表示にします</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>挿入(_I)</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>これらのツールを移動できるパレットに配置します</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>線</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>新規</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>後で</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>パレット</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>平行四辺形</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>貼り付け</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>貼り付け</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>五角形</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>基本設定</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>再接続</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>選択した LiveView を再接続します</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>四角形</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>やり直し</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>やり直し</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>ボードからすべてのインク ストロークを削除します</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>角丸</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>背面へ</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>選択したコンテナーを最背面へ移動します</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>選択範囲を 1 つ背面へ移動します</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>最背面へ</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>ボードの背景に薄いグリッドを表示します</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>フレーム表示</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>カプセル</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>テキスト</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>三角形</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>デザイン ツールをオンにします</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>元に戻す</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>表示(_V)</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>ペンまたはカリグラフィ</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>変更を破棄</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>次回のために保持</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>ファイルはそのままにします。このボードは次回の起動時に戻ります。</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>変更を破棄し、ファイルを最後に保存した状態のままにします。</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>保存されていない変更</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>SQLBI Whiteboard {0} が利用可能です。</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1}%</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

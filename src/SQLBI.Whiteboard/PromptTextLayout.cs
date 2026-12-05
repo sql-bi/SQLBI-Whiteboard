@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Windows;
 using System.Windows.Media;
 using SQLBI.Whiteboard.Core.Model;
@@ -60,6 +59,6 @@ internal sealed class PromptTextLayout
     }
 
     private static FormattedText Format(string text, double fontSize, double pixelsPerDip, Brush foreground) =>
-        new(string.IsNullOrEmpty(text) ? " " : text, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
+        new(string.IsNullOrEmpty(text) ? " " : text, App.DocumentTextCulture, FlowDirection.LeftToRight,
             Typeface, fontSize, foreground, pixelsPerDip);
 }

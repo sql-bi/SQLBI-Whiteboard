@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Text;
 using System.Windows;
 using System.Windows.Media;
@@ -6,6 +5,7 @@ using Markdig.Extensions.Tables;
 using Markdig.Syntax;
 using Markdig.Syntax.Inlines;
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -163,7 +163,7 @@ internal sealed class MarkdownTextLayout
         }
         else
         {
-            var notice = PlainText(diagram?.Error ?? "Rendering Mermaid diagram…", 14);
+            var notice = PlainText(diagram?.Error ?? UiStrings.Get("Mermaid_RenderingStatus"), 14);
             notice.MaxTextWidth = Math.Max(1, width - 20);
             context.DrawText(notice, new Point(10, 10));
             var code = PlainText(source, 12, monospace: true);
@@ -295,7 +295,7 @@ internal sealed class MarkdownTextLayout
                 style = style with { Link = !link.IsImage };
                 if (link.IsImage)
                 {
-                    text.Append("[Image: ");
+                    text.Append(UiStrings.Get("TextContainer_ImagePlaceholder"));
                     foreach (var child in link) Append(child, style, text, runs);
                     text.Append(']');
                     return;
@@ -314,7 +314,7 @@ internal sealed class MarkdownTextLayout
     }
 
     private static FormattedText PlainText(string text, double size, bool monospace = false) => new(
-        string.IsNullOrEmpty(text) ? " " : text, CultureInfo.CurrentUICulture, FlowDirection.LeftToRight,
+        string.IsNullOrEmpty(text) ? " " : text, App.DocumentTextCulture, FlowDirection.LeftToRight,
         new Typeface(monospace ? "Consolas" : "Segoe UI"), size, Ink, 1);
 
     private static void DrawAt(DrawingContext context, DrawingGroup drawing, double x, double y)

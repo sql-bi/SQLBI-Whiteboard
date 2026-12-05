@@ -6,6 +6,7 @@ using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
 using SQLBI.Whiteboard.Core.Viewport;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -775,8 +776,8 @@ internal sealed class BoardSurface : FrameworkElement
         var tab = ToScreenRectangle(frame.TabRect(camera.Zoom), camera);
         drawingContext.DrawRectangle(FrameBrush, null, tab);
         var title = new FormattedText(
-            string.IsNullOrWhiteSpace(frame.Title) ? "Slide" : frame.Title,
-            System.Globalization.CultureInfo.CurrentUICulture,
+            string.IsNullOrWhiteSpace(frame.Title) ? UiStrings.Get("Board_FrameFallbackTitle") : frame.Title,
+            App.DocumentTextCulture,
             FlowDirection.LeftToRight,
             FrameTypeface,
             12,

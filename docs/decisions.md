@@ -1041,6 +1041,64 @@ network requests, so a diagram's source does not leave the PC.
 
 ---
 
+## 35. The interface is localized, and everything behind it stays in English
+
+**Implemented in 1.8.0.** It started from community pull request #197, which added Russian.
+
+What a person sees in the application is translated: menus, tabs, toolbars, tooltips,
+dialogs, Preferences, status and error messages, accessible names, and the PDF footer.
+Everything behind it stays in English: code, comments, logs, and exception messages, so a
+report from any interface language can be read and searched. The site, the guide,
+`CHANGELOG.md`, and the README stay in English, because they change with every release and
+translating them would multiply the writing each release needs. The MSI setup dialogs stay
+in English, because the MSI language takes part in upgrade detection.
+
+- **A language is a resource file.** `Localization/Strings.<culture>.resx` in
+  SQLBI.Whiteboard.Core is the whole of a language. The build records the cultures it finds
+  in the assembly, the signing step and the MSIX manifest find the satellite folders that
+  hold `SQLBI.Whiteboard.Core.resources.dll`, and the smoke tests check every recorded
+  language, so none of them names a language. .NET's own satellite folders in the publish
+  output are not counted. A language whose plural rule is not in `PluralRules` adds a case
+  there.
+- **The language follows Windows unless one is chosen.** **Interface language** in
+  Preferences stores a culture name, or nothing for Automatic, and applies at the next
+  start. Automatic keeps Windows' own culture whenever resource fallback reaches a shipped
+  language from it, so Portuguese (Portugal) is served by `pt` while Chinese (Traditional)
+  is not served by `zh-Hans`, and falls back to English otherwise. Numbers and dates follow
+  the Windows region in every interface language.
+- **An untranslated string shows in English and does not fail the build.** A change to the
+  English text does not have to wait for every translation. The smoke test reports what
+  each language is missing, and fails on what a translation can break: a key English does
+  not have, an empty value, different format arguments, or changed file dialog patterns.
+- **An error a person acts on carries a translation beside its English message.**
+  `WithUserMessage` attaches the interface-language sentence to the exception, and the
+  dialogs show it. Messages that only tell support what went wrong, such as a damaged
+  board archive, are shown in English under a translated dialog title.
+- **Counted strings follow the CLDR plural rules.** `UiStrings.FormatCount` picks
+  `<key>_One`, `_Few`, `_Many` and so on from the language's rule and falls back to
+  `_Other`. English has `_One` and `_Other`.
+- **Shortcuts are not part of the translated text.** A tooltip stores the command alone,
+  and the shortcut is added through a translatable `{0} ({1})` pattern. The key names Ctrl,
+  Shift, Alt, Delete, and Esc are resources, because German keyboards print Strg and Entf.
+  The single letters that run commands while a tab strip is open are physical keys, so they
+  do not change with the language.
+- **Text Whiteboard writes into content follows the interface language.** The PDF footer
+  and default title, and the placeholder text that Microsoft Whiteboard import puts on a
+  board, are written in the language Whiteboard runs in at that moment, and do not change
+  if the language changes later.
+- **Fourteen languages besides English shipped together, and native speakers review them
+  after release.** Russian came with #197. Italian, Ukrainian, Spanish, Portuguese (Brazilian
+  text, shipped as `pt`), German, French, Japanese, Chinese (Simplified), Korean, Polish,
+  Dutch, Turkish, and Czech were translated by machine from the English. They were released
+  rather than held back, because a released language is how people who speak it find it and
+  report what reads wrong; the release notes say so and ask for GitHub issues. Japanese,
+  Chinese, and Korean still need a check of the fonts the PDF writer uses. Right-to-left
+  languages are out of scope, because they need layout work beyond translation.
+- **Russian is released only together with Ukrainian.** A Russian resource file can exist
+  on a branch, but a release that offers Russian also offers Ukrainian.
+
+---
+
 ## Open questions
 
 - arm64 is not built; add it if Surface devices matter for a pen application.

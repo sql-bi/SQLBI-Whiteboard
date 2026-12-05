@@ -1,4 +1,3 @@
-using System.Globalization;
 using System.Windows;
 using System.Windows.Media;
 using SQLBI.Whiteboard.Core.Model;
@@ -72,7 +71,7 @@ internal static class LabelVisual
     {
         var formatted = new FormattedText(
             string.IsNullOrEmpty(text) ? EmptyPlaceholder : text,
-            CultureInfo.CurrentUICulture,
+            App.DocumentTextCulture,
             FlowDirection.LeftToRight,
             TypefaceFor(fontFamily, bold, italic),
             Math.Max(1, fontSize),

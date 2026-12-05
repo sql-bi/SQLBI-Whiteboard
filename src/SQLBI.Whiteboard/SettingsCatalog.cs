@@ -1,4 +1,6 @@
+using System.Globalization;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -59,7 +61,16 @@ internal sealed class SettingChoice
 {
     public required string Id { get; init; }
 
-    public required string Title { get; init; }
+    /// <summary>The resource with the title. Null when <see cref="Text"/> is set.</summary>
+    public string? TitleKey { get; init; }
+
+    /// <summary>A title that is the same in every interface language, such as a language's own name.</summary>
+    public string? Text { get; init; }
+
+    public string Title => TitleFor(CultureInfo.CurrentUICulture);
+
+    public string TitleFor(CultureInfo culture) =>
+        Text ?? UiStrings.Get(TitleKey ?? throw new InvalidOperationException($"Choice {Id} has no title."), culture);
 
     public bool IsSeparator { get; init; }
 
@@ -72,14 +83,18 @@ internal sealed class SettingDescriptor
 
     public required string Category { get; init; }
 
-    public required string Title { get; init; }
+    public required string TitleKey { get; init; }
+
+    public string Title => UiStrings.Get(TitleKey);
 
     /// <summary>
     /// The one line that is always on the row, under the title. It has to say
     /// what the setting is for in a single line at the dialog's width, because
     /// nothing else about the setting is visible until someone asks for it.
     /// </summary>
-    public required string Summary { get; init; }
+    public required string SummaryKey { get; init; }
+
+    public string Summary => UiStrings.Get(SummaryKey);
 
     /// <summary>
     /// The reasoning, the defaults, and the consequences - everything that will
@@ -87,9 +102,11 @@ internal sealed class SettingDescriptor
     /// setting whose summary is the whole story, and such a row has no
     /// disclosure at all.
     /// </summary>
-    public string Description { get; init; } = string.Empty;
+    public string? DescriptionKey { get; init; }
 
-    public required string[] Keywords { get; init; }
+    public string Description => DescriptionKey is { } key ? UiStrings.Get(key) : string.Empty;
+
+    public required string KeywordsKey { get; init; }
 
     public required SettingEditorKind Editor { get; init; }
 
@@ -103,7 +120,9 @@ internal sealed class SettingDescriptor
 
     public double LargeChange { get; init; } = 10;
 
-    public string Unit { get; init; } = string.Empty;
+    public string? UnitKey { get; init; }
+
+    public string Unit => UnitKey is { } key ? UiStrings.Get(key) : string.Empty;
 
     public bool HideInStore { get; init; }
 
@@ -127,6 +146,7 @@ internal static class SettingsCatalog
 {
     public static class Ids
     {
+        public const string UiLanguage = "general.uiLanguage";
         public const string Mode = "mode.mode";
         public const string DesignTools = "mode.designTools";
         public const string PropertyBar = "mode.propertyBar";
@@ -180,23 +200,28 @@ internal static class SettingsCatalog
     /// </summary>
     private static readonly SettingChoice[] OffOn =
     [
-        new() { Id = BooleanChoice.Off, Title = "Off" },
-        new() { Id = BooleanChoice.On, Title = "On" },
+        new() { Id = BooleanChoice.Off, TitleKey = "Settings_Boolean_Off" },
+        new() { Id = BooleanChoice.On, TitleKey = "Settings_Boolean_On" },
     ];
 
-    public const string Mode = "Mode";
-    public const string Startup = "Startup";
-    public const string Input = "Input";
-    public const string Selection = "Selection";
-    public const string Board = "Board";
-    public const string Import = "Import";
-    public const string LiveView = "Live View";
-    public const string Laser = "Laser pointer";
-    public const string Toolbar = "Toolbar";
-    public const string Updates = "Updates";
+    public const string General = nameof(General);
+    public const string Mode = nameof(Mode);
+    public const string Startup = nameof(Startup);
+    public const string Input = nameof(Input);
+    public const string Selection = nameof(Selection);
+    public const string Board = nameof(Board);
+    public const string Import = nameof(Import);
+    public const string LiveView = nameof(LiveView);
+    public const string Laser = nameof(Laser);
+    public const string Toolbar = nameof(Toolbar);
+    public const string Updates = nameof(Updates);
 
     public static IReadOnlyList<string> Categories { get; } =
-        [Mode, Startup, Input, Selection, Board, Import, LiveView, Laser, Toolbar, Updates];
+        [General, Mode, Startup, Input, Selection, Board, Import, LiveView, Laser, Toolbar, Updates];
+
+    private static string CategoryKey(string category) => $"Settings_Category_{category}";
+
+    public static string CategoryTitle(string category) => UiStrings.Get(CategoryKey(category));
 
     /// <summary>
     /// Whether a group switch can be used: only while the mode is Custom, which
@@ -220,27 +245,47 @@ internal static class SettingsCatalog
     [
         new()
         {
-            Id = Ids.Mode,
-            Category = Mode,
-            Title = "Mode",
-            Summary = "Which of the design controls the board offers",
-            Description = "Design offers every tool. Teaching keeps the annotation tools and the lasso, and hides the rest. Custom uses the groups below.",
-            Keywords = ["mode", "teaching", "design", "custom", "simple", "hide", "tools", "insert"],
+            Id = Ids.UiLanguage,
+            Category = General,
+            TitleKey = "Settings_UiLanguage_Title",
+            SummaryKey = "Settings_UiLanguage_Summary",
+            KeywordsKey = "Settings_UiLanguage_Keywords",
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                new() { Id = nameof(BoardMode.Teaching), Title = "Teaching" },
-                new() { Id = nameof(BoardMode.Design), Title = "Design" },
-                new() { Id = nameof(BoardMode.Custom), Title = "Custom" },
+                .. UiLanguageSelection.SupportedLanguages
+                    .Select(language => new SettingChoice
+                    {
+                        Id = language.Name,
+                        Text = UiLanguageSelection.DisplayName(language),
+                    })
+                    .OrderBy(choice => choice.Text, StringComparer.InvariantCultureIgnoreCase),
+                new() { Id = UiLanguageSelection.Automatic, TitleKey = "Settings_UiLanguage_Choice_Automatic" },
+            ],
+        },
+        new()
+        {
+            Id = Ids.Mode,
+            Category = Mode,
+            TitleKey = "Settings_Mode_Title",
+            SummaryKey = "Settings_Mode_Summary",
+            DescriptionKey = "Settings_Mode_Description",
+            KeywordsKey = "Settings_Mode_Keywords",
+            Editor = SettingEditorKind.EnumChoice,
+            Choices =
+            [
+                new() { Id = nameof(BoardMode.Teaching), TitleKey = "Settings_Mode_Choice_Teaching" },
+                new() { Id = nameof(BoardMode.Design), TitleKey = "Settings_Mode_Choice_Design" },
+                new() { Id = nameof(BoardMode.Custom), TitleKey = "Settings_Mode_Choice_Custom" },
             ],
         },
         new()
         {
             Id = Ids.DesignTools,
             Category = Mode,
-            Title = "Design tools",
-            Summary = "Insert tab and palette, shape, connector, and text tools",
-            Keywords = ["insert", "shape", "connector", "text", "palette", "rotation", "handle", "custom"],
+            TitleKey = "Settings_DesignTools_Title",
+            SummaryKey = "Settings_DesignTools_Summary",
+            KeywordsKey = "Settings_DesignTools_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             EnabledWhen = IsCustom,
@@ -249,9 +294,9 @@ internal static class SettingsCatalog
         {
             Id = Ids.PropertyBar,
             Category = Mode,
-            Title = "Property bar",
-            Summary = "The bar above a selection: color, thickness, fill, and font",
-            Keywords = ["property", "bar", "color", "thickness", "fill", "font", "menu", "custom"],
+            TitleKey = "Settings_PropertyBar_Title",
+            SummaryKey = "Settings_PropertyBar_Summary",
+            KeywordsKey = "Settings_PropertyBar_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             EnabledWhen = IsCustom,
@@ -260,9 +305,9 @@ internal static class SettingsCatalog
         {
             Id = Ids.ExtendedSelection,
             Category = Mode,
-            Title = "Extended selection",
-            Summary = "Tap-selecting strokes, the lasso, two Selection settings",
-            Keywords = ["selection", "stroke", "lasso", "area", "extend", "touching", "custom"],
+            TitleKey = "Settings_ExtendedSelection_Title",
+            SummaryKey = "Settings_ExtendedSelection_Summary",
+            KeywordsKey = "Settings_ExtendedSelection_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             EnabledWhen = IsCustom,
@@ -271,9 +316,9 @@ internal static class SettingsCatalog
         {
             Id = Ids.DepthAndDuplicate,
             Category = Mode,
-            Title = "Depth and duplicate",
-            Summary = "Bring forward, Send backward, and Duplicate",
-            Keywords = ["depth", "forward", "backward", "duplicate", "order", "z-order", "custom"],
+            TitleKey = "Settings_DepthAndDuplicate_Title",
+            SummaryKey = "Settings_DepthAndDuplicate_Summary",
+            KeywordsKey = "Settings_DepthAndDuplicate_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             EnabledWhen = IsCustom,
@@ -282,132 +327,131 @@ internal static class SettingsCatalog
         {
             Id = Ids.StartupMonitor,
             Category = Startup,
-            Title = "Open on",
-            Summary = "Which display the window uses at launch",
-            Keywords = ["monitor", "display", "cintiq", "wacom", "screen"],
+            TitleKey = "Settings_StartupMonitor_Title",
+            SummaryKey = "Settings_StartupMonitor_Summary",
+            KeywordsKey = "Settings_StartupMonitor_Keywords",
             Editor = SettingEditorKind.MonitorChoice,
         },
         new()
         {
             Id = Ids.StartFullScreen,
             Category = Startup,
-            Title = "Start full screen",
-            Summary = "Fill the monitor and hide the chrome at launch",
-            Description = "Fill the current monitor and hide the title and tabs the next time the application starts. F11 still toggles this session. Ctrl+F11 hides chrome without filling the monitor.",
-            Keywords = ["fullscreen", "full screen", "f11", "maximize"],
+            TitleKey = "Settings_StartFullScreen_Title",
+            SummaryKey = "Settings_StartFullScreen_Summary",
+            DescriptionKey = "Settings_StartFullScreen_Description",
+            KeywordsKey = "Settings_StartFullScreen_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
         },
         new()
         {
             Id = Ids.EnableAutoFullScreen,
             Category = Startup,
-            Title = "Go full screen when idle",
-            Summary = "Fill the monitor after 20 seconds without input",
-            Description = "After 20 seconds without pen, touch, mouse, or keyboard input in Whiteboard, fill the monitor without taking focus. Using another app does not restart the countdown. F11 and Escape leave full screen as usual and restart the 20 seconds.",
-            Keywords = ["fullscreen", "full screen", "automatic", "idle", "inactivity", "20 seconds", "background", "focus", "f11"],
+            TitleKey = "Settings_EnableAutoFullScreen_Title",
+            SummaryKey = "Settings_EnableAutoFullScreen_Summary",
+            DescriptionKey = "Settings_EnableAutoFullScreen_Description",
+            KeywordsKey = "Settings_EnableAutoFullScreen_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
         },
         new()
         {
             Id = Ids.RestoreLastSession,
             Category = Startup,
-            Title = "Reopen the last board",
-            Summary = "Come back to whatever was open when you last closed",
-            Description = "Come back to the board that was open the last time the application closed, at the zoom and position you left it; off, every start gives you a blank board. A LiveView container returns as its last frame and needs Reconnect.",
-            Keywords = ["session", "restore", "reopen", "autosave", "recover", "crash", "startup", "last"],
+            TitleKey = "Settings_RestoreLastSession_Title",
+            SummaryKey = "Settings_RestoreLastSession_Summary",
+            DescriptionKey = "Settings_RestoreLastSession_Description",
+            KeywordsKey = "Settings_RestoreLastSession_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
         },
         new()
         {
             Id = Ids.WarnWhenNoDigitizer,
             Category = Startup,
-            Title = "Warn when there is nothing to draw with",
-            Summary = "Say so at startup when Windows reports no digitizer",
-            Description = "Say so at startup when Windows reports neither a pen tablet nor a touchscreen, and say what Mouse drawing gives you in place of a pen. Turn it off if the notice appears on a machine that does have one.",
-            Keywords = ["pen", "touch", "touchscreen", "digitizer", "tablet", "mouse", "warning", "notice", "startup"],
+            TitleKey = "Settings_WarnWhenNoDigitizer_Title",
+            SummaryKey = "Settings_WarnWhenNoDigitizer_Summary",
+            DescriptionKey = "Settings_WarnWhenNoDigitizer_Description",
+            KeywordsKey = "Settings_WarnWhenNoDigitizer_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
         },
         new()
         {
             Id = Ids.FingerMode,
             Category = Input,
-            Title = "Finger drawing",
-            Summary = "Whether one finger draws or pans",
-            Description = "Off keeps one finger for panning the board. On makes one finger draw with the current tool and puts Eraser and Pan on the toolbar. When no pen is detected draws only on a machine where Windows reports no pen.",
-            Keywords = ["finger", "touch", "pen", "draw", "tablet", "stylus", "digitizer"],
+            TitleKey = "Settings_FingerMode_Title",
+            SummaryKey = "Settings_FingerMode_Summary",
+            DescriptionKey = "Settings_FingerMode_Description",
+            KeywordsKey = "Settings_FingerMode_Keywords",
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Settings.FingerMode.WhenNoPen), Title = "When no pen is detected" },
-                new() { Id = nameof(Core.Settings.FingerMode.Off), Title = "Off" },
-                new() { Id = nameof(Core.Settings.FingerMode.On), Title = "On" },
+                new() { Id = nameof(Core.Settings.FingerMode.WhenNoPen), TitleKey = "Settings_FingerMode_Choice_WhenNoPen" },
+                new() { Id = nameof(Core.Settings.FingerMode.Off), TitleKey = "Settings_FingerMode_Choice_Off" },
+                new() { Id = nameof(Core.Settings.FingerMode.On), TitleKey = "Settings_FingerMode_Choice_On" },
             ],
         },
         new()
         {
             Id = Ids.MouseMode,
             Category = Input,
-            Title = "Mouse drawing",
-            Summary = "What the left mouse button does",
-            Description = "Off keeps the left button for moving and resizing containers. On makes it draw with the current tool and puts Eraser and Pan on the toolbar; Ctrl and the left button then move a container. When there is no pen or touchscreen draws only on a machine where Windows reports neither.",
-            Keywords = ["mouse", "draw", "drawing", "pointer", "no pen", "digitizer", "left button", "ctrl"],
+            TitleKey = "Settings_MouseMode_Title",
+            SummaryKey = "Settings_MouseMode_Summary",
+            DescriptionKey = "Settings_MouseMode_Description",
+            KeywordsKey = "Settings_MouseMode_Keywords",
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Settings.MouseMode.WhenNoDigitizer), Title = "When there is no pen or touchscreen" },
-                new() { Id = nameof(Core.Settings.MouseMode.Off), Title = "Off" },
-                new() { Id = nameof(Core.Settings.MouseMode.On), Title = "On" },
+                new() { Id = nameof(Core.Settings.MouseMode.WhenNoDigitizer), TitleKey = "Settings_MouseMode_Choice_WhenNoDigitizer" },
+                new() { Id = nameof(Core.Settings.MouseMode.Off), TitleKey = "Settings_MouseMode_Choice_Off" },
+                new() { Id = nameof(Core.Settings.MouseMode.On), TitleKey = "Settings_MouseMode_Choice_On" },
             ],
         },
         new()
         {
             Id = Ids.SuggestMouseMode,
             Category = Input,
-            Title = "Offer mouse drawing when the mouse picks a tool",
-            Summary = "Ask once a session while mouse drawing is off",
-            Description = "With Mouse drawing off, choosing a tool from the toolbar with the mouse offers to turn it on. Asked once a session, and not again once the offer has been declined for good.",
-            Keywords = ["mouse", "offer", "prompt", "dialog", "toolbar", "suggest", "ask"],
+            TitleKey = "Settings_SuggestMouseMode_Title",
+            SummaryKey = "Settings_SuggestMouseMode_Summary",
+            DescriptionKey = "Settings_SuggestMouseMode_Description",
+            KeywordsKey = "Settings_SuggestMouseMode_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
         },
         new()
         {
             Id = Ids.PenButton,
             Category = Input,
-            Title = "Pen button",
-            Summary = "What holding the barrel button does",
-            Description = "Hold the barrel button for Laser, or hold it before starting a stroke for Straight line. Releasing it ends the action; pressing it mid-stroke does not start Straight line. The reverse end and upper button always erase.",
-            Keywords = ["pen", "barrel", "button", "laser", "straight", "line", "shift", "stylus", "eraser", "wacom", "cintiq"],
+            TitleKey = "Settings_PenButton_Title",
+            SummaryKey = "Settings_PenButton_Summary",
+            DescriptionKey = "Settings_PenButton_Description",
+            KeywordsKey = "Settings_PenButton_Keywords",
             Editor = SettingEditorKind.PenButtonChoice,
             Choices =
             [
-                new() { Id = nameof(PenButtonAction.Laser), Title = "Laser" },
-                new() { Id = nameof(PenButtonAction.StraightLine), Title = "Straight line" },
+                new() { Id = nameof(PenButtonAction.Laser), TitleKey = "Settings_PenButton_Choice_Laser" },
+                new() { Id = nameof(PenButtonAction.StraightLine), TitleKey = "Settings_PenButton_Choice_StraightLine" },
             ],
         },
         new()
         {
             Id = Ids.SnippetFormatOrder,
             Category = Input,
-            Title = "Snippet format order",
-            Summary = "Which format pasted text is tried as first",
-            Description = "Paste tries formats from top to bottom and uses the first that accepts the text. Plain text accepts any text and comes last, so code and Markdown are recognized before it. Put it first to keep every paste plain. Recognized file extensions (.dax, .sql, .kql, .txt) keep their language. Languages you choose by hand on a container are not in this list.",
-            Keywords =
-                ["snippet", "language", "dax", "sql", "kql", "paste", "format", "text", "order"],
+            TitleKey = "Settings_SnippetFormatOrder_Title",
+            SummaryKey = "Settings_SnippetFormatOrder_Summary",
+            DescriptionKey = "Settings_SnippetFormatOrder_Description",
+            KeywordsKey = "Settings_SnippetFormatOrder_Keywords",
             Editor = SettingEditorKind.OrderedList,
         },
         new()
         {
             Id = Ids.AreaSelection,
             Category = Selection,
-            Title = "Area selects",
-            Summary = "Whether an object has to be wholly inside the area",
-            Description = "Objects partly inside selects anything the area touches, so a quick sweep picks up a whole diagram. Only objects fully inside selects a stroke or an object only when all of it is inside, so you can pick one thing out from among others.",
-            Keywords = ["select", "selection", "area", "rubber", "band", "lasso", "marquee", "inside", "partly", "fully"],
+            TitleKey = "Settings_AreaSelection_Title",
+            SummaryKey = "Settings_AreaSelection_Summary",
+            DescriptionKey = "Settings_AreaSelection_Description",
+            KeywordsKey = "Settings_AreaSelection_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Model.AreaSelection.PartlyInside), Title = "Objects partly inside" },
-                new() { Id = nameof(Core.Model.AreaSelection.FullyInside), Title = "Only objects fully inside" },
+                new() { Id = nameof(Core.Model.AreaSelection.PartlyInside), TitleKey = "Settings_AreaSelection_Choice_PartlyInside" },
+                new() { Id = nameof(Core.Model.AreaSelection.FullyInside), TitleKey = "Settings_AreaSelection_Choice_FullyInside" },
             ],
             VisibleWhen = HasExtendedSelection,
         },
@@ -415,16 +459,16 @@ internal static class SettingsCatalog
         {
             Id = Ids.ExtendSelection,
             Category = Selection,
-            Title = "Extend to touching",
-            Summary = "Whether the selection grows to what it touches",
-            Description = "Ignore keeps the selection the area made. Single also adds what touches the selection once, so a label beside a picture is included. Recursive repeats until nothing more is added, so one stroke selects the whole connected diagram.",
-            Keywords = ["select", "selection", "extend", "touching", "grow", "recursive", "connected", "neighbour", "neighbor"],
+            TitleKey = "Settings_ExtendSelection_Title",
+            SummaryKey = "Settings_ExtendSelection_Summary",
+            DescriptionKey = "Settings_ExtendSelection_Description",
+            KeywordsKey = "Settings_ExtendSelection_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Model.ExtendSelection.Ignore), Title = "Ignore" },
-                new() { Id = nameof(Core.Model.ExtendSelection.Single), Title = "Single" },
-                new() { Id = nameof(Core.Model.ExtendSelection.Recursive), Title = "Recursive" },
+                new() { Id = nameof(Core.Model.ExtendSelection.Ignore), TitleKey = "Settings_ExtendSelection_Choice_Ignore" },
+                new() { Id = nameof(Core.Model.ExtendSelection.Single), TitleKey = "Settings_ExtendSelection_Choice_Single" },
+                new() { Id = nameof(Core.Model.ExtendSelection.Recursive), TitleKey = "Settings_ExtendSelection_Choice_Recursive" },
             ],
             VisibleWhen = HasExtendedSelection,
         },
@@ -432,186 +476,189 @@ internal static class SettingsCatalog
         {
             Id = Ids.Grid,
             Category = Board,
-            Title = "Background grid",
-            Summary = "A faint grid of lines or dots behind the board",
-            Description = "Lines or Dots draw a faint grid under everything on screen, and never in an export, a preview, or the Explorer thumbnail.",
-            Keywords = ["grid", "lines", "dots", "background", "board", "zoom", "graph paper", "squared"],
+            TitleKey = "Settings_Grid_Title",
+            SummaryKey = "Settings_Grid_Summary",
+            DescriptionKey = "Settings_Grid_Description",
+            KeywordsKey = "Settings_Grid_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices =
             [
-                new() { Id = nameof(GridStyle.Off), Title = "Off" },
-                new() { Id = nameof(GridStyle.Lines), Title = "Lines" },
-                new() { Id = nameof(GridStyle.Dots), Title = "Dots" },
+                new() { Id = nameof(GridStyle.Off), TitleKey = "Settings_Grid_Choice_Off" },
+                new() { Id = nameof(GridStyle.Lines), TitleKey = "Settings_Grid_Choice_Lines" },
+                new() { Id = nameof(GridStyle.Dots), TitleKey = "Settings_Grid_Choice_Dots" },
             ],
         },
         new()
         {
             Id = Ids.ImportHorizontalSpacing,
             Category = Import,
-            Title = "Horizontal spacing",
-            Summary = "Space between imported containers in a row",
-            Description = "Pixels at 100% zoom. Applies to the next .wimport file, without rearranging existing containers. The default is 32 px.",
-            Keywords = ["import", "wimport", "horizontal", "spacing", "gap", "pixels", "layout"],
+            TitleKey = "Settings_ImportHorizontalSpacing_Title",
+            SummaryKey = "Settings_ImportHorizontalSpacing_Summary",
+            DescriptionKey = "Settings_ImportHorizontalSpacing_Description",
+            KeywordsKey = "Settings_ImportHorizontalSpacing_Keywords",
             Editor = SettingEditorKind.DoubleRange,
             Minimum = ImportSettings.MinimumSpacing,
             Maximum = ImportSettings.MaximumSpacing,
-            Unit = "px",
+            UnitKey = "Settings_ImportHorizontalSpacing_Unit",
         },
         new()
         {
             Id = Ids.ImportVerticalSpacing,
             Category = Import,
-            Title = "Vertical spacing",
-            Summary = "Space between imported rows",
-            Description = "Pixels at 100% zoom, measured below the tallest item in the previous row. Applies to explicit line breaks and automatic wrapping in the next .wimport file. The default is 32 px.",
-            Keywords = ["import", "wimport", "vertical", "spacing", "gap", "pixels", "row", "line", "layout"],
+            TitleKey = "Settings_ImportVerticalSpacing_Title",
+            SummaryKey = "Settings_ImportVerticalSpacing_Summary",
+            DescriptionKey = "Settings_ImportVerticalSpacing_Description",
+            KeywordsKey = "Settings_ImportVerticalSpacing_Keywords",
             Editor = SettingEditorKind.DoubleRange,
             Minimum = ImportSettings.MinimumSpacing,
             Maximum = ImportSettings.MaximumSpacing,
-            Unit = "px",
+            UnitKey = "Settings_ImportVerticalSpacing_Unit",
         },
         new()
         {
             Id = Ids.PauseLiveViewsWhenUnfocused,
             Category = LiveView,
-            Title = "Pause when Whiteboard loses focus",
-            Summary = "Resume previously active LiveViews when you return",
-            Description = "Stops capture while another application is in the foreground and keeps the last frame visible. LiveViews you paused manually stay paused. Whiteboard dialogs do not count as switching applications.",
-            Keywords = ["liveview", "live view", "capture", "pause", "resume", "focus", "background", "GPU"],
+            TitleKey = "Settings_PauseLiveViewsWhenUnfocused_Title",
+            SummaryKey = "Settings_PauseLiveViewsWhenUnfocused_Summary",
+            DescriptionKey = "Settings_PauseLiveViewsWhenUnfocused_Description",
+            KeywordsKey = "Settings_PauseLiveViewsWhenUnfocused_Keywords",
             Editor = SettingEditorKind.BooleanCheckbox,
         },
         new()
         {
             Id = Ids.LiveViewShortcut,
             Category = LiveView,
-            Title = "Source window shortcut",
-            Summary = "Switch between Whiteboard and a LiveView's window",
-            Description = "In Whiteboard, goes to the source window of the selected LiveView, or of the last one visited. From any other application or virtual desktop, returns to Whiteboard and resumes that LiveView. Another application that uses the same keys does not receive them while a LiveView shows a window.",
-            Keywords = ["liveview", "live view", "shortcut", "hotkey", "keyboard", "keys", "switch", "source", "window", "return", "virtual desktop", "ctrl", "alt"],
+            TitleKey = "Settings_LiveViewShortcut_Title",
+            SummaryKey = "Settings_LiveViewShortcut_Summary",
+            DescriptionKey = "Settings_LiveViewShortcut_Description",
+            KeywordsKey = "Settings_LiveViewShortcut_Keywords",
             Editor = SettingEditorKind.EnumChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltShiftW), Title = "Ctrl+Alt+Shift+W" },
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltPeriod), Title = "Ctrl+Alt+." },
-                new() { Id = nameof(Core.Settings.LiveViewShortcut.ControlAltJ), Title = "Ctrl+Alt+J" },
+                .. new[] { Core.Settings.LiveViewShortcut.ControlAltShiftW, Core.Settings.LiveViewShortcut.ControlAltPeriod, Core.Settings.LiveViewShortcut.ControlAltJ }
+                    .Select(shortcut => new SettingChoice
+                    {
+                        Id = shortcut.ToString(),
+                        Text = Shortcuts.Display(SQLBI.Whiteboard.LiveView.LiveViewHotkey.Label(shortcut)),
+                    }),
             ],
         },
         new()
         {
             Id = Ids.LaserHoldSeconds,
             Category = Laser,
-            Title = "Trail duration",
-            Summary = "How long the laser stays fully visible after you lift",
-            Keywords = ["laser", "decay", "hold", "trail", "duration"],
+            TitleKey = "Settings_LaserHoldSeconds_Title",
+            SummaryKey = "Settings_LaserHoldSeconds_Summary",
+            KeywordsKey = "Settings_LaserHoldSeconds_Keywords",
             Editor = SettingEditorKind.DoubleRange,
             Minimum = LaserSettings.MinimumHoldSeconds,
             Maximum = LaserSettings.MaximumHoldSeconds,
             SmallChange = 0.25,
             LargeChange = 1,
-            Unit = "s",
+            UnitKey = "Settings_LaserHoldSeconds_Unit",
         },
         new()
         {
             Id = Ids.LaserFadeSeconds,
             Category = Laser,
-            Title = "Fade duration",
-            Summary = "How long the trail takes to disappear after the hold",
-            Keywords = ["laser", "fade", "decay", "trail"],
+            TitleKey = "Settings_LaserFadeSeconds_Title",
+            SummaryKey = "Settings_LaserFadeSeconds_Summary",
+            KeywordsKey = "Settings_LaserFadeSeconds_Keywords",
             Editor = SettingEditorKind.DoubleRange,
             Minimum = LaserSettings.MinimumFadeSeconds,
             Maximum = LaserSettings.MaximumFadeSeconds,
             SmallChange = 0.05,
             LargeChange = 0.5,
-            Unit = "s",
+            UnitKey = "Settings_LaserFadeSeconds_Unit",
         },
         new()
         {
             Id = Ids.LaserHoldMode,
             Category = Laser,
-            Title = "Hold",
-            Summary = "Whether a new stroke keeps the previous trail alive",
-            Description = "Whether a new stroke keeps the previous trail alive or starts its own timer.",
-            Keywords = ["laser", "hold", "shared", "stroke"],
+            TitleKey = "Settings_LaserHoldMode_Title",
+            SummaryKey = "Settings_LaserHoldMode_Summary",
+            DescriptionKey = "Settings_LaserHoldMode_Description",
+            KeywordsKey = "Settings_LaserHoldMode_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices =
             [
-                new() { Id = nameof(LaserHoldMode.Shared), Title = "Shared across strokes" },
-                new() { Id = nameof(LaserHoldMode.PerStroke), Title = "Each stroke separately" },
+                new() { Id = nameof(LaserHoldMode.Shared), TitleKey = "Settings_LaserHoldMode_Choice_Shared" },
+                new() { Id = nameof(LaserHoldMode.PerStroke), TitleKey = "Settings_LaserHoldMode_Choice_PerStroke" },
             ],
         },
         new()
         {
             Id = Ids.LaserTrailWeight,
             Category = Laser,
-            Title = "Trail weight",
-            Summary = "How much a light touch is thinned out",
-            Description = "A pen reports little pressure on a quick tap. Each option shows that tap above a firm stroke. The options thin the light tap by different amounts and leave the firm stroke unchanged.",
-            Keywords = ["laser", "weight", "thickness", "width", "pressure", "trail"],
+            TitleKey = "Settings_LaserTrailWeight_Title",
+            SummaryKey = "Settings_LaserTrailWeight_Summary",
+            DescriptionKey = "Settings_LaserTrailWeight_Description",
+            KeywordsKey = "Settings_LaserTrailWeight_Keywords",
             Editor = SettingEditorKind.LaserWeightChoice,
             Choices =
             [
-                new() { Id = nameof(LaserTrailWeight.Light), Title = "Light" },
-                new() { Id = nameof(LaserTrailWeight.Medium), Title = "Medium" },
-                new() { Id = nameof(LaserTrailWeight.Bold), Title = "Bold" },
+                new() { Id = nameof(LaserTrailWeight.Light), TitleKey = "Settings_LaserTrailWeight_Choice_Light" },
+                new() { Id = nameof(LaserTrailWeight.Medium), TitleKey = "Settings_LaserTrailWeight_Choice_Medium" },
+                new() { Id = nameof(LaserTrailWeight.Bold), TitleKey = "Settings_LaserTrailWeight_Choice_Bold" },
             ],
         },
         new()
         {
             Id = Ids.ToolbarPlacement,
             Category = Toolbar,
-            Title = "Position",
-            Summary = "Which corner the toolbar sits in",
-            Description = "Top right keeps the toolbar under a typical presenter picture-in-picture during recording.",
-            Keywords = ["toolbar", "position", "placement", "pip"],
+            TitleKey = "Settings_ToolbarPlacement_Title",
+            SummaryKey = "Settings_ToolbarPlacement_Summary",
+            DescriptionKey = "Settings_ToolbarPlacement_Description",
+            KeywordsKey = "Settings_ToolbarPlacement_Keywords",
             Editor = SettingEditorKind.ToolbarPlacementChoice,
             Choices =
             [
-                new() { Id = nameof(ToolbarPlacement.TopRight), Title = "Top right" },
-                new() { Id = nameof(ToolbarPlacement.TopLeft), Title = "Top left" },
-                new() { Id = nameof(ToolbarPlacement.BottomRight), Title = "Bottom right" },
-                new() { Id = nameof(ToolbarPlacement.BottomLeft), Title = "Bottom left" },
-                new() { Id = nameof(ToolbarPlacement.BottomCenter), Title = "Bottom center" },
+                new() { Id = nameof(ToolbarPlacement.TopRight), TitleKey = "Settings_ToolbarPlacement_Choice_TopRight" },
+                new() { Id = nameof(ToolbarPlacement.TopLeft), TitleKey = "Settings_ToolbarPlacement_Choice_TopLeft" },
+                new() { Id = nameof(ToolbarPlacement.BottomRight), TitleKey = "Settings_ToolbarPlacement_Choice_BottomRight" },
+                new() { Id = nameof(ToolbarPlacement.BottomLeft), TitleKey = "Settings_ToolbarPlacement_Choice_BottomLeft" },
+                new() { Id = nameof(ToolbarPlacement.BottomCenter), TitleKey = "Settings_ToolbarPlacement_Choice_BottomCenter" },
             ],
         },
         new()
         {
             Id = Ids.ToolbarLayout,
             Category = Toolbar,
-            Title = "Layout",
-            Summary = "How the colors and sizes are arranged",
-            Description = "Dual palette keeps both tools’ colors and sizes visible. The other layouts use a compact bar and a single-tool panel.",
-            Keywords = ["toolbar", "layout", "calligraphy", "palette", "chevron"],
+            TitleKey = "Settings_ToolbarLayout_Title",
+            SummaryKey = "Settings_ToolbarLayout_Summary",
+            DescriptionKey = "Settings_ToolbarLayout_Description",
+            KeywordsKey = "Settings_ToolbarLayout_Keywords",
             Editor = SettingEditorKind.ToolbarLayoutChoice,
             Choices =
             [
-                new() { Id = nameof(CalligraphyAccess.DualPalette), Title = "Dual palette" },
-                new() { Id = nameof(CalligraphyAccess.Chevron), Title = "Chevron on the Pen button" },
-                new() { Id = nameof(CalligraphyAccess.SizeRow), Title = "Icons beside the size chips" },
+                new() { Id = nameof(CalligraphyAccess.DualPalette), TitleKey = "Settings_ToolbarLayout_Choice_DualPalette" },
+                new() { Id = nameof(CalligraphyAccess.Chevron), TitleKey = "Settings_ToolbarLayout_Choice_Chevron" },
+                new() { Id = nameof(CalligraphyAccess.SizeRow), TitleKey = "Settings_ToolbarLayout_Choice_SizeRow" },
             ],
         },
         new()
         {
             Id = Ids.ShowEraserButton,
             Category = Toolbar,
-            Title = "Always show the Eraser",
-            Summary = "Keep it on the toolbar for a pen without one",
-            Description = "Off, the Eraser is on the toolbar only when finger or mouse drawing puts it there, because the pen's reverse end already erases. On, it stays there for the pen too, which is the only way to reach the Eraser with a pen that has no reverse end. It joins the row of tools in the compact layouts and sits under the palette in Dual palette. Pan is not affected, and stays on the toolbar only when something else puts it there.",
-            Keywords = ["eraser", "toolbar", "button", "pen", "rubber", "erase", "no eraser"],
+            TitleKey = "Settings_ShowEraserButton_Title",
+            SummaryKey = "Settings_ShowEraserButton_Summary",
+            DescriptionKey = "Settings_ShowEraserButton_Description",
+            KeywordsKey = "Settings_ShowEraserButton_Keywords",
             Editor = SettingEditorKind.EraserButtonChoice,
             Choices =
             [
-                new() { Id = BooleanChoice.Off, Title = "Off" },
-                new() { Id = BooleanChoice.On, Title = "On" },
+                new() { Id = BooleanChoice.Off, TitleKey = "Settings_ShowEraserButton_Choice_Off" },
+                new() { Id = BooleanChoice.On, TitleKey = "Settings_ShowEraserButton_Choice_On" },
             ],
         },
         new()
         {
             Id = Ids.InsertOnToolbar,
             Category = Toolbar,
-            Title = "Insert and Lasso on the toolbar",
-            Summary = "An Insert button and a Lasso chevron on a wider toolbar",
-            Description = "Off, shapes, connectors, and text come from the Insert tab in the tab strip, and holding the Select button switches what a drag on empty canvas draws. On, the floating toolbar gains an Insert button beside Select whose flyout offers the same things, and a chevron on Select offering Rectangle and Lasso.",
-            Keywords = ["insert", "shape", "toolbar", "lasso", "select", "chevron", "flyout", "button"],
+            TitleKey = "Settings_InsertOnToolbar_Title",
+            SummaryKey = "Settings_InsertOnToolbar_Summary",
+            DescriptionKey = "Settings_InsertOnToolbar_Description",
+            KeywordsKey = "Settings_InsertOnToolbar_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             VisibleWhen = HasDesignTools,
@@ -620,10 +667,10 @@ internal static class SettingsCatalog
         {
             Id = Ids.InsertPalette,
             Category = Toolbar,
-            Title = "Insert palette",
-            Summary = "A movable palette with the shapes, connectors, and Text",
-            Description = "On, a panel holds the nine shapes, the three connectors, and Text where you can reach them while you draw. The grip along its left edge drags it anywhere in the window with a mouse, a pen, or a finger.",
-            Keywords = ["insert", "palette", "shape", "connector", "text", "pin", "float", "move", "drag"],
+            TitleKey = "Settings_InsertPalette_Title",
+            SummaryKey = "Settings_InsertPalette_Summary",
+            DescriptionKey = "Settings_InsertPalette_Description",
+            KeywordsKey = "Settings_InsertPalette_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices = OffOn,
             VisibleWhen = HasDesignTools,
@@ -632,15 +679,15 @@ internal static class SettingsCatalog
         {
             Id = Ids.AfterInsert,
             Category = Toolbar,
-            Title = "After inserting an object",
-            Summary = "Whether the Insert tool stays for the next drag",
-            Description = "Keep the tool leaves the shape, connector, or text tool active, so the next drag draws another of the same thing. Return to Select hands Select back as soon as one object has been drawn, with that object selected, so the next drag moves it rather than starting another.",
-            Keywords = ["insert", "shape", "connector", "text", "tool", "sticky", "select", "after"],
+            TitleKey = "Settings_AfterInsert_Title",
+            SummaryKey = "Settings_AfterInsert_Summary",
+            DescriptionKey = "Settings_AfterInsert_Description",
+            KeywordsKey = "Settings_AfterInsert_Keywords",
             Editor = SettingEditorKind.DrawnChoice,
             Choices =
             [
-                new() { Id = nameof(Core.Settings.AfterInsert.KeepTool), Title = "Keep the tool" },
-                new() { Id = nameof(Core.Settings.AfterInsert.ReturnToSelect), Title = "Return to Select" },
+                new() { Id = nameof(Core.Settings.AfterInsert.KeepTool), TitleKey = "Settings_AfterInsert_Choice_KeepTool" },
+                new() { Id = nameof(Core.Settings.AfterInsert.ReturnToSelect), TitleKey = "Settings_AfterInsert_Choice_ReturnToSelect" },
             ],
             VisibleWhen = HasDesignTools,
         },
@@ -648,10 +695,10 @@ internal static class SettingsCatalog
         {
             Id = Ids.CheckForUpdates,
             Category = Updates,
-            Title = "Check for new versions",
-            Summary = "Ask GitHub once a day whether a newer build exists",
-            Description = "Once a day the application asks GitHub whether a newer released build exists. It does not send a machine identifier. Microsoft Store installs are updated by the Store and never make this request.",
-            Keywords = ["update", "version", "github", "download", "release"],
+            TitleKey = "Settings_CheckForUpdates_Title",
+            SummaryKey = "Settings_CheckForUpdates_Summary",
+            DescriptionKey = "Settings_CheckForUpdates_Description",
+            KeywordsKey = "Settings_CheckForUpdates_Keywords",
             Editor = SettingEditorKind.BooleanSwitch,
             HideInStore = true,
         },
@@ -695,12 +742,17 @@ internal static class SettingsCatalog
         }
 
         var term = query.Trim();
-        return Contains(setting.Title, term) ||
-               Contains(setting.Summary, term) ||
-               Contains(setting.Description, term) ||
-               Contains(setting.Category, term) ||
-               setting.Keywords.Any(keyword => Contains(keyword, term));
+        return UiLanguageSelection.SupportedLanguages.Any(language =>
+            MatchesCulture(setting, term, language));
     }
+
+    private static bool MatchesCulture(SettingDescriptor setting, string term, CultureInfo culture) =>
+        Contains(UiStrings.Get(setting.TitleKey, culture), term) ||
+        Contains(UiStrings.Get(setting.SummaryKey, culture), term) ||
+        (setting.DescriptionKey is { } description && Contains(UiStrings.Get(description, culture), term)) ||
+        Contains(UiStrings.Get(CategoryKey(setting.Category), culture), term) ||
+        Contains(UiStrings.Get(setting.KeywordsKey, culture), term) ||
+        setting.Choices.Any(choice => Contains(choice.TitleFor(culture), term));
 
     /// <summary>
     /// Whether a search found this setting only in the prose behind its
@@ -722,5 +774,10 @@ internal static class SettingsCatalog
     }
 
     private static bool Contains(string value, string term) =>
-        value.Contains(term, StringComparison.OrdinalIgnoreCase);
+        MatchIndex(value, term) >= 0;
+
+    public static int MatchIndex(string value, string term, int startIndex = 0) =>
+        FoldYo(value).IndexOf(FoldYo(term), startIndex, StringComparison.OrdinalIgnoreCase);
+
+    private static string FoldYo(string value) => value.Replace('ё', 'е').Replace('Ё', 'Е');
 }

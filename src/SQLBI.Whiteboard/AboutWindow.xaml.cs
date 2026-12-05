@@ -3,6 +3,7 @@ using System.Windows;
 using System.Windows.Input;
 using System.Windows.Navigation;
 using SQLBI.Whiteboard.Core.Updates;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -11,9 +12,8 @@ public partial class AboutWindow : Window
     public AboutWindow()
     {
         InitializeComponent();
-        ProductTitle.Text = "SQLBI Whiteboard" + AppChannel.WindowTitleSuffix;
         var version = AppVersion.Informational;
-        VersionLabel.Text = "Version " + version;
+        VersionLabel.Text = UiStrings.Format("About_Version", version);
         ShowUpdateLink(version);
     }
 
@@ -56,6 +56,6 @@ public partial class AboutWindow : Window
         }
 
         UpdateAvailable.Visibility = Visibility.Visible;
-        UpdateAvailableRun.Text = "Version " + settings.LatestKnownVersion + " is available.";
+        UpdateAvailableRun.Text = UiStrings.Format("About_UpdateAvailable", settings.LatestKnownVersion);
     }
 }

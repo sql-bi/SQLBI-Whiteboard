@@ -1,0 +1,1932 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>SQLBI Whiteboard hakkında</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>Sürüm {0} kullanılabilir.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Sürüm {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>Alan {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>Genel bakış</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>Genel bakış işleniyor</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>Dosya yazılıyor</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>Slayt</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} pt</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, yatay</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>Dışarı aktarılamadı</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>Çizim sırası</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>Düzenlenebilir</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>PDF olarak dışarı aktar</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>PowerPoint olarak dışarı aktar</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Letter, yatay</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>Alan başına bir slayt</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>Sayfalar</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>PDF belgesi|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>Resim</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>PowerPoint sunusu|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>Okuma sırası</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>Slaytlar</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>Standart (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>Adsız tahta</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>Vektör</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>Tahtanın tamamı tek slaytta</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>Geniş ekran (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>{0} biçimlendirmesi</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>{0} biçimlendirmesi henüz kullanılamıyor</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>GitHub üzerinde {0} biçimlendirmesi ve otomatik algılama için oy verin. Bu dile öncelik vermemize yardımcı olmak için konunun ilk gönderisine başparmak yukarı tepkisi ekleyin.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>Resim</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>Metin</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0} zaten kullanımda. Bu kısayolu diğer uygulamada serbest bırakın veya Tercihler bölümünde başka bir kısayol seçin.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>Seçili pencere kapandı. Başka bir pencere seçin.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>{0} sütun</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>İçeri aktarılacak bir şey yok: {0}</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>{0} dosyasında, SQLBI Whiteboard beklenmedik şekilde kapandığında geride kalan kaydedilmemiş değişiklikler var (zaman: {1}).&#10;&#10;Kaydedilmiş dosya yerine bu değişiklikler açılsın mı? Hayır seçilirse kaydedilmiş dosya açılır ve değişiklikler atılır.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>Dosya metin olarak içeri aktarılamayacak kadar büyük: {0}</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>Blok ok</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>Kaligrafi</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>LiveView eklenemedi</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>Seçim kopyalanamadı</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>LiveView bağlantısı kesilemedi</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>Dosya bırakılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>Seçim çoğaltılamadı</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>LiveView dondurulamadı</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>LiveView penceresine gidilemedi</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>İçeri aktarılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>Resim içeri aktarılamadı</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Microsoft Whiteboard içeri aktarılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>Tahta içeri aktarılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>Açılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>Tahta açılamadı</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>Pano içeriği yapıştırılamadı</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>Dışarı aktarma hazırlanamadı</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>LiveView yeniden bağlanamadı</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>LiveView kısayolu kaydedilemedi</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>Önceki oturum geri yüklenemedi</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>LiveView sürdürülemedi</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>LiveView görünümüne dönülemedi</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>Tahta kaydedilemedi</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>LiveView kaynağı seçilemedi</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>Yeni bir tahta oluşturulsun mu? Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>Kement çizmek için tuvalin boş bir yerinde sürükleyin</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>Dikdörtgen çizmek için tuvalin boş bir yerinde sürükleyin</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>Dışarı aktar</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>Kaynak pencereye git. {0} bu pencere ile Whiteboard arasında geçiş yapar.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>İçeri aktar</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Microsoft Whiteboard içeri aktar</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>PowerPoint içeri aktar</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>İçeri aktarılabilir dosyalar|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|PowerPoint sunusu|*.pptx|Microsoft Whiteboard dışarı aktarımı|*.zip|Whiteboard içeri aktarımı|*.wimport|Resimler|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>Kement</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>Kement. Dikdörtgen için basılı tutun veya yeniden dokunun</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>LiveView yakalama başarısız oldu</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>LiveView hedefi</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>Bu tahta açılsın mı? Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>Bu sunu yeni bir tahta olarak açılsın mı? Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>Bu içeri aktarım açılsın mı? Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>Bu Microsoft Whiteboard dışarı aktarımı yeni bir tahta olarak açılsın mı? Kaydedilmemiş değişiklikler kaybolacak.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>Kalem</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>Yuvarlatılmış dikdörtgen</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>Tahtayı kaydet</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>Tahtayı farklı kaydet</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>Seç. Kement için basılı tutun veya yeniden dokunun</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>Boyut {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>Slayt {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>SQLBI Whiteboard bir tahta açıkken beklenmedik şekilde kapandı.&#10;&#10;Kurtarılsın mı? Hayır seçilirse tahta atılır.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>SQLBI Whiteboard, açık tahta sayısı {0} iken beklenmedik şekilde kapandı. En son tahta şimdi kurtarılabilir; diğerleri bir sonraki başlatmada sunulur.&#10;&#10;Kurtarılsın mı? Hayır seçilirse tahta atılır.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>Öğretim</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>Kaynak pencere tek olarak belirlenemedi. LiveView yakalama yine de kullanılabilir.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>Kaynak pencere etkinleştirilemedi. Kapanmış olabilir; yeniden seçmek için LiveView bağlantısını yenileyin.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>Tahtada dışarı aktarılacak bir şey yok.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>Şu nesnelerin SQLBI Whiteboard içinde karşılığı yok ve içeri aktarılmadı:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Whiteboard belgesi|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Whiteboard belgesi|*.wboard|Whiteboard içeri aktarımı|*.wimport|PowerPoint sunusu|*.pptx|Microsoft Whiteboard dışarı aktarımı|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>Windows Graphics Capture bu bilgisayarda desteklenmiyor.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>Yerel diyagram işleyicisi kullanılamıyor. WebView2 Runtime bileşenini denetleyin ve Whiteboard uygulamasını yeniden başlatın.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard, Markdown kapsayıcısı başına en fazla 16 diyagram çizer.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[Resim: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Mermaid diyagramı işleniyor…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>Diyagram yapılandırma yönergeleri desteklenmiyor.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>Bu kod bloğunun içine Mermaid diyagram kaynağını girin.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard, diyagram başına en fazla 12.000 karakter kabul eder.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>Diyagram işleme iptal edildi.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid bu diyagramı işleyemedi. Söz dizimini denetleyin.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>Diyagram işleyicisi kapandı.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>Yerel diyagram dosyaları eksik veya okunamıyor. Whiteboard uygulamasını yeniden derleyin veya yeniden yükleyin.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>Yerel diyagram işleyicisi durdu. Yeniden denemek için Whiteboard uygulamasını yeniden başlatın.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>Bekleyen diyagram sayısı çok fazla. Yeniden denemek için Whiteboard uygulamasını yeniden başlatın.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>Bu bir Microsoft Whiteboard dışarı aktarımı değil: {0}</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>Özel nesne&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>Grup öğeleri</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Loop bileşeni</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Loop bileşeni]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>Şablon öğeleri</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>İş öğesi</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>Fareyle çizim açık; bu nedenle sol düğme araç çubuğunda seçili aracı kullanır. Bir kapsayıcıyı taşımak veya yeniden boyutlandırmak için Ctrl tuşunu basılı tutup sürükleyin; tuvale sığdırmak için Ctrl ile çift tıklayın. Kaydırmak için sağ veya orta düğmeyle sürükleyin, Ara Çubuğu tuşunu basılı tutup sürükleyin ya da Kaydır aracı için H tuşuna basın.</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>Fareyle çizim kapalı; bu nedenle fare kaydırır, yakınlaştırır ve kapsayıcıları taşır, ancak çizim yapmaz. Kaydırmak için sağ veya orta düğmeyle sürükleyin, Ara Çubuğu tuşunu basılı tutup sürükleyin ya da Kaydır aracı için H tuşuna basın. Çizimi Yardım &gt; Tercihler &gt; Giriş bölümünden açın.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>Tahta</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>PowerPoint uygulamasına bağlanılıyor</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>PowerPoint sunusunu içeri aktarmak için bu bilgisayarda Microsoft 365 PowerPoint gerekir.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>Sunu açılıyor</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>Slaytlar okunuyor</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>PowerPoint başlatılıyor</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>{0} gizli</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>{0} piksel genişlik</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>Bölüm başına bir satır</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>Bu sunudaki tüm slaytlar gizli.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>PowerPoint nasıl çiziyorsa tam öyle, sabit boyutta</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>Düzen</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>Tek sütun</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>Tek satır</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>Resimler</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint bu dosyayı açamadı.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>Her yakınlaştırmada keskin, sununun yazı tipleriyle çizilir</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>Slayt {0} / {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>Slayt 1 / {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG; yazı tipleri eksik olan slaytlar için PNG</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>Panoda önceden bulunan içerik geri konamadı.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>Dolgu: {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>K</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>Kalın</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>Öne getir</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>En öne getir</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>Eğri ok</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>Çoğalt</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>Sabit</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>Yazı tipi</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>T</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>İtalik</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>Her ucu bırakıldığı yerde tut</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>Çizgi</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>Her ucu diğerine bakan kenara taşı</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>Dolgu yok</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>Geriye gönder</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>En arkaya gönder</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>Saat yönünün tersine 45° döndür</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>Saat yönünde 45° döndür</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>Şeklin içine yaz</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>Altı çizili</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>Dondur</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>Seçili LiveView görünümünü dondur</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>Çerçeveleri ve başlıklarını gizle</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>Tahtanın arkasındaki kılavuzu gizle</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>Bu araçları taşınabilir bir palette tut</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>Tasarım araçlarını kaldır ve şu moda dön: {0}</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>Bu araçları bu satıra geri koy</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>Sürdür</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>Seçili LiveView görünümünü sürdür</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>Tahtanın arkasında soluk bir kılavuz göster</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>Çerçeveleri ve başlıklarını göster</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>Tasarım araçlarını aç</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. Slayt {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>SVG içinde çizilecek bir şey yok.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>{0} kodu</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>DAX kodu</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>DAX kodu: {0}</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>KQL kodu</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>KQL kodu: {0}</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>Düz metin</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>İstem</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>SQL kodu</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>SQL kodu: {0}</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikler var: {0}</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>Tahtaya dönün ve devam edin.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>Tahtaya dönün. LiveView akışını bağlı tutan tek seçenek budur.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>Değişiklikleri şuraya yazın: {0}</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>Şu alanlarda hiçbir şey bölünemedi, çünkü metin istenenden küçük: {0}</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, ve {0} tane daha</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>Alan başına bir sayfa</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>Önce genel bakış sayfası</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>Önce genel bakış slaytı</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0} sayfa</value>
+  </data>
+  <data name="Export_PageCount_One" xml:space="preserve">
+    <value>{0} sayfa</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>Sayfa işleniyor: {0} / {1}</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>Slayt işleniyor: {0} / {1}</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>alan {0}, %{1}</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>{0} slayt</value>
+  </data>
+  <data name="Export_SlideCount_One" xml:space="preserve">
+    <value>{0} slayt</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>Sayfadaki en küçük metin</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>Slayttaki en küçük metin</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, ilki genel bakış</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>Tahtanın tamamı tek sayfada</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>Bu sunuda {0}</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>{0} slayt, yazı tipleri bu bilgisayarda olmadığı için resim kullanıyor.</value>
+  </data>
+  <data name="Import_MissingFonts_One" xml:space="preserve">
+    <value>{0} slayt, yazı tipleri bu bilgisayarda olmadığı için resim kullanıyor.</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>{0} slayt, PowerPoint SVG sağlamadığı için resim kullanıyor.</value>
+  </data>
+  <data name="Import_MissingVector_One" xml:space="preserve">
+    <value>{0} slayt, PowerPoint SVG sağlamadığı için resim kullanıyor.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>Bu sunuda yok</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>{0} bölüm</value>
+  </data>
+  <data name="Import_SectionCount_One" xml:space="preserve">
+    <value>{0} bölüm</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>{0} slayt</value>
+  </data>
+  <data name="Import_SlideCount_One" xml:space="preserve">
+    <value>{0} slayt</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>Macenta</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>Nane yeşili</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>Siyaha yakın</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>Turuncu</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>Pembe</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>Gök mavisi</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>Deniz mavisi</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>Zincifre</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>Sarı</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Mermaid diyagramları için Microsoft Edge WebView2 Runtime gerekir, ancak bu bilgisayarda yüklü değil. Yükleyin ve Whiteboard uygulamasını yeniden başlatın. whiteboard.sqlbi.com adresindeki SSS sayfasında indirme bağlantısı bulunur.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>Uygulama</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>Bağlantı</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>Liste</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>Uygulama (AppIframeHost)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>Özel öğe (CustomElement)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>Çerçeve</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>Grup (GroupFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>Barındırılan nesne (HostedFluidObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Loop nesnesi (LoopObject)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>Tepkiler</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>Tablo</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>Eski şablon (LegacyTemplate)</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>Bilinmeyen</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>İş öğesi (WorkItem)</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>Metin: {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>Aracı koru</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>Seç aracına dön</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>Aracı koru, şekil, bağlayıcı veya metin aracını etkin bırakır; böylece bir sonraki sürükleme aynı türden bir nesne daha çizer. Seç aracına dön, bir nesne çizilir çizilmez o nesne seçili olarak Seç aracını geri getirir; böylece bir sonraki sürükleme yeni bir nesne başlatmak yerine onu taşır.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>ekle&#10;ekleme&#10;şekil&#10;bağlayıcı&#10;metin&#10;araç&#10;yapışkan&#10;not&#10;seç&#10;sonra</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>Ekleme aracının bir sonraki sürükleme için kalıp kalmayacağı</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>Nesne ekledikten sonra</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>Yalnızca tamamen içerideki nesneler</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>Kısmen içerideki nesneler</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>Kısmen içerideki nesneler, alanın dokunduğu her şeyi seçer; böylece hızlı bir tarama tüm diyagramı alır. Yalnızca tamamen içerideki nesneler, bir darbeyi veya nesneyi yalnızca tamamı alanın içindeyse seçer; böylece başka nesnelerin arasından tek bir şeyi seçebilirsiniz.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>seç&#10;seçim&#10;alan&#10;lastik&#10;bant&#10;kement&#10;seçim kutusu&#10;içinde&#10;kısmen&#10;tamamen</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>Bir nesnenin tamamen alanın içinde olması gerekip gerekmediği</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>Alan seçimi</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>Tahta</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>İçeri aktarma</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>Lazer işaretçi</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>Live View</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>Seçim</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>Araç çubuğu</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>Güncelleştirmeler</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>Uygulama günde bir kez GitHub üzerinde daha yeni bir yayımlanmış derleme olup olmadığını sorar. Makine tanımlayıcısı göndermez. Microsoft Store yüklemeleri Store tarafından güncelleştirilir ve bu isteği hiçbir zaman yapmaz.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>güncelleştirme&#10;güncelleme&#10;sürüm&#10;github&#10;indir&#10;indirme&#10;yayın</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>Günde bir kez GitHub üzerinde daha yeni bir derleme olup olmadığını sor</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>Yeni sürümleri denetle</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>derinlik&#10;öne&#10;geriye&#10;çoğalt&#10;yinele&#10;sıra&#10;z sırası&#10;katman&#10;özel</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>Öne getir, Geriye gönder ve Çoğalt</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>Derinlik ve çoğaltma</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>ekle&#10;şekil&#10;bağlayıcı&#10;metin&#10;palet&#10;döndürme&#10;tutamaç&#10;özel</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>Ekle sekmesi ve paleti, şekil, bağlayıcı ve metin araçları</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>Tasarım araçları</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Whiteboard içinde 20 saniye boyunca kalem, dokunma, fare veya klavye girişi olmazsa, odağı almadan monitörü doldurur. Başka bir uygulamayı kullanmak geri sayımı yeniden başlatmaz. F11 ve Esc her zamanki gibi tam ekrandan çıkar ve 20 saniyeyi yeniden başlatır.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>tam ekran&#10;tamekran&#10;otomatik&#10;boşta&#10;hareketsizlik&#10;20 saniye&#10;arka plan&#10;odak&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>Giriş olmadan 20 saniye geçince monitörü doldur</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>Boştayken tam ekrana geç</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>Yoksay</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>Özyinelemeli</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>Tek</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>Yoksay, alanın yaptığı seçimi korur. Tek, seçime dokunan nesneleri de bir kez ekler; böylece bir resmin yanındaki etiket de dahil olur. Özyinelemeli, eklenecek bir şey kalmayana kadar tekrarlar; böylece tek bir darbe bağlantılı diyagramın tamamını seçer.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>seç&#10;seçim&#10;genişlet&#10;dokunan&#10;büyüt&#10;özyinelemeli&#10;bağlantılı&#10;komşu&#10;bitişik</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>Seçimin dokunduğu nesnelere doğru büyüyüp büyümeyeceği</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>Dokunanlara genişlet</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>seçim&#10;darbe&#10;kement&#10;alan&#10;genişlet&#10;dokunan&#10;özel</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>Darbeleri dokunarak seçme, kement, iki Seçim ayarı</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>Genişletilmiş seçim</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>Kalem algılanmadığında</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>Kapalı, tek parmağı tahtayı kaydırmak için ayırır. Açık, tek parmağın geçerli araçla çizmesini sağlar ve araç çubuğuna Silgi ile Kaydır araçlarını ekler. Kalem algılanmadığında, yalnızca Windows'un kalem bildirmediği bir makinede çizer.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>parmak&#10;dokunma&#10;dokunmatik&#10;kalem&#10;çiz&#10;tablet&#10;stylus&#10;sayısallaştırıcı</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>Tek parmağın çizip çizmeyeceği veya kaydırıp kaydırmayacağı</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>Parmakla çizim</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>Noktalar</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>Çizgiler</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>Çizgiler veya Noktalar, ekrandaki her şeyin altına soluk bir kılavuz çizer; dışarı aktarmada, önizlemede veya Gezgin küçük resminde hiçbir zaman çizmez.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>kılavuz&#10;ızgara&#10;çizgiler&#10;noktalar&#10;arka plan&#10;tahta&#10;yakınlaştırma&#10;milimetrik kağıt&#10;kareli</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>Tahtanın arkasında soluk bir çizgi veya nokta kılavuzu</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>Arka plan kılavuzu</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>%100 yakınlaştırmada piksel. Mevcut kapsayıcıları yeniden düzenlemeden bir sonraki .wimport dosyasına uygulanır. Varsayılan değer 32 px.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>içeri aktar&#10;wimport&#10;yatay&#10;aralık&#10;boşluk&#10;piksel&#10;düzen</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>Bir satırdaki içeri aktarılan kapsayıcılar arasındaki boşluk</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>Yatay aralık</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>%100 yakınlaştırmada piksel; önceki satırdaki en uzun öğenin altından ölçülür. Bir sonraki .wimport dosyasındaki açık satır sonlarına ve otomatik kaydırmaya uygulanır. Varsayılan değer 32 px.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>içeri aktar&#10;wimport&#10;dikey&#10;aralık&#10;boşluk&#10;piksel&#10;satır&#10;çizgi&#10;düzen</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>İçeri aktarılan satırlar arasındaki boşluk</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>Dikey aralık</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>Kapalıyken şekiller, bağlayıcılar ve metin, sekme şeridindeki Ekle sekmesinden gelir; Seç düğmesini basılı tutmak, tuvalin boş bir yerinde sürüklemenin ne çizeceğini değiştirir. Açıkken kayan araç çubuğunda Seç düğmesinin yanına, açılır menüsü aynı öğeleri sunan bir Ekle düğmesi ve Seç düğmesine Dikdörtgen ile Kement seçeneklerini sunan bir ok eklenir.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>ekle&#10;şekil&#10;araç çubuğu&#10;kement&#10;seç&#10;ok&#10;açılır menü&#10;düğme</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>Daha geniş bir araç çubuğunda Ekle düğmesi ve Kement oku</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>Araç çubuğunda Ekle ve Kement</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>Açıkken bir panel dokuz şekli, üç bağlayıcıyı ve Metin aracını çizim yaparken ulaşabileceğiniz bir yerde tutar. Sol kenarındaki tutamaçla panel fare, kalem veya parmakla pencerede istediğiniz yere sürüklenir.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>ekle&#10;palet&#10;şekil&#10;bağlayıcı&#10;metin&#10;sabitle&#10;kayan&#10;taşı&#10;sürükle</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>Şekiller, bağlayıcılar ve Metin ile taşınabilir bir palet</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>Ekleme paleti</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>lazer&#10;solma&#10;kaybolma&#10;iz</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>Bekleme süresinden sonra izin kaybolması için geçen süre</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>Solma süresi</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>sn</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>Her darbe ayrı</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>Darbeler arasında ortak</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>Yeni bir darbenin önceki izi canlı tutması mı, yoksa kendi zamanlayıcısını başlatması mı.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>lazer&#10;bekleme&#10;tutma&#10;ortak&#10;darbe</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>Yeni bir darbenin önceki izi canlı tutup tutmayacağı</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>Bekleme</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>lazer&#10;kaybolma&#10;bekleme&#10;iz&#10;süre</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>Kaldırdıktan sonra lazerin tamamen görünür kalma süresi</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>İz süresi</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>sn</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>Kalın</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>İnce</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>Kalem hızlı bir dokunuşta az basınç bildirir. Her seçenek, bu dokunuşu sıkı bir darbenin üstünde gösterir. Seçenekler hafif dokunuşu farklı oranlarda inceltir ve sıkı darbeyi değiştirmez.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>lazer&#10;kalınlık&#10;genişlik&#10;basınç&#10;iz</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>Hafif bir dokunuşun ne kadar inceltileceği</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>İz kalınlığı</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>Whiteboard içinde, seçili LiveView görünümünün veya en son ziyaret edilenin kaynak penceresine gider. Başka bir uygulamadan veya sanal masaüstünden Whiteboard uygulamasına döner ve o LiveView görünümünü sürdürür. Bir LiveView bir pencere gösterirken aynı tuşları kullanan başka bir uygulama bu tuşları almaz.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;kısayol&#10;kısayol tuşu&#10;klavye&#10;tuşlar&#10;geçiş&#10;kaynak&#10;pencere&#10;dön&#10;sanal masaüstü&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Whiteboard ile LiveView penceresi arasında geçiş yap</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>Kaynak pencere kısayolu</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>Tasarım</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>Öğretim</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>Tasarım tüm araçları sunar. Öğretim, not alma araçlarını ve kementi tutar, gerisini gizler. Özel, aşağıdaki grupları kullanır.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>mod&#10;öğretim&#10;ders&#10;tasarım&#10;özel&#10;basit&#10;gizle&#10;araçlar&#10;ekle</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>Tahtanın hangi tasarım denetimlerini sunduğu</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>Mod</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>Kalem veya dokunmatik ekran yokken</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>Kapalı, sol düğmeyi kapsayıcıları taşımak ve yeniden boyutlandırmak için ayırır. Açık, sol düğmenin geçerli araçla çizmesini sağlar ve araç çubuğuna Silgi ile Kaydır araçlarını ekler; bu durumda bir kapsayıcıyı Ctrl ve sol düğme taşır. Kalem veya dokunmatik ekran yokken, yalnızca Windows'un ikisini de bildirmediği bir makinede çizer.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>fare&#10;çiz&#10;çizim&#10;işaretçi&#10;kalem yok&#10;sayısallaştırıcı&#10;sol düğme&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>Sol fare düğmesinin ne yaptığı</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>Fareyle çizim</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>Başka bir uygulama ön plandayken yakalamayı durdurur ve son kareyi görünür tutar. El ile duraklattığınız LiveView görünümleri duraklatılmış kalır. Whiteboard iletişim kutuları uygulama değiştirme sayılmaz.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;yakalama&#10;duraklat&#10;sürdür&#10;odak&#10;arka plan&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>Döndüğünüzde önceden etkin olan LiveView görünümlerini sürdür</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Whiteboard odağı kaybedince duraklat</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>Lazer</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>Düz çizgi</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>Lazer için yan düğmeyi basılı tutun; Düz çizgi için bir darbeye başlamadan önce basılı tutun. Bırakmak işlemi bitirir; darbenin ortasında basmak Düz çizgi başlatmaz. Arka uç ve üst düğme her zaman siler.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>kalem&#10;yan düğme&#10;düğme&#10;lazer&#10;düz&#10;çizgi&#10;shift&#10;stylus&#10;silgi&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>Yan düğmeyi basılı tutmanın ne yaptığı</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>Kalem düğmesi</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>Aramayı temizle</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>Eşleşen ayar yok.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (bağlı değil)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>Daha fazla bilgi: {0}</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>Birincil monitör</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>Ayarlarda ara</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>Tercihler</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Varsa Wacom / Cintiq</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>özellik&#10;çubuk&#10;renk&#10;kalınlık&#10;dolgu&#10;yazı tipi&#10;menü&#10;özel</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>Seçimin üstündeki çubuk: renk, kalınlık, dolgu ve yazı tipi</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>Özellik çubuğu</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>Uygulama son kapandığında açık olan tahtaya, bıraktığınız yakınlaştırma ve konumda döner; kapalıyken her başlatma boş bir tahta açar. LiveView kapsayıcısı son karesiyle döner ve Yeniden bağlan gerektirir.</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>oturum&#10;geri yükle&#10;yeniden aç&#10;otomatik kaydetme&#10;kurtar&#10;çökme&#10;başlangıç&#10;son</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>Son kapattığınızda açık olana geri dön</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>Son tahtayı yeniden aç</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>Kapalıyken Silgi, yalnızca parmakla veya fareyle çizim onu eklediğinde araç çubuğunda bulunur, çünkü kalemin arka ucu zaten siler. Açıkken kalem için de orada kalır; arka ucu olmayan bir kalemle Silgi aracına ulaşmanın tek yolu budur. Kompakt düzenlerde araç satırına katılır, Çift palet düzeninde paletin altında durur. Kaydır aracı etkilenmez ve yalnızca başka bir ayar eklediğinde araç çubuğunda kalır.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>silgi&#10;araç çubuğu&#10;düğme&#10;kalem&#10;lastik&#10;sil&#10;silgi yok</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>Silgisi olmayan bir kalem için araç çubuğunda tut</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>Silgiyi her zaman göster</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>Yapıştırma, biçimleri yukarıdan aşağıya dener ve metni kabul eden ilk biçimi kullanır. Düz metin her metni kabul eder ve en sonda gelir; böylece kod ve Markdown ondan önce tanınır. Her yapıştırmayı düz tutmak için onu en başa koyun. Tanınan dosya uzantıları (.dax, .sql, .kql, .txt) dillerini korur. Bir kapsayıcıda el ile seçtiğiniz diller bu listede yer almaz.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>parçacık&#10;kod&#10;dil&#10;dax&#10;sql&#10;kql&#10;yapıştır&#10;biçim&#10;metin&#10;sıra</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>Yapıştırılan metnin önce hangi biçimde deneneceği</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>Parçacık biçimi sırası</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>Uygulama bir sonraki başlatıldığında geçerli monitörü doldurur ve başlığı ile sekmeleri gizler. F11 bu oturumda yine açıp kapatır. Ctrl+F11, monitörü doldurmadan pencere öğelerini gizler.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>tam ekran&#10;tamekran&#10;f11&#10;ekranı kapla&#10;büyüt</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>Başlatırken monitörü doldur ve pencere öğelerini gizle</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>Tam ekran başlat</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>monitör&#10;ekran&#10;cintiq&#10;wacom&#10;görüntü</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>Pencerenin başlatırken hangi ekranı kullandığı</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>Açılacağı ekran</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>Fareyle çizim kapalıyken araç çubuğundan fareyle bir araç seçmek, bu ayarı açmayı önerir. Oturum başına bir kez sorulur ve öneri kalıcı olarak reddedildikten sonra bir daha sorulmaz.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>fare&#10;öneri&#10;istem&#10;iletişim kutusu&#10;araç çubuğu&#10;öner&#10;sor</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>Fareyle çizim kapalıyken oturum başına bir kez sor</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>Fare bir araç seçtiğinde fareyle çizimi öner</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>Kalem düğmesinde ok</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>Çift palet</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>Boyut düğmelerinin yanında simgeler</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>Çift palet, iki aracın da renklerini ve boyutlarını görünür tutar. Diğer düzenler kompakt bir çubuk ve tek araçlık bir panel kullanır.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>araç çubuğu&#10;düzen&#10;kaligrafi&#10;palet&#10;ok</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>Renklerin ve boyutların nasıl düzenlendiği</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>Düzen</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>Alt orta</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>Sol alt</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>Sağ alt</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>Sol üst</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>Sağ üst</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>Sağ üst, kayıt sırasında araç çubuğunu sunucunun tipik resim içinde resim görüntüsünün altında tutar.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>araç çubuğu&#10;konum&#10;yerleşim&#10;köşe&#10;pip&#10;resim içinde resim</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>Araç çubuğunun hangi köşede durduğu</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>Otomatik (sistem dili)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>dil&#10;yerel ayar&#10;rusça&#10;ingilizce&#10;türkçe&#10;yeniden başlat&#10;çeviri</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>Yeni dil, Whiteboard yeniden başlatıldıktan sonra etkinleşir</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>Arabirim dili</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Windows ne kalem tableti ne de dokunmatik ekran bildirdiğinde başlangıçta bunu belirtir ve kalem yerine Fareyle çizimin ne sunduğunu açıklar. Bu bildirim kalem veya dokunmatik ekranı olan bir makinede görünüyorsa kapatın.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>kalem&#10;dokunma&#10;dokunmatik ekran&#10;sayısallaştırıcı&#10;tablet&#10;fare&#10;uyarı&#10;bildirim&#10;başlangıç</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Windows sayısallaştırıcı bildirmediğinde başlangıçta belirt</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>Çizim yapacak bir aygıt yoksa uyar</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>Elmas</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>Elips</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>Paralelkenar</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>Beşgen</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>Dikdörtgen</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>Kapsül</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>Üçgen</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>Alanlar, metinleri bu boyutta okunana kadar bölünür. Bölünemeyen bir alan küçültülür ve işaretlenir.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>Metin bu boyutta okunana kadar bölünür; olmazsa küçültülüp işaretlenir.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>Düzenlenebilir: resimler ve metin nesne olarak, mürekkep üstte.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>%100 yakınlaştırmada bu genişlikteki boş alan, alanları ayırır.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>%100 yakınlaştırmada ekran pikseli cinsinden bu genişlikteki boş alan, iki alanı birbirinden ayırır.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>Dışarı aktar</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Dışarı aktar…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>Alt bilgi: tahta adı, tarih, sayfa</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Biçim</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>Alanlar arasındaki boşluk</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>Sıra</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>Önce genel bakış slaytı</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>Sayfa içeriği</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>Sayfa boyutu</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>Resim birebir aynıdır. Düzenlenebilir, resimleri ve metin kapsayıcılarını slayta nesne olarak koyar; mürekkep bunların üstünde tek bir resim olur.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>Resim birebir aynıdır. Vektör, mürekkebi yol olarak ve metni seçilebilir metin olarak çizer; her yakınlaştırmada keskindir.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>Önizleme hazırlanıyor</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>Slayt içeriği</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>Slayt boyutu</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>Slaytlar</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>Slayttaki en küçük metin</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>Notlarda metin kapsayıcıları</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>Vektör: mürekkep yol olarak, metin seçilebilir, her yakınlaştırmada keskin.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>GitHub üzerinde oy ver</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Windows bir tarayıcı açamadı. Bunun yerine adresi kopyalayın:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>Çerçeve başlığı</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>Slaytın sekmesinde ve dışarı aktarılan slaytta görünen başlığı.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>Tahta tuvali</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>Kaligrafi</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>Paleti taşımak için sürükleyin</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>Silgi</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>LiveView görünümünü dondur</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>LiveView kaynak penceresine git</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>Kaynak pencereye git</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>Vurgulayıcı</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>Şekil ekle</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>Lazer işaretçi</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>Kaydır</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>Kaydır (H). Herhangi bir araçla kaydırmak için Ara Çubuğu tuşunu basılı tutun veya sağ ya da orta düğmeyle sürükleyin</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>Kalem</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>Bu araçları Ekle satırına geri koy</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>Dikdörtgen veya kement</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>LiveView görünümünü sürdür</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>Seç. Kement için basılı tutun veya yeniden dokunun</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>Parçacık türü</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>Yolları kopyala</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>Bazı dosyalar içeri aktarılamadı</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>Bu dosyalar eksik veya okunamaz olduğu için atlandı.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>Bunu bana bir daha gösterme</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>Fareyle çizilsin mi?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>Fare modunu etkinleştir</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard kalem ve dokunmatik ekran için tasarlanmıştır. Fare kullanmayı tercih ederseniz Tercihler bölümünden Fareyle çizim açılabilir.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>Bu durumda sol düğme seçili aracı kullanır, Ctrl ile sol düğme de bir kapsayıcıyı taşır ve yeniden boyutlandırır. Kaydırmak için sağ veya orta düğmeyle sürükleyin, Ara Çubuğu tuşunu basılı tutup sürükleyin ya da Kaydır aracı için H tuşuna basın. Fare basınç bildirmez, bu yüzden mürekkep eşit kalınlıkta çizilir. Kalemle ilgili hiçbir şey değişmez.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>Fare basınç bildirmez, bu yüzden çizgiler eşit kalınlıkta çizilir; kalınlığı hızdan geldiği için değişmeye devam eden tek araç Kaligrafi aracıdır. Kalem; basınç, arka silgi, avuç içi reddi ve bir dokunuşun ne yapacağını gösteren üzerine gelme göstergesi ekler.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>Devam</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>Bunu bir daha gösterme</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>Kalem veya dokunmatik ekran bulunamadı</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard, kalemle veya parmakla çizim için tasarlanmıştır. Windows bu bilgisayarda kalem tableti ve dokunmatik ekran bildirmiyor.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>Her slaytın çevresinde bir çerçeve</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>PNG olarak gelen bir slaytın genişliğinin kaç piksel olacağını değiştirin</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>İçeri aktar</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>PowerPoint içeri aktar</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>Gizli slaytları dahil et</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>Düzen</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>PNG çözünürlüğü:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>Resimler</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>SQLBI Whiteboard hakkında</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>Çerçeve ekle: tahtaya çizilen ve Dışarı aktar komutunun olduğu gibi kullandığı bir slayt</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>Bu tahtaya PowerPoint sunusu, resim veya .wimport tarifi ekle</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>LiveView ekle</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>Ok</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>Öne getir</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>Seçili kapsayıcıyı en öne getir</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>Seçimi bir adım öne getir</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>En öne getir</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>Yalnızca tuval</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>Darbeleri temizle</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>Etiket yazmak için tahtaya tıklayın</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>Eğri</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>Tasarım</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>Elmas</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>Seçili LiveView bağlantısını kes. Son kare kalır; Yeniden bağlan canlı akışı geri getirir.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>İndir</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>Dikdörtgen çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>Üçgen çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>Kapsül çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>Beşgen çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>Paralelkenar çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>Elmas çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>Yuvarlatılmış dikdörtgen çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>Çizgi çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>Eğri ok çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>Blok ok çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>Elips çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>Ok çizmek için tahtada sürükleyin</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>Dü_zen</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>Elips</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>Dışarı aktar</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>PowerPoint veya PDF olarak dışarı aktar</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>_Dosya</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>Çerçeve</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>Dondur</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>Seçili LiveView görünümünü dondur veya sürdür</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>Tam ekran</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>Tam ekran</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>Kılavuz</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>_Yardım</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>Çerçeveleri ve başlıklarını gizle</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>Başlığı ve sekmeleri gizle, pencere boyutunu koru</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>İçeri aktar</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>_Ekle</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>Bu araçları taşınabilir bir palette tut</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>Çizgi</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>Şimdi değil</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>Palet</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>Paralelkenar</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>Yapıştır</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>Yapıştır</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>Beşgen</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>Tercihler</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>Yeniden bağlan</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>Seçili LiveView görünümünü yeniden bağla</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>Dikdörtgen</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>Yinele</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>Yinele</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>Tahtadaki tüm mürekkep darbelerini kaldır</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>Yuvarlak</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>Farklı kaydet</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>Farklı kaydet</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>Geriye gönder</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>Seçili kapsayıcıyı en arkaya gönder</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>Seçimi bir adım geriye gönder</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>En arkaya gönder</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>Tahtanın arkasında soluk bir kılavuz göster</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>Çerçeveleri göster</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>Kapsül</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>Metin</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>Üçgen</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>Tasarım araçlarını aç</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>Geri al</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>Geri al</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>_Görünüm</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>Kalem veya kaligrafi</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>Değişiklikleri at</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>Sonraya sakla</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>Dosyaya dokunmayın. Bu tahta bir sonraki başlatmada geri gelir.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>Değişiklikleri atın ve dosyayı son kaydedildiği hâliyle bırakın.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikler</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>SQLBI Whiteboard {0} kullanılabilir.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: %{1}</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

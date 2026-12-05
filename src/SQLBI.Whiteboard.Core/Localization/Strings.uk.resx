@@ -1,0 +1,1950 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Про SQLBI Whiteboard</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>Доступна версія {0}.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Версія {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>Область {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>Огляд</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>Відтворення огляду</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>Записування файлу</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>Слайд</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} пт</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, альбомна</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>Не вдалося експортувати</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>Порядок малювання</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>Редагований</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>Експорт у PDF</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>Експорт у PowerPoint</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Letter, альбомна</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>Один слайд на область</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>Сторінки</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>Документ PDF|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>Зображення</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>Презентація PowerPoint|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>Порядок читання</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>Слайди</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>Стандартний (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>Дошка без назви</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>Векторний</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>Уся дошка на одному слайді</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>Широкоформатний (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>Форматування {0}</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>Форматування {0} поки що недоступне</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>Проголосуйте на GitHub за форматування й автоматичне визначення {0}. Поставте реакцію «палець угору» до першого допису в задачі, щоб ми надали цій мові вищий пріоритет.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>Зображення</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0} уже використовується. Звільніть це сполучення клавіш в іншій програмі або виберіть інше в параметрах.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>Вибране вікно закрилося. Виберіть інше вікно.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>Стовпців: {0}</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>У файлі {0} немає нічого для імпорту.</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>Файл {0} має незбережені зміни від {1}, що залишилися після неочікуваного завершення роботи SQLBI Whiteboard.&#10;&#10;Відкрити ці зміни замість збереженого файлу? Якщо вибрати «Ні», відкриється збережений файл, а зміни буде відкинуто.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>Файл {0} завеликий для імпорту як тексту.</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>Блокова стрілка</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>Каліграфія</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>Не вдалося додати LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>Не вдалося скопіювати виділене</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>Не вдалося від’єднати LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>Не вдалося вставити перетягнутий файл</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>Не вдалося дублювати виділене</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>Не вдалося заморозити LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>Не вдалося перейти до вікна LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>Не вдалося імпортувати</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>Не вдалося імпортувати зображення</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Не вдалося імпортувати Microsoft Whiteboard</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>Не вдалося імпортувати дошку</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>Не вдалося відкрити</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>Не вдалося відкрити дошку</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>Не вдалося вставити вміст буфера обміну</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>Не вдалося підготувати експорт</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>Не вдалося знову під’єднати LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>Не вдалося зареєструвати сполучення клавіш LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>Не вдалося відновити попередній сеанс</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>Не вдалося відновити LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>Не вдалося повернутися до LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>Не вдалося зберегти дошку</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>Не вдалося вибрати джерело LiveView</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>Створити нову дошку? Усі незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>Власний</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>Перетягніть по порожньому полотну, щоб намалювати ласо</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>Перетягніть по порожньому полотну, щоб намалювати прямокутник</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>Експорт</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>Перейти до вікна джерела. {0} перемикає між ним і Whiteboard.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>Імпорт</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Імпорт Microsoft Whiteboard</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>Імпорт PowerPoint</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>Файли для імпорту|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|Презентація PowerPoint|*.pptx|Експорт Microsoft Whiteboard|*.zip|Імпорт Whiteboard|*.wimport|Зображення|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>Ласо</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>Ласо. Утримуйте або торкніться ще раз, щоб вибрати прямокутник</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>Помилка захоплення LiveView</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>Ціль LiveView</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>Відкрити</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>Відкрити цю дошку? Усі незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>Відкрити цю презентацію як нову дошку? Усі незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>Відкрити цей імпорт? Усі незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>Відкрити цей експорт Microsoft Whiteboard як нову дошку? Усі незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>Перо</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>Заокруглений прямокутник</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>Зберегти дошку</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>Зберегти дошку як</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>Виділити</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>Виділити. Утримуйте або торкніться ще раз, щоб вибрати ласо</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>Розмір {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>Слайд {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>Робота SQLBI Whiteboard неочікувано завершилася, коли була відкрита дошка.&#10;&#10;Відновити її? Якщо вибрати «Ні», її буде відкинуто.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>Робота SQLBI Whiteboard неочікувано завершилася, коли було відкрито дошок: {0}. Найновішу з них можна відновити зараз, а решту буде запропоновано під час наступного запуску.&#10;&#10;Відновити її? Якщо вибрати «Ні», її буде відкинуто.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>Навчання</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>Не вдалося однозначно визначити вікно джерела. Захоплення LiveView і далі доступне.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>Не вдалося активувати вікно джерела. Можливо, його закрито; під’єднайте LiveView знову, щоб вибрати його ще раз.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>На дошці немає нічого для експорту.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>Ці об’єкти не мають відповідників у SQLBI Whiteboard і не були імпортовані:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Документ Whiteboard|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Документ Whiteboard|*.wboard|Імпорт Whiteboard|*.wimport|Презентація PowerPoint|*.pptx|Експорт Microsoft Whiteboard|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>Windows Graphics Capture не підтримується на цьому комп’ютері.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>Локальний засіб відтворення діаграм недоступний. Перевірте WebView2 Runtime і перезапустіть Whiteboard.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>Whiteboard малює до 16 діаграм в одному контейнері Markdown.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[Зображення: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Відтворення діаграми Mermaid…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>Директиви конфігурації діаграм не підтримуються.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>Введіть код діаграми Mermaid у цьому блоці коду.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>Whiteboard приймає до 12 000 символів на діаграму.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>Відтворення діаграми скасовано.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>Mermaid не вдалося відтворити цю діаграму. Перевірте її синтаксис.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>Засіб відтворення діаграм закрився.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>Локальні файли діаграм відсутні або не читаються. Зберіть або перевстановіть Whiteboard.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>Локальний засіб відтворення діаграм зупинився. Перезапустіть Whiteboard, щоб спробувати ще раз.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>Забагато діаграм у черзі. Перезапустіть Whiteboard, щоб спробувати ще раз.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0} не є експортом Microsoft Whiteboard.</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>Настроюваний об’єкт&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>Елементи груп</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Компонент Loop</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Компонент Loop]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>Елементи шаблонів</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>Робочий елемент</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>Малювання мишею ввімкнено, тому ліва кнопка використовує інструмент, вибраний на панелі інструментів. Щоб перемістити контейнер або змінити його розмір, утримуйте Ctrl і перетягуйте; Ctrl і подвійне клацання підганяють контейнер до полотна. Щоб панорамувати, перетягуйте правою або середньою кнопкою, утримуйте Space і перетягуйте або натисніть H, щоб вибрати інструмент «Панорамування».</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>Малювання мишею вимкнено, тому миша панорамує, масштабує й переміщує контейнери, але не малює. Щоб панорамувати, перетягуйте правою або середньою кнопкою, утримуйте Space і перетягуйте або натисніть H, щоб вибрати інструмент «Панорамування». Увімкнути малювання можна в меню Довідка &gt; Параметри &gt; Введення.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} з {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>Дошка</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>Підключення до PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>Для імпорту презентації PowerPoint на цьому ПК потрібна програма PowerPoint з Microsoft 365.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>Відкриття презентації</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>Читання слайдів</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>Запуск PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>прихованих: {0}</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>Ширина: {0} пікс.</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>Рядок на кожен розділ</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>Авто</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>Готово</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>Усі слайди в цій презентації приховано.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>Точно так, як малює PowerPoint, у фіксованому розмірі</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>Один стовпець</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>Один рядок</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>Зображення</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>PowerPoint не вдалося відкрити цей файл.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>Чітко за будь-якого масштабу, зі шрифтами презентації</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>Слайд {0} з {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>Слайд 1 з {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG або PNG для слайда, шрифтів якого бракує</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>Не вдалося повернути попередній вміст буфера обміну.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>Заливка: {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>А</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>Стрілка</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>Ж</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>Жирний</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>Перемістити вперед</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>На передній план</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>Копіювати</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>Вигнута стрілка</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>Дублювати</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>Фіксовані</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>Шрифт</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>К</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>Курсив</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>Залишати кожен кінець там, де його відпущено</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>Лінія</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>Більше</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>Переміщувати кожен кінець на бік, звернений до іншого</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>Без заливки</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>Перемістити назад</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>На задній план</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>Розмір</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>Повернути на 45° проти годинникової стрілки</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>Повернути на 45° за годинниковою стрілкою</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>Ввести текст у фігуру</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>П</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>Підкреслений</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>Заморозити</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>Заморозити вибраний LiveView</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>Сховати рамки та їхні назви</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>Сховати сітку за дошкою</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>Тримати ці інструменти на палітрі, яку можна переміщати</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>Сховати інструменти дизайну й повернутися до режиму «{0}»</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>Повернути ці інструменти в цей рядок</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>Відновити</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>Відновити вибраний LiveView</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>Показати бліду сітку за дошкою</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>Показати рамки та їхні назви</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>Увімкнути інструменти дизайну</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. Слайд {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>У файлі SVG немає нічого для малювання.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>Код {0}</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>Код DAX</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>Код DAX для {0}</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>Код KQL</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>Код KQL для {0}</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>Звичайний текст</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>Запит</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>Код SQL</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>Код SQL для {0}</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>У дошці «{0}» є незбережені зміни</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>Повернутися до дошки й продовжити роботу.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>Повернутися до дошки. Лише цей варіант зберігає під’єднання трансляції LiveView.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>Записати зміни в «{0}».</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>Ці області не вдалося розрізати, бо текст у них дрібніший за заданий: {0}.</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, і ще {0}</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>Одна сторінка на область</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>Спочатку сторінка огляду</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>Спочатку слайд огляду</value>
+  </data>
+  <data name="Export_PageCount_One" xml:space="preserve">
+    <value>{0} сторінка</value>
+  </data>
+  <data name="Export_PageCount_Few" xml:space="preserve">
+    <value>{0} сторінки</value>
+  </data>
+  <data name="Export_PageCount_Many" xml:space="preserve">
+    <value>{0} сторінок</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>Відтворення сторінки {0} з {1}</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>Відтворення слайда {0} з {1}</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>область {0} у масштабі {1} %</value>
+  </data>
+  <data name="Export_SlideCount_One" xml:space="preserve">
+    <value>{0} слайд</value>
+  </data>
+  <data name="Export_SlideCount_Few" xml:space="preserve">
+    <value>{0} слайди</value>
+  </data>
+  <data name="Export_SlideCount_Many" xml:space="preserve">
+    <value>{0} слайдів</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>Найменший текст на сторінці</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>Найменший текст на слайді</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, з оглядом на початку</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>Уся дошка на одній сторінці</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>{0} у цій презентації</value>
+  </data>
+  <data name="Import_MissingFonts_One" xml:space="preserve">
+    <value>{0} слайд використовує зображення, бо його шрифтів немає на цьому ПК.</value>
+  </data>
+  <data name="Import_MissingFonts_Few" xml:space="preserve">
+    <value>{0} слайди використовують зображення, бо їхніх шрифтів немає на цьому ПК.</value>
+  </data>
+  <data name="Import_MissingFonts_Many" xml:space="preserve">
+    <value>{0} слайдів використовують зображення, бо їхніх шрифтів немає на цьому ПК.</value>
+  </data>
+  <data name="Import_MissingVector_One" xml:space="preserve">
+    <value>{0} слайд використовує зображення, бо PowerPoint не надав його SVG.</value>
+  </data>
+  <data name="Import_MissingVector_Few" xml:space="preserve">
+    <value>{0} слайди використовують зображення, бо PowerPoint не надав їхні SVG.</value>
+  </data>
+  <data name="Import_MissingVector_Many" xml:space="preserve">
+    <value>{0} слайдів використовують зображення, бо PowerPoint не надав їхні SVG.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>У цій презентації їх немає</value>
+  </data>
+  <data name="Import_SectionCount_One" xml:space="preserve">
+    <value>{0} розділ</value>
+  </data>
+  <data name="Import_SectionCount_Few" xml:space="preserve">
+    <value>{0} розділи</value>
+  </data>
+  <data name="Import_SectionCount_Many" xml:space="preserve">
+    <value>{0} розділів</value>
+  </data>
+  <data name="Import_SlideCount_One" xml:space="preserve">
+    <value>{0} слайд</value>
+  </data>
+  <data name="Import_SlideCount_Few" xml:space="preserve">
+    <value>{0} слайди</value>
+  </data>
+  <data name="Import_SlideCount_Many" xml:space="preserve">
+    <value>{0} слайдів</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>Пурпуровий</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>М’ятний</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>Майже чорний</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>Помаранчевий</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>Рожевий</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>Небесний</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>Синьо-зелений</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>Кіноварний</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>Жовтий</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Для діаграм Mermaid потрібне середовище Microsoft Edge WebView2 Runtime, яке не встановлено на цьому ПК. Установіть його та перезапустіть Whiteboard. Посилання для завантаження є в розділі запитань і відповідей на whiteboard.sqlbi.com.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>Програма</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>Примітка</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>Посилання</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>Список</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>Вбудовані програми</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>Настроювані елементи</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>Рамки</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>Групи</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>Розміщені об’єкти</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Об’єкти Loop</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>Реакції</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>Таблиці</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>Застарілі шаблони</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>Невідомі</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>Робочі елементи</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>Текст: {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>Залишити інструмент</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>Повернутися до виділення</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>«Залишити інструмент» лишає активним інструмент фігури, з’єднувача чи тексту, тож наступне перетягування малює ще один такий самий об’єкт. «Повернутися до виділення» вмикає інструмент «Виділити», щойно намальовано один об’єкт, і цей об’єкт лишається виділеним, тож наступне перетягування переміщує його, а не починає новий.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>вставлення&#10;вставити&#10;фігура&#10;з’єднувач&#10;текст&#10;інструмент&#10;нотатка&#10;стікер&#10;виділити&#10;вибрати&#10;після</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>Чи лишається інструмент вставлення для наступного перетягування</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>Після вставлення об’єкта</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>Лише об’єкти повністю всередині</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>Об’єкти частково всередині</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>«Об’єкти частково всередині» виділяє все, чого торкається область, тож швидкий рух захоплює всю діаграму. «Лише об’єкти повністю всередині» виділяє штрих або об’єкт, лише коли він цілком усередині, тож можна вибрати щось одне серед інших.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>виділення&#10;виділити&#10;вибрати&#10;область&#10;рамка&#10;ласо&#10;всередині&#10;частково&#10;повністю</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>Чи має об’єкт бути цілком усередині області</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>Область виділяє</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>Вимк.</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>Увімк.</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>Дошка</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>Загальні</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>Імпорт</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>Введення</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>Лазерна указка</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>Виділення</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>Запуск</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>Панель інструментів</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>Оновлення</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>Раз на день програма запитує в GitHub, чи є новіша випущена збірка. Ідентифікатор комп’ютера не надсилається. Інсталяції з Microsoft Store оновлює Store, і вони цього запиту не надсилають.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>оновлення&#10;оновити&#10;версія&#10;github&#10;завантаження&#10;випуск&#10;реліз</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>Раз на день запитувати в GitHub, чи є новіша збірка</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>Перевіряти наявність нових версій</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>глибина&#10;вперед&#10;назад&#10;дублювати&#10;копія&#10;порядок&#10;z-порядок&#10;шар&#10;власний</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>Перемістити вперед, Перемістити назад і Дублювати</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>Глибина й дублювання</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>вставлення&#10;фігура&#10;з’єднувач&#10;текст&#10;палітра&#10;обертання&#10;маркер&#10;власний</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>Вкладка «Вставлення» й палітра, інструменти фігур, з’єднувачів і тексту</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>Інструменти дизайну</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Через 20 секунд без введення пером, дотиком, мишею чи з клавіатури у Whiteboard вікно заповнює монітор, не перехоплюючи фокус. Робота в іншій програмі не перезапускає відлік. F11 і Esc, як завжди, виходять із повноекранного режиму й перезапускають ці 20 секунд.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>повноекранний&#10;на весь екран&#10;повний екран&#10;автоматично&#10;простій&#10;бездіяльність&#10;20 секунд&#10;фон&#10;фокус&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>Заповнювати монітор після 20 секунд без введення</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>Переходити в повноекранний режим під час простою</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>Ігнорувати</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>Рекурсивно</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>Один раз</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>«Ігнорувати» залишає виділення, створене областю. «Один раз» також додає те, що торкається виділення, тож підпис біля зображення теж буде виділено. «Рекурсивно» повторює це, доки нічого не додається, тож один штрих виділяє всю пов’язану діаграму.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>виділення&#10;виділити&#10;розширити&#10;дотик&#10;суміжні&#10;збільшити&#10;рекурсивно&#10;пов’язаний&#10;сусідній</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>Чи розширюється виділення на те, чого воно торкається</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>Розширення на суміжні</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>виділення&#10;штрих&#10;ласо&#10;область&#10;розширити&#10;суміжні&#10;власний</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>Виділення штрихів торканням, ласо, два параметри виділення</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>Розширене виділення</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>Вимк.</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>Увімк.</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>Коли перо не виявлено</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>«Вимк.» залишає один палець для панорамування дошки. «Увімк.» дає змогу одним пальцем малювати поточним інструментом і додає на панель інструментів «Гумку» й «Панорамування». «Коли перо не виявлено» малює, лише якщо Windows не виявляє перо.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>палець&#10;дотик&#10;сенсор&#10;перо&#10;малювати&#10;планшет&#10;стилус&#10;дигітайзер</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>Чи один палець малює, чи панорамує</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>Малювання пальцем</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>Крапки</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>Лінії</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>Вимк.</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>«Лінії» або «Крапки» малюють бліду сітку під усім, що на екрані, але ніколи в експорті, попередньому перегляді чи ескізі в Провіднику.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>сітка&#10;лінії&#10;крапки&#10;точки&#10;фон&#10;дошка&#10;масштаб&#10;міліметрівка&#10;клітинка&#10;у клітинку</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>Бліда сітка з ліній або крапок за дошкою</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>Фонова сітка</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>Пікселі за масштабу 100 %. Застосовується до наступного файлу .wimport, не переставляючи наявні контейнери. Типове значення — 32 пікс.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>імпорт&#10;wimport&#10;горизонтальний&#10;інтервал&#10;відступ&#10;проміжок&#10;пікселі&#10;макет</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>Відстань між імпортованими контейнерами в рядку</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>Горизонтальний інтервал</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>пікс.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>Пікселі за масштабу 100 %, від низу найвищого елемента попереднього рядка. Застосовується до явних розривів рядків і автоматичного переносу в наступному файлі .wimport. Типове значення — 32 пікс.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>імпорт&#10;wimport&#10;вертикальний&#10;інтервал&#10;відступ&#10;проміжок&#10;пікселі&#10;рядок&#10;лінія&#10;макет</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>Відстань між імпортованими рядками</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>Вертикальний інтервал</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>пікс.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>Коли вимкнено, фігури, з’єднувачі й текст беруться з вкладки «Вставлення» на смузі вкладок, а утримання кнопки «Виділити» змінює те, що малює перетягування по порожньому полотну. Коли ввімкнено, на плаваючій панелі інструментів поруч із «Виділити» з’являється кнопка «Вставити», спливне меню якої пропонує те саме, а на «Виділити» — шеврон із варіантами «Прямокутник» і «Ласо».</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>вставлення&#10;фігура&#10;панель інструментів&#10;ласо&#10;виділити&#10;шеврон&#10;спливне меню&#10;кнопка</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>Кнопка «Вставити» й шеврон ласо на ширшій панелі</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>«Вставити» й «Ласо» на панелі інструментів</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>Коли ввімкнено, на панелі є дев’ять фігур, три з’єднувачі й «Текст» там, де їх легко дістати під час малювання. За маркер уздовж лівого краю панель можна перетягнути будь-куди у вікні мишею, пером або пальцем.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>вставлення&#10;палітра&#10;фігура&#10;з’єднувач&#10;текст&#10;закріпити&#10;плаваюча&#10;перемістити&#10;перетягнути</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>Переміщувана палітра з фігурами, з’єднувачами й текстом</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>Палітра вставлення</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>лазер&#10;згасання&#10;затухання&#10;слід</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>Скільки часу слід зникає після утримання</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>Тривалість згасання</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>с</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>Кожен штрих окремо</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>Спільно для штрихів</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>Чи новий штрих підтримує попередній слід, чи запускає власний таймер.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>лазер&#10;утримання&#10;спільний&#10;штрих</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>Чи новий штрих підтримує попередній слід</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>Утримання</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>лазер&#10;згасання&#10;утримання&#10;слід&#10;тривалість</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>Скільки часу лазер лишається повністю видимим після відривання пера</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>Тривалість сліду</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>с</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>Товстий</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>Тонкий</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>Середній</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>Під час швидкого торкання перо передає слабкий натиск. Кожен варіант показує таке торкання над упевненим штрихом. Варіанти по-різному стоншують легке торкання й не змінюють упевнений штрих.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>лазер&#10;товщина&#10;ширина&#10;натиск&#10;тиск&#10;слід</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>Наскільки стоншується легкий дотик</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>Товщина сліду</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>У Whiteboard переходить до вікна джерела вибраного LiveView або останнього відвіданого. З будь-якої іншої програми чи віртуального робочого стола повертає до Whiteboard і відновлює цей LiveView. Інша програма, що використовує ті самі клавіші, не отримує їх, поки LiveView показує вікно.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;сполучення клавіш&#10;гаряча клавіша&#10;клавіатура&#10;клавіші&#10;перемкнути&#10;джерело&#10;вікно&#10;повернутися&#10;віртуальний робочий стіл&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Перемикання між Whiteboard і вікном LiveView</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>Сполучення клавіш вікна джерела</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>Власний</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>Дизайн</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>Навчання</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>«Дизайн» пропонує всі інструменти. «Навчання» залишає інструменти анотування й ласо, а решту приховує. «Власний» використовує групи нижче.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>режим&#10;навчання&#10;дизайн&#10;власний&#10;простий&#10;сховати&#10;інструменти&#10;вставлення</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>Які елементи дизайну пропонує дошка</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>Вимк.</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>Увімк.</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>Коли немає пера чи сенсорного екрана</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>«Вимк.» залишає ліву кнопку для переміщення контейнерів і зміни їхнього розміру. «Увімк.» дає змогу малювати нею поточним інструментом і додає на панель інструментів «Гумку» й «Панорамування»; тоді контейнер переміщують Ctrl і ліва кнопка. «Коли немає пера чи сенсорного екрана» малює, лише якщо Windows не виявляє ні того, ні іншого.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>миша&#10;малювати&#10;малювання&#10;вказівник&#10;без пера&#10;дигітайзер&#10;ліва кнопка&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>Що робить ліва кнопка миші</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>Малювання мишею</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>Зупиняє захоплення, поки на передньому плані інша програма, і залишає видимим останній кадр. LiveView, призупинені вручну, лишаються призупиненими. Діалогові вікна Whiteboard не вважаються перемиканням програм.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;захоплення&#10;пауза&#10;призупинити&#10;відновити&#10;фокус&#10;фон&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>Відновлювати раніше активні LiveView, коли ви повертаєтеся</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Призупиняти, коли Whiteboard втрачає фокус</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>Лазер</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>Пряма лінія</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>Утримуйте бічну кнопку для «Лазера» або натисніть і утримуйте її перед початком штриха для «Прямої лінії». Відпускання кнопки завершує дію; натискання посеред штриха не вмикає «Пряму лінію». Зворотний кінець і верхня кнопка завжди стирають.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>перо&#10;бічна кнопка&#10;кнопка&#10;лазер&#10;пряма&#10;лінія&#10;shift&#10;стилус&#10;гумка&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>Що робить утримання бічної кнопки</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>Кнопка пера</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>Очистити пошук</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>Немає відповідних параметрів.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (не під’єднано)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>Докладніше про «{0}»</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>Перемістити вниз</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>Перемістити вгору</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>Основний монітор</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>Пошук параметрів</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq, якщо є</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>властивість&#10;панель&#10;колір&#10;товщина&#10;заливка&#10;шрифт&#10;меню&#10;власний</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>Панель над виділенням: колір, товщина, заливка й шрифт</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>Панель властивостей</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>Повертатися до дошки, яку було відкрито під час останнього закриття програми, з тим самим масштабом і положенням; якщо вимкнено, кожен запуск відкриває порожню дошку. Контейнер LiveView повертається як його останній кадр і потребує команди «Під’єднати знову».</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>сеанс&#10;відновити&#10;відкрити знову&#10;автозбереження&#10;відновлення&#10;збій&#10;запуск&#10;останній</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>Повертатися до того, що було відкрито під час останнього закриття</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>Знову відкривати останню дошку</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>Вимк.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>Увімк.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>Коли вимкнено, «Гумка» є на панелі інструментів, лише коли її туди додає малювання пальцем або мишею, бо зворотний кінець пера вже стирає. Коли ввімкнено, вона лишається там і для пера; це єдиний спосіб дістатися до «Гумки» пером без зворотного кінця. У компактних макетах вона стає в ряд інструментів, а в макеті «Подвійна палітра» розміщується під палітрою. На «Панорамування» це не впливає: воно лишається на панелі, лише коли його туди додає щось інше.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>гумка&#10;ластик&#10;панель інструментів&#10;кнопка&#10;перо&#10;стерти&#10;стирання&#10;без гумки</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>Тримати її на панелі для пера без гумки</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>Завжди показувати «Гумку»</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>Вставлення перебирає формати згори вниз і використовує перший, що приймає текст. «Звичайний текст» приймає будь-який текст і стоїть останнім, тож код і Markdown розпізнаються раніше. Поставте його першим, щоб усе вставлялося як звичайний текст. Розпізнані розширення файлів (.dax, .sql, .kql, .txt) зберігають свою мову. Мов, які ви вибираєте вручну в контейнері, у цьому списку немає.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>фрагмент&#10;мова&#10;dax&#10;sql&#10;kql&#10;вставити&#10;вставлення&#10;формат&#10;текст&#10;порядок</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>Яким форматом спершу пробувати вставлений текст</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>Порядок форматів фрагментів</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>Заповнювати поточний монітор і приховувати заголовок і вкладки під час наступного запуску програми. F11 і далі перемикає цей режим у поточному сеансі. Ctrl+F11 приховує елементи інтерфейсу, не заповнюючи монітор.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>повноекранний&#10;на весь екран&#10;повний екран&#10;f11&#10;розгорнути</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>Заповнювати монітор і приховувати елементи інтерфейсу під час запуску</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>Запускати в повноекранному режимі</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>монітор&#10;дисплей&#10;екран&#10;cintiq&#10;wacom</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>Який дисплей використовує вікно під час запуску</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>Відкривати на</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>Коли малювання мишею вимкнено, вибір інструмента на панелі мишею пропонує його ввімкнути. Пропозиція з’являється раз за сеанс і більше не показується, якщо від неї відмовилися назавжди.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>миша&#10;пропозиція&#10;запит&#10;діалогове вікно&#10;панель інструментів&#10;запропонувати&#10;запитати</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>Запитувати раз за сеанс, коли малювання мишею вимкнено</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>Пропонувати малювання мишею, коли миша вибирає інструмент</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>Шеврон на кнопці «Перо»</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>Подвійна палітра</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>Значки біля кнопок розміру</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>«Подвійна палітра» тримає на виду кольори й розміри обох інструментів. Інші макети використовують компактну панель і панель одного інструмента.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>панель інструментів&#10;макет&#10;розташування&#10;каліграфія&#10;палітра&#10;шеврон</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>Як розташовано кольори й розміри</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>Знизу по центру</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>Знизу ліворуч</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>Знизу праворуч</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>Згори ліворуч</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>Згори праворуч</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>«Згори праворуч» тримає панель інструментів під типовим вікном доповідача «картинка в картинці» під час запису.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>панель інструментів&#10;положення&#10;розташування&#10;позиція&#10;pip&#10;картинка в картинці</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>У якому куті розташована панель інструментів</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>Положення</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>Автоматично (мова системи)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>мова&#10;локаль&#10;українська&#10;англійська&#10;російська&#10;перезапуск&#10;переклад&#10;інтерфейс</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>Нова мова застосовується після перезапуску Whiteboard</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>Мова інтерфейсу</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Повідомляти під час запуску, якщо Windows не виявляє ні графічного планшета, ні сенсорного екрана, і пояснювати, що дає малювання мишею замість пера. Вимкніть, якщо повідомлення з’являється на комп’ютері, де такий пристрій є.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>перо&#10;дотик&#10;сенсорний екран&#10;дигітайзер&#10;планшет&#10;миша&#10;попередження&#10;повідомлення&#10;запуск</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Повідомляти під час запуску, якщо Windows не виявляє дигітайзер</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>Попереджати, коли немає чим малювати</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>Ромб</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>Еліпс</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>Паралелограм</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>П’ятикутник</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>Прямокутник</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>Капсула</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>Трикутник</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>Області розрізаються, доки текст у них не читатиметься в цьому розмірі. Область, яку не можна розрізати, зменшується й позначається.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>Розрізати, доки текст не буде такого розміру; інакше зменшити й позначити.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>«Редагований»: зображення й текст як об’єкти, рукописні штрихи зверху.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>Порожній простір такої ширини за масштабу 1 розділяє області.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>Порожній простір такої ширини в екранних пікселях за масштабу 1 відокремлює дві області.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>Експорт</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Експортувати…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>Нижній колонтитул: назва дошки, дата, сторінка</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>Проміжок між областями</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>Порядок</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>Спочатку слайд огляду</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>Вміст сторінки</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>Розмір сторінки</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>«Зображення» — точна копія. «Редагований» розміщує зображення й текстові контейнери на слайді як об’єкти, а рукописні штрихи — одним зображенням над ними.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>«Зображення» — точна копія. «Векторний» малює рукописні штрихи як контури, а текст — як виділюваний текст, чіткий за будь-якого масштабу.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>Підготовка попереднього перегляду</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>Вміст слайда</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>Розмір слайда</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>Слайди</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>Найменший текст на слайді</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>Текстові контейнери в нотатках</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>«Векторний»: штрихи як контури, виділюваний текст, чітко за будь-якого масштабу.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>Проголосувати на GitHub</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>Windows не вдалося відкрити браузер. Скопіюйте адресу:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>Назва рамки</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>Назва слайда на його вкладці та на експортованому слайді.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>Полотно дошки</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>Каліграфія</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>Перетягніть, щоб перемістити палітру</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>Гумка</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>Заморозити LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>Перейти до вікна джерела LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>Перейти до вікна джерела</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>Маркер</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>Вставити</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>Вставити фігуру</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>Лазерна указка</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>Панорамування</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>Панорамування (H). Утримуйте Space або перетягуйте правою чи середньою кнопкою, щоб панорамувати будь-яким інструментом</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>Перо</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>Повернути ці інструменти в рядок «Вставлення»</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>Прямокутник або ласо</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>Відновити LiveView</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>Виділити</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>Виділити. Утримуйте або торкніться ще раз, щоб вибрати ласо</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>Тип фрагмента</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>Копіювати шляхи</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>Не вдалося імпортувати деякі файли</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>Ці файли відсутні або не читаються, тому їх пропущено.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>Більше не показувати</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>Малювати мишею?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>Увімкнути режим миші</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard розроблено для пера й сенсорного екрана. Якщо ви віддаєте перевагу миші, малювання мишею можна ввімкнути в параметрах.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>Тоді ліва кнопка використовує вибраний інструмент, а Ctrl із лівою кнопкою переміщує контейнер і змінює його розмір. Щоб панорамувати, перетягуйте правою або середньою кнопкою, утримуйте Space і перетягуйте або натисніть H, щоб вибрати інструмент «Панорамування». Миша не передає натиску, тому лінії мають рівну ширину. Для пера нічого не змінюється.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>Миша не передає натиску, тому лінія має рівну ширину — лише «Каліграфія» змінює ширину, бо вона залежить від швидкості. Перо додало б натиск, гумку на зворотному кінці, ігнорування долоні та індикатор наведення, який показує, що зробить торкання.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>Продовжити</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>Більше не показувати</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>Перо або сенсорний екран не знайдено</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>SQLBI Whiteboard створено для малювання пером або пальцем. Windows не виявляє на цьому комп’ютері ні графічного планшета, ні сенсорного екрана.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>Рамка навколо кожного слайда</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>Змінити кількість пікселів по ширині для слайда, що імпортується як PNG</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>Імпортувати</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>Імпорт PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>Включити приховані слайди</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>Роздільна здатність PNG:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>Зображення</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>Про програму</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>Про SQLBI Whiteboard</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>Додати рамку — слайд, намальований на дошці, який експорт використовує як є</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>Додати на цю дошку презентацію PowerPoint, зображення або рецепт .wimport</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>Додати LiveView</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>Стрілка</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>Стрілка</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>Вперед</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>Перемістити вибраний контейнер на передній план</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>Перемістити виділення на один рівень уперед</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>На передній план</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>Лише полотно</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>Очистити штрихи</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>Клацніть на дошці, щоб ввести підпис</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>Копіювати</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>Копіювати</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>Вигнута</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>Дизайн</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>Ромб</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>Від’єднати</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>Від’єднати вибраний LiveView. Останній кадр залишиться; «Під’єднати знову» відновлює трансляцію.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>Завантажити</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати прямокутник</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати трикутник</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати капсулу</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати п’ятикутник</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати паралелограм</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати ромб</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати заокруглений прямокутник</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати лінію</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати вигнуту стрілку</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати блокову стрілку</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати еліпс</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>Перетягніть по дошці, щоб намалювати стрілку</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>_Редагування</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>Еліпс</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>Експорт</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>Експорт у PowerPoint або PDF</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>_Файл</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>Рамка</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>Заморозити</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>Заморозити або відновити вибраний LiveView</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>На весь екран</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>На весь екран</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>Сітка</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>_Довідка</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>Сховати рамки та їхні назви</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>Сховати заголовок і вкладки, зберігши розмір вікна</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>Імпорт</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>В_ставлення</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>Тримати ці інструменти на палітрі, яку можна переміщати</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>Лінія</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>Створити</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>Не зараз</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>Відкрити</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>Відкрити</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>Палітра</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>Паралелограм</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>Вставити</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>Вставити</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>П’ятикутник</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>Під’єднати знову</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>Знову під’єднати вибраний LiveView</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>Прямокутник</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>Повторити</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>Повторити</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>Видалити з дошки всі рукописні штрихи</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>Заокруглений</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>Зберегти як</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>Зберегти як</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>Перемістити вибраний контейнер на задній план</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>Перемістити виділення на один рівень назад</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>На задній план</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>Показати бліду сітку за дошкою</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>Показати рамки</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>Капсула</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>Трикутник</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>Увімкнути інструменти дизайну</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>_Вигляд</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>Перо або каліграфія</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>Відкинути зміни</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>Залишити на потім</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>Не змінювати файл. Ця дошка повернеться під час наступного запуску.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>Відкинути їх і залишити файл таким, яким його було востаннє збережено.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>Незбережені зміни</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>Доступна версія SQLBI Whiteboard {0}.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1} %</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

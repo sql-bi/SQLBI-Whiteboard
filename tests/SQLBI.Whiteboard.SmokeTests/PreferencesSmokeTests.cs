@@ -1,8 +1,13 @@
+using System.Globalization;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
+using System.Windows.Documents;
+using SQLBI.Whiteboard.Core.Geometry;
+using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.SmokeTests;
 
@@ -16,13 +21,15 @@ internal static class PreferencesSmokeTests
             // Load the real styles without starting the application or touching
             // the user's settings. One Application to a process, so every check
             // in here shares it.
-            var app = new App();
-            app.InitializeComponent();
+            var previousDefaultUiCulture = CultureInfo.DefaultThreadCurrentUICulture;
+            var app = new App(new AppSettings { InterfaceLanguage = "en" }, CultureInfo.CurrentUICulture);
             try
             {
+                app.InitializeComponent();
                 CheckImportSliders();
                 CheckAutoFullScreen();
                 CheckDrawnChoices();
+                CheckLanguageAndSearch();
             }
             catch (Exception exception)
             {
@@ -31,6 +38,7 @@ internal static class PreferencesSmokeTests
             finally
             {
                 app.Shutdown();
+                CultureInfo.DefaultThreadCurrentUICulture = previousDefaultUiCulture;
             }
         });
         thread.SetApartmentState(ApartmentState.STA);
@@ -39,6 +47,101 @@ internal static class PreferencesSmokeTests
         if (failure is not null)
         {
             throw new InvalidOperationException("Preferences smoke tests failed.", failure);
+        }
+    }
+
+    private static void CheckLanguageAndSearch()
+    {
+        var numericCulture = CultureInfo.CurrentCulture;
+        var englishUi = CultureInfo.CurrentUICulture;
+        var settings = new AppSettings();
+        static string Resolve(string? preference, string system) =>
+            UiLanguageSelection.ResolveCulture(preference, CultureInfo.GetCultureInfo(system)).Name;
+        Assert(UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "en") &&
+            UiLanguageSelection.SupportedLanguages.Any(language => language.Name == "ru"),
+            "The build should record English and every Strings.<culture>.resx as interface languages.");
+        Assert(Resolve(null, "ru-RU") == "ru-RU" && Resolve(null, "en-GB") == "en-GB" && Resolve(null, "sv-SE") == "en-US" &&
+            Resolve(null, "pt-PT") == "pt-PT" && Resolve(null, "zh-CN") == "zh-CN" && Resolve(null, "zh-TW") == "en-US",
+            "Automatic uses supported system languages and falls back to English.");
+        Assert(Resolve("en", "ru-RU") == "en-US" && Resolve("ru", "en-GB") == "ru" && Resolve("ru", "ru-RU") == "ru-RU",
+            "An explicit language takes precedence over the Windows display language, keeping Windows' region when it matches.");
+        Assert(Resolve("xx-unknown", "sv-SE") == "en-US" && Resolve("xx-unknown", "ru-RU") == "ru-RU",
+            "A language this build does not carry follows Windows.");
+        Assert(settings.InterfaceLanguage is null,
+            "An absent language choice follows the system language.");
+        Assert(AppSettingsSerializer.Parse("""
+            { "interfaceLanguage": 7, "startFullScreen": true }
+            """) is { InterfaceLanguage: null, StartFullScreen: true },
+            "A malformed language should preserve the rest of the preferences.");
+
+        CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("ru-RU");
+        string? saved = null;
+        var window = new PreferencesWindow(settings, () => saved = AppSettingsSerializer.Format(settings));
+        try
+        {
+            Assert(window.Title == "Настройки", "Russian preferences should load strings from the satellite assembly.");
+            var language = Descendants(window).OfType<ComboBox>()
+                .Single(combo => AutomationProperties.GetName(combo) == "Язык интерфейса");
+            Assert(language.Items.Count == UiLanguageSelection.SupportedLanguages.Count + 1 && language.SelectedItem is SettingChoice selected &&
+                selected.Id == UiLanguageSelection.Automatic, "The language picker should show Automatic and all choices.");
+            foreach (var choiceId in new[] { "en", "ru", UiLanguageSelection.Automatic })
+            {
+                language.SelectedItem = language.Items.OfType<SettingChoice>().Single(choice => choice.Id == choiceId);
+                Assert(saved is not null && (AppSettingsSerializer.Parse(saved).InterfaceLanguage ?? UiLanguageSelection.Automatic) == choiceId,
+                    "Changing the UI language exposes the new value to the existing persistence callback.");
+            }
+            Assert(CultureInfo.CurrentUICulture.Name == "ru-RU" && Equals(CultureInfo.CurrentCulture, numericCulture),
+                "Selecting a language applies only after restart and never changes numeric culture.");
+
+            var search = Descendants(window).OfType<TextBox>()
+                .Single(textBox => AutomationProperties.GetName(textBox) == "Найти настройку");
+            foreach (var query in new[] { "стёрка", "стерка", "eraser" })
+            {
+                search.Text = query;
+                var displayed = Descendants(window).OfType<TextBlock>()
+                    .Select(text => new TextRange(text.ContentStart, text.ContentEnd).Text)
+                    .Where(text => !string.IsNullOrWhiteSpace(text))
+                    .ToArray();
+                Assert(displayed.Contains("Всегда показывать ластик"),
+                    $"Preferences should find the eraser setting for {query}. Visible text: {string.Join(" | ", displayed)}");
+            }
+
+            Assert(SettingsCatalog.MatchIndex("вперёд", "вперед") == 0,
+                "Search and visible highlighting should both fold ё to е.");
+            CheckRussianFillTooltip();
+            CheckRussianPageCounts();
+        }
+        finally
+        {
+            window.Close();
+            CultureInfo.CurrentUICulture = englishUi;
+        }
+
+        Assert(SettingsCatalog.Filter("миллиметровка", null, settings)
+            .Any(setting => setting.Id == SettingsCatalog.Ids.Grid),
+            "Russian synonyms should also find settings in the English interface.");
+    }
+
+    private static void CheckRussianFillTooltip()
+    {
+        var color = InkPalettes.Pen[0];
+        var fill = ShapeSettings.Tint(color.Argb);
+        var shape = ShapeBoardObject.Create(Guid.NewGuid(), 0, new RectD(0, 0, 100, 100),
+            ShapeKind.Rectangle, color.Argb, fill, 2);
+        var bar = new PropertyBar();
+        bar.Update([shape]);
+        var fillButton = Descendants(bar).OfType<ToggleButton>().Single(button => Equals(button.Tag, fill));
+        Assert(fillButton.ToolTip is string tooltip &&
+            tooltip == UiStrings.Format("PropertyBar_FillTooltip", color.DisplayName),
+            "Fill tooltips must use the localized color name.");
+    }
+
+    private static void CheckRussianPageCounts()
+    {
+        foreach (var (count, form) in new[] { (0, "Many"), (1, "One"), (2, "Few"), (5, "Many"), (11, "Many"), (12, "Many"), (21, "One"), (22, "Few"), (111, "Many") })
+        {
+            Assert(UiStrings.FormatCount("Export_PageCount", count) ==
+                UiStrings.Format($"Export_PageCount_{form}", count), $"Unexpected Russian page count form for {count}.");
         }
     }
 

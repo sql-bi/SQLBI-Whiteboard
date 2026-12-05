@@ -6,6 +6,7 @@ using Markdig.Extensions.Tables;
 using Markdig.Syntax;
 using Markdig.Syntax.Inlines;
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard;
 
@@ -93,11 +94,11 @@ internal sealed class MarkdownContent
             {
                 result = index < MermaidSource.MaximumDiagrams
                     ? await renderer.RenderAsync(source)
-                    : MermaidDiagram.Failure("Whiteboard draws up to 16 diagrams per Markdown container.");
+                    : MermaidDiagram.Failure(UiStrings.Get("Mermaid_TooManyDiagrams"));
             }
             catch (Exception exception) when (exception is not OutOfMemoryException)
             {
-                result = MermaidDiagram.Failure("The local diagram renderer is unavailable. Check the WebView2 Runtime and restart Whiteboard.");
+                result = MermaidDiagram.Failure(UiStrings.Get("Mermaid_RendererUnavailable"));
             }
             results[source] = result;
         }

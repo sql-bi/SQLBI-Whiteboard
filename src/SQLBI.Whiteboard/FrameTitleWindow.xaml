@@ -1,7 +1,8 @@
 <Window x:Class="SQLBI.Whiteboard.FrameTitleWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Frame title"
+        xmlns:loc="clr-namespace:SQLBI.Whiteboard.Localization"
+        Title="{loc:Text FrameTitle_Title}"
         Width="420"
         Height="170"
         ResizeMode="NoResize"
@@ -15,7 +16,7 @@
         <TextBlock FontFamily="Segoe UI"
                    FontSize="13"
                    Foreground="{DynamicResource SettingsTextBrush}"
-                   Text="The slide's title, on its tab and on the exported slide." />
+                   Text="{loc:Text FrameTitle_Hint}" />
         <TextBox x:Name="TitleBox"
                  Margin="0,10,0,0"
                  Height="30"
@@ -29,13 +30,13 @@
             <Button Width="88"
                     Height="32"
                     IsDefault="True"
-                    Content="OK"
+                    Content="{loc:Text FrameTitle_OK}"
                     Click="OkButton_Click" />
             <Button Width="88"
                     Height="32"
                     Margin="8,0,0,0"
                     IsCancel="True"
-                    Content="Cancel"
+                    Content="{loc:Text FrameTitle_Cancel}"
                     Click="CancelButton_Click" />
         </StackPanel>
     </StackPanel>

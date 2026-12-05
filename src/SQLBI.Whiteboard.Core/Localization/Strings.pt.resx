@@ -1,0 +1,1932 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="About_Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="About_License" xml:space="preserve">
+    <value>MIT License</value>
+  </data>
+  <data name="About_Title" xml:space="preserve">
+    <value>Sobre o SQLBI Whiteboard</value>
+  </data>
+  <data name="About_UpdateAvailable" xml:space="preserve">
+    <value>A versão {0} está disponível.</value>
+  </data>
+  <data name="About_Version" xml:space="preserve">
+    <value>Versão {0}</value>
+  </data>
+  <data name="Export_AreaTitle" xml:space="preserve">
+    <value>Área {0}</value>
+  </data>
+  <data name="Export_OverviewTitle" xml:space="preserve">
+    <value>Visão geral</value>
+  </data>
+  <data name="Export_RenderingOverviewStatus" xml:space="preserve">
+    <value>Renderizando a visão geral</value>
+  </data>
+  <data name="Export_WritingFileStatus" xml:space="preserve">
+    <value>Gravando o arquivo</value>
+  </data>
+  <data name="Board_FrameFallbackTitle" xml:space="preserve">
+    <value>Slide</value>
+  </data>
+  <data name="Export_PointSize" xml:space="preserve">
+    <value>{0} pt</value>
+  </data>
+  <data name="Export_A4Landscape" xml:space="preserve">
+    <value>A4, paisagem</value>
+  </data>
+  <data name="Export_CouldNotExportTitle" xml:space="preserve">
+    <value>Não foi possível exportar</value>
+  </data>
+  <data name="Export_DrawingOrder" xml:space="preserve">
+    <value>Ordem de desenho</value>
+  </data>
+  <data name="Export_EditableContent" xml:space="preserve">
+    <value>Editável</value>
+  </data>
+  <data name="Export_SavePdfTitle" xml:space="preserve">
+    <value>Exportar para PDF</value>
+  </data>
+  <data name="Export_SavePowerPointTitle" xml:space="preserve">
+    <value>Exportar para PowerPoint</value>
+  </data>
+  <data name="Export_LetterLandscape" xml:space="preserve">
+    <value>Carta, paisagem</value>
+  </data>
+  <data name="Export_OneSlidePerArea" xml:space="preserve">
+    <value>Um slide por área</value>
+  </data>
+  <data name="Export_PagesLabel" xml:space="preserve">
+    <value>Páginas</value>
+  </data>
+  <data name="Export_PdfFilter" xml:space="preserve">
+    <value>Documento PDF|*.pdf</value>
+  </data>
+  <data name="Export_PictureContent" xml:space="preserve">
+    <value>Imagem</value>
+  </data>
+  <data name="Export_PptxFilter" xml:space="preserve">
+    <value>Apresentação do PowerPoint|*.pptx</value>
+  </data>
+  <data name="Export_ReadingOrder" xml:space="preserve">
+    <value>Ordem de leitura</value>
+  </data>
+  <data name="Export_SlidesLabel" xml:space="preserve">
+    <value>Slides</value>
+  </data>
+  <data name="Export_StandardAspect" xml:space="preserve">
+    <value>Padrão (4:3)</value>
+  </data>
+  <data name="MainWindow_UntitledBoard" xml:space="preserve">
+    <value>Quadro sem título</value>
+  </data>
+  <data name="Export_VectorContent" xml:space="preserve">
+    <value>Vetorial</value>
+  </data>
+  <data name="Export_WholeBoardOnOneSlide" xml:space="preserve">
+    <value>Quadro inteiro em um slide</value>
+  </data>
+  <data name="Export_WidescreenAspect" xml:space="preserve">
+    <value>Widescreen (16:9)</value>
+  </data>
+  <data name="FormattingRequest_Title" xml:space="preserve">
+    <value>Formatação de {0}</value>
+  </data>
+  <data name="FormattingRequest_Heading" xml:space="preserve">
+    <value>A formatação de {0} ainda não está disponível</value>
+  </data>
+  <data name="FormattingRequest_Body" xml:space="preserve">
+    <value>Vote na formatação de {0} e na detecção automática no GitHub. Adicione uma reação de polegar para cima à publicação inicial da issue para nos ajudar a priorizar esta linguagem.</value>
+  </data>
+  <data name="Board_ImageFallbackTitle" xml:space="preserve">
+    <value>Imagem</value>
+  </data>
+  <data name="Board_Text" xml:space="preserve">
+    <value>Texto</value>
+  </data>
+  <data name="LiveView_ShortcutInUse" xml:space="preserve">
+    <value>{0} já está em uso. Libere esse atalho no outro aplicativo ou escolha outro em Preferências.</value>
+  </data>
+  <data name="LiveView_SelectedWindowClosed" xml:space="preserve">
+    <value>A janela selecionada foi fechada. Escolha outra janela.</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>{0}{1} - SQLBI Whiteboard{2}</value>
+  </data>
+  <data name="TextContainer_ColumnsHandle" xml:space="preserve">
+    <value>{0} colunas</value>
+  </data>
+  <data name="MicrosoftImport_NothingToImport" xml:space="preserve">
+    <value>{0} não tem nada para importar.</value>
+  </data>
+  <data name="MainWindow_RecoverChangesPrompt" xml:space="preserve">
+    <value>{0} tem alterações não salvas de {1}, deixadas quando o SQLBI Whiteboard foi fechado inesperadamente.&#10;&#10;Abrir essas alterações em vez do arquivo salvo? Se escolher Não, o arquivo salvo será aberto e as alterações serão descartadas.</value>
+  </data>
+  <data name="MainWindow_FileTooLarge" xml:space="preserve">
+    <value>{0} é grande demais para ser importado como texto.</value>
+  </data>
+  <data name="Shape_BlockArrow" xml:space="preserve">
+    <value>Seta larga</value>
+  </data>
+  <data name="Toolbar_Calligraphy" xml:space="preserve">
+    <value>Caligrafia</value>
+  </data>
+  <data name="LiveView_CouldNotAddTitle" xml:space="preserve">
+    <value>Não foi possível adicionar o LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotCopyTitle" xml:space="preserve">
+    <value>Não foi possível copiar a seleção</value>
+  </data>
+  <data name="LiveView_CouldNotDisconnectTitle" xml:space="preserve">
+    <value>Não foi possível desconectar o LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotDropTitle" xml:space="preserve">
+    <value>Não foi possível soltar o arquivo</value>
+  </data>
+  <data name="MainWindow_CouldNotDuplicateTitle" xml:space="preserve">
+    <value>Não foi possível duplicar a seleção</value>
+  </data>
+  <data name="LiveView_CouldNotFreezeTitle" xml:space="preserve">
+    <value>Não foi possível congelar o LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotGoToWindowTitle" xml:space="preserve">
+    <value>Não foi possível ir para a janela do LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotImportTitle" xml:space="preserve">
+    <value>Não foi possível importar</value>
+  </data>
+  <data name="MainWindow_CouldNotImportImageTitle" xml:space="preserve">
+    <value>Não foi possível importar a imagem</value>
+  </data>
+  <data name="MicrosoftImport_CouldNotImportTitle" xml:space="preserve">
+    <value>Não foi possível importar do Microsoft Whiteboard</value>
+  </data>
+  <data name="MainWindow_CouldNotImportWhiteboardTitle" xml:space="preserve">
+    <value>Não foi possível importar o quadro</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenTitle" xml:space="preserve">
+    <value>Não foi possível abrir</value>
+  </data>
+  <data name="MainWindow_CouldNotOpenBoardTitle" xml:space="preserve">
+    <value>Não foi possível abrir o quadro</value>
+  </data>
+  <data name="MainWindow_CouldNotPasteTitle" xml:space="preserve">
+    <value>Não foi possível colar o conteúdo da área de transferência</value>
+  </data>
+  <data name="Export_CouldNotPrepareTitle" xml:space="preserve">
+    <value>Não foi possível preparar a exportação</value>
+  </data>
+  <data name="LiveView_CouldNotReconnectTitle" xml:space="preserve">
+    <value>Não foi possível reconectar o LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotRegisterShortcutTitle" xml:space="preserve">
+    <value>Não foi possível registrar o atalho do LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotRestoreSessionTitle" xml:space="preserve">
+    <value>Não foi possível restaurar a sessão anterior</value>
+  </data>
+  <data name="LiveView_CouldNotResumeTitle" xml:space="preserve">
+    <value>Não foi possível retomar o LiveView</value>
+  </data>
+  <data name="LiveView_CouldNotReturnTitle" xml:space="preserve">
+    <value>Não foi possível voltar ao LiveView</value>
+  </data>
+  <data name="MainWindow_CouldNotSaveTitle" xml:space="preserve">
+    <value>Não foi possível salvar o quadro</value>
+  </data>
+  <data name="LiveView_CouldNotSelectSourceTitle" xml:space="preserve">
+    <value>Não foi possível selecionar a origem do LiveView</value>
+  </data>
+  <data name="MainWindow_NewBoardPrompt" xml:space="preserve">
+    <value>Criar um novo quadro? As alterações não salvas serão perdidas.</value>
+  </data>
+  <data name="Chrome_ModeCustom" xml:space="preserve">
+    <value>Personalizado</value>
+  </data>
+  <data name="Toolbar_LassoAreaTooltip" xml:space="preserve">
+    <value>Arraste numa área vazia da tela para desenhar um laço</value>
+  </data>
+  <data name="Toolbar_RectangleAreaTooltip" xml:space="preserve">
+    <value>Arraste numa área vazia da tela para desenhar um retângulo</value>
+  </data>
+  <data name="Export_EmptyBoardTitle" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="LiveView_GoToSourceTooltip" xml:space="preserve">
+    <value>Ir para a janela de origem. {0} alterna entre ela e o Whiteboard.</value>
+  </data>
+  <data name="MainWindow_ImportDialogTitle" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="MicrosoftImport_Title" xml:space="preserve">
+    <value>Importar do Microsoft Whiteboard</value>
+  </data>
+  <data name="PowerPointImport_MessageTitle" xml:space="preserve">
+    <value>Importar do PowerPoint</value>
+  </data>
+  <data name="MainWindow_ImportFilter" xml:space="preserve">
+    <value>Arquivos importáveis|*.pptx;*.zip;*.wimport;*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg|Apresentação do PowerPoint|*.pptx|Exportação do Microsoft Whiteboard|*.zip|Importação do Whiteboard|*.wimport|Imagens|*.png;*.jpg;*.jpeg;*.bmp;*.gif;*.svg</value>
+  </data>
+  <data name="Toolbar_Lasso" xml:space="preserve">
+    <value>Laço</value>
+  </data>
+  <data name="Toolbar_LassoHoldTooltip" xml:space="preserve">
+    <value>Laço. Mantenha pressionado ou toque novamente para Retângulo</value>
+  </data>
+  <data name="LiveView_Title" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="LiveView_CaptureFailedTitle" xml:space="preserve">
+    <value>Falha na captura do LiveView</value>
+  </data>
+  <data name="LiveView_FallbackSourceName" xml:space="preserve">
+    <value>Destino do LiveView</value>
+  </data>
+  <data name="MainWindow_OpenDialogTitle" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="MainWindow_OpenBoardPrompt" xml:space="preserve">
+    <value>Abrir este quadro? As alterações não salvas serão perdidas.</value>
+  </data>
+  <data name="MainWindow_OpenDeckPrompt" xml:space="preserve">
+    <value>Abrir esta apresentação como um novo quadro? As alterações não salvas serão perdidas.</value>
+  </data>
+  <data name="MainWindow_OpenImportPrompt" xml:space="preserve">
+    <value>Abrir esta importação? As alterações não salvas serão perdidas.</value>
+  </data>
+  <data name="MainWindow_OpenMicrosoftExportPrompt" xml:space="preserve">
+    <value>Abrir esta exportação do Microsoft Whiteboard como um novo quadro? As alterações não salvas serão perdidas.</value>
+  </data>
+  <data name="Toolbar_Pen" xml:space="preserve">
+    <value>Caneta</value>
+  </data>
+  <data name="Shape_RoundedRectangle" xml:space="preserve">
+    <value>Retângulo arredondado</value>
+  </data>
+  <data name="MainWindow_SaveDialogTitle" xml:space="preserve">
+    <value>Salvar quadro</value>
+  </data>
+  <data name="MainWindow_SaveAsDialogTitle" xml:space="preserve">
+    <value>Salvar quadro como</value>
+  </data>
+  <data name="Toolbar_Select" xml:space="preserve">
+    <value>Selecionar</value>
+  </data>
+  <data name="Toolbar_SelectHoldTooltip" xml:space="preserve">
+    <value>Selecionar. Mantenha pressionado ou toque novamente para Laço</value>
+  </data>
+  <data name="Toolbar_SizeTooltip" xml:space="preserve">
+    <value>Tamanho {0:0}</value>
+  </data>
+  <data name="Board_NewFrameTitle" xml:space="preserve">
+    <value>Slide {0}</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryPrompt" xml:space="preserve">
+    <value>O SQLBI Whiteboard foi fechado inesperadamente enquanto um quadro estava aberto.&#10;&#10;Recuperá-lo? Se escolher Não, ele será descartado.</value>
+  </data>
+  <data name="MainWindow_CrashRecoveryManyPrompt" xml:space="preserve">
+    <value>O SQLBI Whiteboard foi fechado inesperadamente com {0} quadros abertos. O mais recente pode ser recuperado agora, e os outros serão oferecidos na próxima vez que você iniciar.&#10;&#10;Recuperá-lo? Se escolher Não, ele será descartado.</value>
+  </data>
+  <data name="Chrome_ModeTeaching" xml:space="preserve">
+    <value>Ensino</value>
+  </data>
+  <data name="LiveView_SourceWindowAmbiguous" xml:space="preserve">
+    <value>Não foi possível identificar a janela de origem de forma única. A captura do LiveView continua disponível.</value>
+  </data>
+  <data name="LiveView_SourceWindowNotActivated" xml:space="preserve">
+    <value>Não foi possível ativar a janela de origem. Ela pode ter sido fechada; reconecte o LiveView para escolhê-la novamente.</value>
+  </data>
+  <data name="Export_EmptyBoard" xml:space="preserve">
+    <value>Não há nada no quadro para exportar.</value>
+  </data>
+  <data name="MicrosoftImport_SkippedObjects" xml:space="preserve">
+    <value>Estes objetos não têm equivalente no SQLBI Whiteboard e não foram importados:&#10;&#10;{0}</value>
+  </data>
+  <data name="MainWindow_SaveFilter" xml:space="preserve">
+    <value>Documento do Whiteboard|*.wboard</value>
+  </data>
+  <data name="MainWindow_OpenFilter" xml:space="preserve">
+    <value>Whiteboard|*.wboard;*.wimport;*.pptx;*.zip|Documento do Whiteboard|*.wboard|Importação do Whiteboard|*.wimport|Apresentação do PowerPoint|*.pptx|Exportação do Microsoft Whiteboard|*.zip</value>
+  </data>
+  <data name="LiveView_CaptureNotSupported" xml:space="preserve">
+    <value>O Windows Graphics Capture não tem suporte neste computador.</value>
+  </data>
+  <data name="Mermaid_RendererUnavailable" xml:space="preserve">
+    <value>O renderizador local de diagramas não está disponível. Verifique o WebView2 Runtime e reinicie o Whiteboard.</value>
+  </data>
+  <data name="Mermaid_TooManyDiagrams" xml:space="preserve">
+    <value>O Whiteboard desenha até 16 diagramas por contêiner Markdown.</value>
+  </data>
+  <data name="TextContainer_ImagePlaceholder" xml:space="preserve">
+    <value>[Imagem: </value>
+  </data>
+  <data name="Mermaid_RenderingStatus" xml:space="preserve">
+    <value>Renderizando o diagrama Mermaid…</value>
+  </data>
+  <data name="Mermaid_DirectivesNotSupported" xml:space="preserve">
+    <value>Não há suporte para diretivas de configuração de diagrama.</value>
+  </data>
+  <data name="Mermaid_EmptyDiagramHint" xml:space="preserve">
+    <value>Insira o código-fonte do diagrama Mermaid neste bloco de código.</value>
+  </data>
+  <data name="Mermaid_DiagramTooLong" xml:space="preserve">
+    <value>O Whiteboard aceita até 12.000 caracteres por diagrama.</value>
+  </data>
+  <data name="Mermaid_RenderingCancelled" xml:space="preserve">
+    <value>A renderização do diagrama foi cancelada.</value>
+  </data>
+  <data name="Mermaid_SyntaxError" xml:space="preserve">
+    <value>O Mermaid não conseguiu renderizar este diagrama. Verifique a sintaxe.</value>
+  </data>
+  <data name="Mermaid_RendererClosed" xml:space="preserve">
+    <value>O renderizador de diagramas foi fechado.</value>
+  </data>
+  <data name="Mermaid_FilesMissing" xml:space="preserve">
+    <value>Os arquivos locais de diagramas estão ausentes ou ilegíveis. Recompile ou reinstale o Whiteboard.</value>
+  </data>
+  <data name="Mermaid_RendererStopped" xml:space="preserve">
+    <value>O renderizador local de diagramas parou. Reinicie o Whiteboard para tentar novamente.</value>
+  </data>
+  <data name="Mermaid_QueueFull" xml:space="preserve">
+    <value>Há diagramas demais aguardando. Reinicie o Whiteboard para tentar novamente.</value>
+  </data>
+  <data name="MicrosoftImport_NotAnExport" xml:space="preserve">
+    <value>{0} não é uma exportação do Microsoft Whiteboard.</value>
+  </data>
+  <data name="MicrosoftImport_CustomObjectLabel" xml:space="preserve">
+    <value>Objeto personalizado&#10;{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroupItems" xml:space="preserve">
+    <value>Itens de grupo</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponent" xml:space="preserve">
+    <value>Componente Loop</value>
+  </data>
+  <data name="MicrosoftImport_LoopComponentLink" xml:space="preserve">
+    <value>[Componente Loop]({0})</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplateItems" xml:space="preserve">
+    <value>Itens de modelo</value>
+  </data>
+  <data name="MicrosoftImport_WorkItem" xml:space="preserve">
+    <value>Item de trabalho</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOnText" xml:space="preserve">
+    <value>O desenho com mouse está ativado, então o botão esquerdo usa a ferramenta selecionada na barra de ferramentas. Mantenha Ctrl pressionado e arraste para mover ou redimensionar um contêiner, e use Ctrl com um clique duplo para ajustá-lo à tela. Para deslocar a visualização, arraste com o botão direito ou do meio, mantenha Espaço pressionado e arraste, ou pressione H para a ferramenta Panorâmica.</value>
+  </data>
+  <data name="NoDigitizer_MouseDrawingOffText" xml:space="preserve">
+    <value>O desenho com mouse está desativado, então o mouse desloca, aplica zoom e move contêineres, mas não desenha. Para deslocar a visualização, arraste com o botão direito ou do meio, mantenha Espaço pressionado e arraste, ou pressione H para a ferramenta Panorâmica. Ative o desenho em Ajuda &gt; Preferências &gt; Entrada.</value>
+  </data>
+  <data name="Export_PdfPageNumber" xml:space="preserve">
+    <value>{0} de {1}</value>
+  </data>
+  <data name="Export_PdfDefaultTitle" xml:space="preserve">
+    <value>Quadro</value>
+  </data>
+  <data name="PowerPointImport_ConnectingStatus" xml:space="preserve">
+    <value>Conectando ao PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_NeedsPowerPoint" xml:space="preserve">
+    <value>Para importar uma apresentação do PowerPoint, é preciso ter o PowerPoint do Microsoft 365 neste PC.</value>
+  </data>
+  <data name="PowerPointImport_OpeningStatus" xml:space="preserve">
+    <value>Abrindo a apresentação</value>
+  </data>
+  <data name="PowerPointImport_ReadingStatus" xml:space="preserve">
+    <value>Lendo os slides</value>
+  </data>
+  <data name="PowerPointImport_StartingStatus" xml:space="preserve">
+    <value>Iniciando o PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_HiddenCount" xml:space="preserve">
+    <value>{0} ocultos</value>
+  </data>
+  <data name="PowerPointImport_PixelWidth" xml:space="preserve">
+    <value>{0} pixels de largura</value>
+  </data>
+  <data name="PowerPointImport_RowPerSection" xml:space="preserve">
+    <value>Uma linha por seção</value>
+  </data>
+  <data name="PowerPointImport_Auto" xml:space="preserve">
+    <value>Automático</value>
+  </data>
+  <data name="PowerPointImport_Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="PowerPointImport_Done" xml:space="preserve">
+    <value>Concluído</value>
+  </data>
+  <data name="PowerPointImport_AllSlidesHidden" xml:space="preserve">
+    <value>Todos os slides desta apresentação estão ocultos.</value>
+  </data>
+  <data name="PowerPointImport_PngDescription" xml:space="preserve">
+    <value>Exatamente como o PowerPoint desenha, em tamanho fixo</value>
+  </data>
+  <data name="PowerPointImport_LayoutGroupName" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="PowerPointImport_OneColumn" xml:space="preserve">
+    <value>Uma coluna</value>
+  </data>
+  <data name="PowerPointImport_OneRow" xml:space="preserve">
+    <value>Uma linha</value>
+  </data>
+  <data name="PowerPointImport_PicturesGroupName" xml:space="preserve">
+    <value>Imagens</value>
+  </data>
+  <data name="PowerPointImport_CouldNotOpen" xml:space="preserve">
+    <value>O PowerPoint não conseguiu abri-la.</value>
+  </data>
+  <data name="PowerPointImport_SvgDescription" xml:space="preserve">
+    <value>Nítido em qualquer zoom, desenhado com as fontes da apresentação</value>
+  </data>
+  <data name="PowerPointImport_ProgressStatus" xml:space="preserve">
+    <value>Slide {0} de {1}</value>
+  </data>
+  <data name="PowerPointImport_FirstSlideStatus" xml:space="preserve">
+    <value>Slide 1 de {0}</value>
+  </data>
+  <data name="PowerPointImport_AutoDescription" xml:space="preserve">
+    <value>SVG, ou PNG para um slide cujas fontes estejam ausentes</value>
+  </data>
+  <data name="PowerPointImport_ClipboardNotRestored" xml:space="preserve">
+    <value>Não foi possível restaurar o conteúdo anterior da área de transferência.</value>
+  </data>
+  <data name="PropertyBar_FillTooltip" xml:space="preserve">
+    <value>Preenchimento {0}</value>
+  </data>
+  <data name="PropertyBar_TextColorGlyph" xml:space="preserve">
+    <value>A</value>
+  </data>
+  <data name="PropertyBar_ArrowConnector" xml:space="preserve">
+    <value>Seta</value>
+  </data>
+  <data name="PropertyBar_BoldGlyph" xml:space="preserve">
+    <value>N</value>
+  </data>
+  <data name="PropertyBar_Bold" xml:space="preserve">
+    <value>Negrito</value>
+  </data>
+  <data name="PropertyBar_BringForward" xml:space="preserve">
+    <value>Avançar</value>
+  </data>
+  <data name="PropertyBar_BringToFront" xml:space="preserve">
+    <value>Trazer para a frente</value>
+  </data>
+  <data name="PropertyBar_Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="PropertyBar_CurvedArrow" xml:space="preserve">
+    <value>Seta curva</value>
+  </data>
+  <data name="PropertyBar_Delete" xml:space="preserve">
+    <value>Excluir</value>
+  </data>
+  <data name="PropertyBar_Duplicate" xml:space="preserve">
+    <value>Duplicar</value>
+  </data>
+  <data name="PropertyBar_FixedEnds" xml:space="preserve">
+    <value>Fixas</value>
+  </data>
+  <data name="PropertyBar_FontTooltip" xml:space="preserve">
+    <value>Fonte</value>
+  </data>
+  <data name="PropertyBar_ItalicGlyph" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="PropertyBar_Italic" xml:space="preserve">
+    <value>Itálico</value>
+  </data>
+  <data name="PropertyBar_FixedEndsTooltip" xml:space="preserve">
+    <value>Manter cada extremidade onde foi solta</value>
+  </data>
+  <data name="PropertyBar_LineConnector" xml:space="preserve">
+    <value>Linha</value>
+  </data>
+  <data name="PropertyBar_MoreTooltip" xml:space="preserve">
+    <value>Mais</value>
+  </data>
+  <data name="PropertyBar_AutoEndsTooltip" xml:space="preserve">
+    <value>Mover cada extremidade para o lado voltado para a outra</value>
+  </data>
+  <data name="PropertyBar_NoFill" xml:space="preserve">
+    <value>Sem preenchimento</value>
+  </data>
+  <data name="PropertyBar_SendBackward" xml:space="preserve">
+    <value>Recuar</value>
+  </data>
+  <data name="PropertyBar_SendToBack" xml:space="preserve">
+    <value>Enviar para trás</value>
+  </data>
+  <data name="PropertyBar_SizeTooltip" xml:space="preserve">
+    <value>Tamanho</value>
+  </data>
+  <data name="PropertyBar_RotateLeftTooltip" xml:space="preserve">
+    <value>Girar 45° no sentido anti-horário</value>
+  </data>
+  <data name="PropertyBar_RotateRightTooltip" xml:space="preserve">
+    <value>Girar 45° no sentido horário</value>
+  </data>
+  <data name="PropertyBar_EditTextTooltip" xml:space="preserve">
+    <value>Digitar na forma</value>
+  </data>
+  <data name="PropertyBar_UnderlineGlyph" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="PropertyBar_Underline" xml:space="preserve">
+    <value>Sublinhado</value>
+  </data>
+  <data name="Chrome_LiveViewFreeze" xml:space="preserve">
+    <value>Congelar</value>
+  </data>
+  <data name="Chrome_FreezeTooltip" xml:space="preserve">
+    <value>Congelar o LiveView selecionado</value>
+  </data>
+  <data name="Chrome_HideFramesTooltip" xml:space="preserve">
+    <value>Ocultar as molduras e seus títulos</value>
+  </data>
+  <data name="Chrome_HideGridTooltip" xml:space="preserve">
+    <value>Ocultar a grade atrás do quadro</value>
+  </data>
+  <data name="Chrome_PaletteOnTooltip" xml:space="preserve">
+    <value>Manter estas ferramentas numa paleta que pode ser movida</value>
+  </data>
+  <data name="Chrome_DesignOffTooltip" xml:space="preserve">
+    <value>Recolher as ferramentas de design e voltar ao modo {0}</value>
+  </data>
+  <data name="Chrome_PaletteOffTooltip" xml:space="preserve">
+    <value>Devolver estas ferramentas a esta linha</value>
+  </data>
+  <data name="Chrome_LiveViewResume" xml:space="preserve">
+    <value>Retomar</value>
+  </data>
+  <data name="Chrome_ResumeTooltip" xml:space="preserve">
+    <value>Retomar o LiveView selecionado</value>
+  </data>
+  <data name="Chrome_ShowGridTooltip" xml:space="preserve">
+    <value>Mostrar uma grade suave atrás do quadro</value>
+  </data>
+  <data name="Chrome_ShowFramesTooltip" xml:space="preserve">
+    <value>Mostrar as molduras e seus títulos</value>
+  </data>
+  <data name="Chrome_DesignOnTooltip" xml:space="preserve">
+    <value>Ativar as ferramentas de design</value>
+  </data>
+  <data name="PowerPointImport_UntitledSlideFrame" xml:space="preserve">
+    <value>{0}. Slide {1}</value>
+  </data>
+  <data name="MainWindow_EmptySvg" xml:space="preserve">
+    <value>O SVG não tem nada para desenhar.</value>
+  </data>
+  <data name="TextContainer_CodeTitle" xml:space="preserve">
+    <value>Código {0}</value>
+  </data>
+  <data name="TextContainer_DaxTitle" xml:space="preserve">
+    <value>Código DAX</value>
+  </data>
+  <data name="TextContainer_DaxObjectTitle" xml:space="preserve">
+    <value>Código DAX de {0}</value>
+  </data>
+  <data name="TextContainer_KqlTitle" xml:space="preserve">
+    <value>Código KQL</value>
+  </data>
+  <data name="TextContainer_KqlObjectTitle" xml:space="preserve">
+    <value>Código KQL de {0}</value>
+  </data>
+  <data name="TextContainer_PlainText" xml:space="preserve">
+    <value>Texto sem formatação</value>
+  </data>
+  <data name="TextContainer_Prompt" xml:space="preserve">
+    <value>Prompt</value>
+  </data>
+  <data name="TextContainer_SqlTitle" xml:space="preserve">
+    <value>Código SQL</value>
+  </data>
+  <data name="TextContainer_SqlObjectTitle" xml:space="preserve">
+    <value>Código SQL de {0}</value>
+  </data>
+  <data name="UnsavedChanges_Heading" xml:space="preserve">
+    <value>{0} tem alterações não salvas</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetail" xml:space="preserve">
+    <value>Voltar ao quadro e continuar.</value>
+  </data>
+  <data name="UnsavedChanges_CancelDetailLiveView" xml:space="preserve">
+    <value>Voltar ao quadro. É a única resposta que mantém um feed do LiveView conectado.</value>
+  </data>
+  <data name="UnsavedChanges_SaveDetail" xml:space="preserve">
+    <value>Gravar as alterações em {0}.</value>
+  </data>
+  <data name="Export_CannotSplitAreas" xml:space="preserve">
+    <value>Não foi possível cortar nada em {0}: o texto ali é menor que o pedido.</value>
+  </data>
+  <data name="Export_MoreScaledAreas" xml:space="preserve">
+    <value>, e mais {0}</value>
+  </data>
+  <data name="Export_OnePagePerArea" xml:space="preserve">
+    <value>Uma página por área</value>
+  </data>
+  <data name="Export_OverviewPageFirst" xml:space="preserve">
+    <value>Página de visão geral primeiro</value>
+  </data>
+  <data name="Export_OverviewSlideFirst" xml:space="preserve">
+    <value>Slide de visão geral primeiro</value>
+  </data>
+  <data name="Export_PageCount_Other" xml:space="preserve">
+    <value>{0} páginas</value>
+  </data>
+  <data name="Export_PageCount_One" xml:space="preserve">
+    <value>{0} página</value>
+  </data>
+  <data name="Export_RenderingPage" xml:space="preserve">
+    <value>Renderizando a página {0} de {1}</value>
+  </data>
+  <data name="Export_RenderingSlide" xml:space="preserve">
+    <value>Renderizando o slide {0} de {1}</value>
+  </data>
+  <data name="Export_ScaledArea" xml:space="preserve">
+    <value>área {0} a {1}%</value>
+  </data>
+  <data name="Export_SlideCount_Other" xml:space="preserve">
+    <value>{0} slides</value>
+  </data>
+  <data name="Export_SlideCount_One" xml:space="preserve">
+    <value>{0} slide</value>
+  </data>
+  <data name="Export_SmallestTextOnPage" xml:space="preserve">
+    <value>Menor texto numa página</value>
+  </data>
+  <data name="Export_SmallestTextOnSlide" xml:space="preserve">
+    <value>Menor texto num slide</value>
+  </data>
+  <data name="Export_SummaryWithOverview" xml:space="preserve">
+    <value>{0}, começando por uma visão geral</value>
+  </data>
+  <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
+    <value>Quadro inteiro em uma página</value>
+  </data>
+  <data name="Import_HiddenSlideHint" xml:space="preserve">
+    <value>{0} nesta apresentação</value>
+  </data>
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
+    <value>{0} slides usam uma imagem porque as fontes deles não estão neste PC.</value>
+  </data>
+  <data name="Import_MissingFonts_One" xml:space="preserve">
+    <value>{0} slide usa uma imagem porque as fontes dele não estão neste PC.</value>
+  </data>
+  <data name="Import_MissingVector_Other" xml:space="preserve">
+    <value>{0} slides usam uma imagem porque o PowerPoint não forneceu o SVG deles.</value>
+  </data>
+  <data name="Import_MissingVector_One" xml:space="preserve">
+    <value>{0} slide usa uma imagem porque o PowerPoint não forneceu o SVG dele.</value>
+  </data>
+  <data name="Import_NoHiddenSlides" xml:space="preserve">
+    <value>Esta apresentação não tem nenhum</value>
+  </data>
+  <data name="Import_SectionCount_Other" xml:space="preserve">
+    <value>{0} seções</value>
+  </data>
+  <data name="Import_SectionCount_One" xml:space="preserve">
+    <value>{0} seção</value>
+  </data>
+  <data name="Import_SlideCount_Other" xml:space="preserve">
+    <value>{0} slides</value>
+  </data>
+  <data name="Import_SlideCount_One" xml:space="preserve">
+    <value>{0} slide</value>
+  </data>
+  <data name="InkColor_Magenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="InkColor_Mint" xml:space="preserve">
+    <value>Menta</value>
+  </data>
+  <data name="InkColor_NearBlack" xml:space="preserve">
+    <value>Quase preto</value>
+  </data>
+  <data name="InkColor_Orange" xml:space="preserve">
+    <value>Laranja</value>
+  </data>
+  <data name="InkColor_Pink" xml:space="preserve">
+    <value>Rosa</value>
+  </data>
+  <data name="InkColor_Sky" xml:space="preserve">
+    <value>Azul-celeste</value>
+  </data>
+  <data name="InkColor_Teal" xml:space="preserve">
+    <value>Azul-petróleo</value>
+  </data>
+  <data name="InkColor_Vermillion" xml:space="preserve">
+    <value>Vermelhão</value>
+  </data>
+  <data name="InkColor_Yellow" xml:space="preserve">
+    <value>Amarelo</value>
+  </data>
+  <data name="Mermaid_MissingRuntime" xml:space="preserve">
+    <value>Os diagramas Mermaid precisam do Microsoft Edge WebView2 Runtime, que não está instalado neste PC. Instale-o e reinicie o Whiteboard. As perguntas frequentes em whiteboard.sqlbi.com têm o link para o download.</value>
+  </data>
+  <data name="MicrosoftImport_App" xml:space="preserve">
+    <value>Aplicativo</value>
+  </data>
+  <data name="MicrosoftImport_Comment" xml:space="preserve">
+    <value>Comentário</value>
+  </data>
+  <data name="MicrosoftImport_Link" xml:space="preserve">
+    <value>Link</value>
+  </data>
+  <data name="MicrosoftImport_List" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="MicrosoftImport_SkippedApp" xml:space="preserve">
+    <value>Aplicativo incorporado</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCount" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedCustomObject" xml:space="preserve">
+    <value>Elemento personalizado</value>
+  </data>
+  <data name="MicrosoftImport_SkippedFrame" xml:space="preserve">
+    <value>Moldura</value>
+  </data>
+  <data name="MicrosoftImport_SkippedGroup" xml:space="preserve">
+    <value>Grupo</value>
+  </data>
+  <data name="MicrosoftImport_SkippedHostedObject" xml:space="preserve">
+    <value>Objeto hospedado</value>
+  </data>
+  <data name="MicrosoftImport_SkippedLoopObject" xml:space="preserve">
+    <value>Objeto Loop</value>
+  </data>
+  <data name="MicrosoftImport_SkippedReactions" xml:space="preserve">
+    <value>Reações</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTable" xml:space="preserve">
+    <value>Tabela</value>
+  </data>
+  <data name="MicrosoftImport_SkippedTemplate" xml:space="preserve">
+    <value>Modelo antigo</value>
+  </data>
+  <data name="MicrosoftImport_SkippedType" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="MicrosoftImport_SkippedUnknown" xml:space="preserve">
+    <value>Desconhecido</value>
+  </data>
+  <data name="MicrosoftImport_SkippedWorkItem" xml:space="preserve">
+    <value>Item de trabalho</value>
+  </data>
+  <data name="PropertyBar_TextColor" xml:space="preserve">
+    <value>Texto {0}</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_KeepTool" xml:space="preserve">
+    <value>Manter a ferramenta</value>
+  </data>
+  <data name="Settings_AfterInsert_Choice_ReturnToSelect" xml:space="preserve">
+    <value>Voltar a Selecionar</value>
+  </data>
+  <data name="Settings_AfterInsert_Description" xml:space="preserve">
+    <value>Manter a ferramenta deixa ativa a ferramenta de forma, conector ou texto, para que o próximo arraste desenhe outro objeto igual. Voltar a Selecionar devolve Selecionar assim que um objeto é desenhado, com esse objeto selecionado, para que o próximo arraste o mova em vez de iniciar outro.</value>
+  </data>
+  <data name="Settings_AfterInsert_Keywords" xml:space="preserve">
+    <value>inserir&#10;forma&#10;conector&#10;texto&#10;ferramenta&#10;nota&#10;selecionar&#10;depois&#10;após</value>
+  </data>
+  <data name="Settings_AfterInsert_Summary" xml:space="preserve">
+    <value>Se a ferramenta Inserir continua ativa para o próximo arraste</value>
+  </data>
+  <data name="Settings_AfterInsert_Title" xml:space="preserve">
+    <value>Depois de inserir um objeto</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_FullyInside" xml:space="preserve">
+    <value>Só objetos totalmente dentro</value>
+  </data>
+  <data name="Settings_AreaSelection_Choice_PartlyInside" xml:space="preserve">
+    <value>Objetos parcialmente dentro</value>
+  </data>
+  <data name="Settings_AreaSelection_Description" xml:space="preserve">
+    <value>Objetos parcialmente dentro seleciona tudo o que a área toca, para que um gesto rápido pegue um diagrama inteiro. Só objetos totalmente dentro seleciona um traço ou objeto apenas quando ele está inteiro dentro da área, para que você possa separar uma coisa no meio de outras.</value>
+  </data>
+  <data name="Settings_AreaSelection_Keywords" xml:space="preserve">
+    <value>selecionar&#10;seleção&#10;área&#10;retângulo&#10;elástico&#10;laço&#10;marquise&#10;dentro&#10;parcialmente&#10;totalmente</value>
+  </data>
+  <data name="Settings_AreaSelection_Summary" xml:space="preserve">
+    <value>Se um objeto tem de estar inteiro dentro da área</value>
+  </data>
+  <data name="Settings_AreaSelection_Title" xml:space="preserve">
+    <value>A área seleciona</value>
+  </data>
+  <data name="Settings_Boolean_Off" xml:space="preserve">
+    <value>Desativado</value>
+  </data>
+  <data name="Settings_Boolean_On" xml:space="preserve">
+    <value>Ativado</value>
+  </data>
+  <data name="Settings_Category_Board" xml:space="preserve">
+    <value>Quadro</value>
+  </data>
+  <data name="Settings_Category_General" xml:space="preserve">
+    <value>Geral</value>
+  </data>
+  <data name="Settings_Category_Import" xml:space="preserve">
+    <value>Importação</value>
+  </data>
+  <data name="Settings_Category_Input" xml:space="preserve">
+    <value>Entrada</value>
+  </data>
+  <data name="Settings_Category_Laser" xml:space="preserve">
+    <value>Ponteiro laser</value>
+  </data>
+  <data name="Settings_Category_LiveView" xml:space="preserve">
+    <value>Live View</value>
+  </data>
+  <data name="Settings_Category_Mode" xml:space="preserve">
+    <value>Modo</value>
+  </data>
+  <data name="Settings_Category_Selection" xml:space="preserve">
+    <value>Seleção</value>
+  </data>
+  <data name="Settings_Category_Startup" xml:space="preserve">
+    <value>Inicialização</value>
+  </data>
+  <data name="Settings_Category_Toolbar" xml:space="preserve">
+    <value>Barra de ferramentas</value>
+  </data>
+  <data name="Settings_Category_Updates" xml:space="preserve">
+    <value>Atualizações</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Description" xml:space="preserve">
+    <value>Uma vez por dia, o aplicativo pergunta ao GitHub se existe uma versão mais recente publicada. Ele não envia nenhum identificador da máquina. As instalações da Microsoft Store são atualizadas pela Store e nunca fazem essa solicitação.</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Keywords" xml:space="preserve">
+    <value>atualização&#10;atualizar&#10;versão&#10;github&#10;download&#10;baixar&#10;transferir&#10;lançamento</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Summary" xml:space="preserve">
+    <value>Perguntar ao GitHub uma vez por dia se há uma versão mais recente</value>
+  </data>
+  <data name="Settings_CheckForUpdates_Title" xml:space="preserve">
+    <value>Verificar se há novas versões</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Keywords" xml:space="preserve">
+    <value>profundidade&#10;avançar&#10;recuar&#10;frente&#10;trás&#10;duplicar&#10;ordem&#10;ordem z&#10;personalizado</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Summary" xml:space="preserve">
+    <value>Avançar, Recuar e Duplicar</value>
+  </data>
+  <data name="Settings_DepthAndDuplicate_Title" xml:space="preserve">
+    <value>Profundidade e duplicação</value>
+  </data>
+  <data name="Settings_DesignTools_Keywords" xml:space="preserve">
+    <value>inserir&#10;forma&#10;conector&#10;texto&#10;paleta&#10;rotação&#10;girar&#10;alça&#10;personalizado</value>
+  </data>
+  <data name="Settings_DesignTools_Summary" xml:space="preserve">
+    <value>Guia Inserir e paleta, ferramentas de forma, conector e texto</value>
+  </data>
+  <data name="Settings_DesignTools_Title" xml:space="preserve">
+    <value>Ferramentas de design</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Description" xml:space="preserve">
+    <value>Após 20 segundos sem entrada de caneta, toque, mouse ou teclado no Whiteboard, ocupa o monitor inteiro sem roubar o foco. Usar outro aplicativo não reinicia a contagem. F11 e Esc saem da tela inteira como de costume e reiniciam os 20 segundos.</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Keywords" xml:space="preserve">
+    <value>tela inteira&#10;ecrã inteiro&#10;ecrã completo&#10;tela cheia&#10;automático&#10;ocioso&#10;inatividade&#10;20 segundos&#10;segundo plano&#10;foco&#10;f11</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Summary" xml:space="preserve">
+    <value>Ocupar o monitor após 20 segundos sem entrada</value>
+  </data>
+  <data name="Settings_EnableAutoFullScreen_Title" xml:space="preserve">
+    <value>Tela inteira quando ocioso</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Ignore" xml:space="preserve">
+    <value>Ignorar</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Recursive" xml:space="preserve">
+    <value>Recursiva</value>
+  </data>
+  <data name="Settings_ExtendSelection_Choice_Single" xml:space="preserve">
+    <value>Única</value>
+  </data>
+  <data name="Settings_ExtendSelection_Description" xml:space="preserve">
+    <value>Ignorar mantém a seleção feita pela área. Única também adiciona uma vez o que toca a seleção, para que um rótulo ao lado de uma imagem seja incluído. Recursiva repete até não haver mais nada a adicionar, para que um traço selecione o diagrama conectado inteiro.</value>
+  </data>
+  <data name="Settings_ExtendSelection_Keywords" xml:space="preserve">
+    <value>selecionar&#10;seleção&#10;estender&#10;expandir&#10;tocar&#10;encostar&#10;crescer&#10;recursiva&#10;conectado&#10;vizinho&#10;adjacente</value>
+  </data>
+  <data name="Settings_ExtendSelection_Summary" xml:space="preserve">
+    <value>Se a seleção cresce para incluir o que ela toca</value>
+  </data>
+  <data name="Settings_ExtendSelection_Title" xml:space="preserve">
+    <value>Estender ao que toca</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Keywords" xml:space="preserve">
+    <value>seleção&#10;traço&#10;laço&#10;área&#10;estender&#10;tocar&#10;personalizado</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Summary" xml:space="preserve">
+    <value>Selecionar traços com um toque, o laço, duas configurações de Seleção</value>
+  </data>
+  <data name="Settings_ExtendedSelection_Title" xml:space="preserve">
+    <value>Seleção estendida</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_Off" xml:space="preserve">
+    <value>Desativado</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_On" xml:space="preserve">
+    <value>Ativado</value>
+  </data>
+  <data name="Settings_FingerMode_Choice_WhenNoPen" xml:space="preserve">
+    <value>Quando não há caneta detectada</value>
+  </data>
+  <data name="Settings_FingerMode_Description" xml:space="preserve">
+    <value>Desativado reserva um dedo para deslocar o quadro. Ativado faz um dedo desenhar com a ferramenta atual e coloca Borracha e Panorâmica na barra de ferramentas. Quando não há caneta detectada só desenha numa máquina em que o Windows não informa nenhuma caneta.</value>
+  </data>
+  <data name="Settings_FingerMode_Keywords" xml:space="preserve">
+    <value>dedo&#10;toque&#10;caneta&#10;desenhar&#10;tablet&#10;mesa digitalizadora&#10;stylus&#10;digitalizador</value>
+  </data>
+  <data name="Settings_FingerMode_Summary" xml:space="preserve">
+    <value>Se um dedo desenha ou desloca</value>
+  </data>
+  <data name="Settings_FingerMode_Title" xml:space="preserve">
+    <value>Desenho com o dedo</value>
+  </data>
+  <data name="Settings_Grid_Choice_Dots" xml:space="preserve">
+    <value>Pontos</value>
+  </data>
+  <data name="Settings_Grid_Choice_Lines" xml:space="preserve">
+    <value>Linhas</value>
+  </data>
+  <data name="Settings_Grid_Choice_Off" xml:space="preserve">
+    <value>Desativada</value>
+  </data>
+  <data name="Settings_Grid_Description" xml:space="preserve">
+    <value>Linhas ou Pontos desenham uma grade suave sob tudo o que está na tela, e nunca numa exportação, numa visualização ou na miniatura do Explorador.</value>
+  </data>
+  <data name="Settings_Grid_Keywords" xml:space="preserve">
+    <value>grade&#10;grelha&#10;linhas&#10;pontos&#10;fundo&#10;plano de fundo&#10;quadro&#10;zoom&#10;papel milimetrado&#10;quadriculado</value>
+  </data>
+  <data name="Settings_Grid_Summary" xml:space="preserve">
+    <value>Uma grade suave de linhas ou pontos atrás do quadro</value>
+  </data>
+  <data name="Settings_Grid_Title" xml:space="preserve">
+    <value>Grade de fundo</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Description" xml:space="preserve">
+    <value>Pixels com zoom de 100%. Aplica-se ao próximo arquivo .wimport, sem reorganizar os contêineres existentes. O padrão é 32 px.</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Keywords" xml:space="preserve">
+    <value>importar&#10;importação&#10;wimport&#10;horizontal&#10;espaçamento&#10;espaço&#10;distância&#10;pixels&#10;layout</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Summary" xml:space="preserve">
+    <value>Espaço entre os contêineres importados numa linha</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Title" xml:space="preserve">
+    <value>Espaçamento horizontal</value>
+  </data>
+  <data name="Settings_ImportHorizontalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Description" xml:space="preserve">
+    <value>Pixels com zoom de 100%, medidos abaixo do item mais alto da linha anterior. Aplica-se às quebras de linha explícitas e à quebra automática no próximo arquivo .wimport. O padrão é 32 px.</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Keywords" xml:space="preserve">
+    <value>importar&#10;importação&#10;wimport&#10;vertical&#10;espaçamento&#10;espaço&#10;distância&#10;pixels&#10;linha&#10;fileira&#10;layout</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Summary" xml:space="preserve">
+    <value>Espaço entre as linhas importadas</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Title" xml:space="preserve">
+    <value>Espaçamento vertical</value>
+  </data>
+  <data name="Settings_ImportVerticalSpacing_Unit" xml:space="preserve">
+    <value>px</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Description" xml:space="preserve">
+    <value>Desativado: formas, conectores e texto vêm da guia Inserir na faixa de guias, e manter o botão Selecionar pressionado alterna o que um arraste numa área vazia da tela desenha. Ativado: a barra de ferramentas flutuante ganha um botão Inserir ao lado de Selecionar, cujo submenu oferece as mesmas opções, e uma divisa em Selecionar que oferece Retângulo e Laço.</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Keywords" xml:space="preserve">
+    <value>inserir&#10;forma&#10;barra de ferramentas&#10;laço&#10;selecionar&#10;divisa&#10;seta&#10;submenu&#10;menu suspenso&#10;botão</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Summary" xml:space="preserve">
+    <value>Um botão Inserir e uma divisa de Laço numa barra de ferramentas mais larga</value>
+  </data>
+  <data name="Settings_InsertOnToolbar_Title" xml:space="preserve">
+    <value>Inserir e Laço na barra de ferramentas</value>
+  </data>
+  <data name="Settings_InsertPalette_Description" xml:space="preserve">
+    <value>Ativado: um painel reúne as nove formas, os três conectores e Texto onde você pode alcançá-los enquanto desenha. A alça na borda esquerda arrasta o painel para qualquer lugar da janela com mouse, caneta ou dedo.</value>
+  </data>
+  <data name="Settings_InsertPalette_Keywords" xml:space="preserve">
+    <value>inserir&#10;paleta&#10;forma&#10;conector&#10;texto&#10;fixar&#10;flutuante&#10;mover&#10;arrastar</value>
+  </data>
+  <data name="Settings_InsertPalette_Summary" xml:space="preserve">
+    <value>Uma paleta móvel com as formas, os conectores e Texto</value>
+  </data>
+  <data name="Settings_InsertPalette_Title" xml:space="preserve">
+    <value>Paleta Inserir</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;esmaecer&#10;desvanecer&#10;sumir&#10;rastro&#10;traço</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Summary" xml:space="preserve">
+    <value>Quanto tempo o rastro leva para desaparecer depois da retenção</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Title" xml:space="preserve">
+    <value>Duração do esmaecimento</value>
+  </data>
+  <data name="Settings_LaserFadeSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_PerStroke" xml:space="preserve">
+    <value>Cada traço separadamente</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Choice_Shared" xml:space="preserve">
+    <value>Compartilhada entre traços</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Description" xml:space="preserve">
+    <value>Se um novo traço mantém vivo o rastro anterior ou inicia o próprio temporizador.</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Keywords" xml:space="preserve">
+    <value>laser&#10;retenção&#10;manter&#10;compartilhada&#10;partilhada&#10;traço</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Summary" xml:space="preserve">
+    <value>Se um novo traço mantém vivo o rastro anterior</value>
+  </data>
+  <data name="Settings_LaserHoldMode_Title" xml:space="preserve">
+    <value>Retenção</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Keywords" xml:space="preserve">
+    <value>laser&#10;esmaecer&#10;retenção&#10;manter&#10;rastro&#10;duração</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Summary" xml:space="preserve">
+    <value>Quanto tempo o laser fica totalmente visível depois que você levanta a caneta</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Title" xml:space="preserve">
+    <value>Duração do rastro</value>
+  </data>
+  <data name="Settings_LaserHoldSeconds_Unit" xml:space="preserve">
+    <value>s</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Bold" xml:space="preserve">
+    <value>Grossa</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Light" xml:space="preserve">
+    <value>Fina</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Choice_Medium" xml:space="preserve">
+    <value>Média</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Description" xml:space="preserve">
+    <value>Uma caneta informa pouca pressão num toque rápido. Cada opção mostra esse toque acima de um traço firme. As opções afinam o toque leve em graus diferentes e não alteram o traço firme.</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Keywords" xml:space="preserve">
+    <value>laser&#10;espessura&#10;grossura&#10;largura&#10;pressão&#10;rastro</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Summary" xml:space="preserve">
+    <value>Quanto um toque leve é afinado</value>
+  </data>
+  <data name="Settings_LaserTrailWeight_Title" xml:space="preserve">
+    <value>Espessura do rastro</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Description" xml:space="preserve">
+    <value>No Whiteboard, vai para a janela de origem do LiveView selecionado ou do último visitado. A partir de qualquer outro aplicativo ou área de trabalho virtual, volta ao Whiteboard e retoma esse LiveView. Outro aplicativo que usa as mesmas teclas não as recebe enquanto um LiveView mostra uma janela.</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;atalho&#10;tecla de atalho&#10;teclado&#10;teclas&#10;alternar&#10;origem&#10;janela&#10;voltar&#10;área de trabalho virtual&#10;ctrl&#10;alt</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Summary" xml:space="preserve">
+    <value>Alternar entre o Whiteboard e a janela de um LiveView</value>
+  </data>
+  <data name="Settings_LiveViewShortcut_Title" xml:space="preserve">
+    <value>Atalho da janela de origem</value>
+  </data>
+  <data name="Settings_Mode_Choice_Custom" xml:space="preserve">
+    <value>Personalizado</value>
+  </data>
+  <data name="Settings_Mode_Choice_Design" xml:space="preserve">
+    <value>Design</value>
+  </data>
+  <data name="Settings_Mode_Choice_Teaching" xml:space="preserve">
+    <value>Ensino</value>
+  </data>
+  <data name="Settings_Mode_Description" xml:space="preserve">
+    <value>Design oferece todas as ferramentas. Ensino mantém as ferramentas de anotação e o laço, e oculta o resto. Personalizado usa os grupos abaixo.</value>
+  </data>
+  <data name="Settings_Mode_Keywords" xml:space="preserve">
+    <value>modo&#10;ensino&#10;aula&#10;design&#10;personalizado&#10;simples&#10;ocultar&#10;ferramentas&#10;inserir</value>
+  </data>
+  <data name="Settings_Mode_Summary" xml:space="preserve">
+    <value>Quais controles de design o quadro oferece</value>
+  </data>
+  <data name="Settings_Mode_Title" xml:space="preserve">
+    <value>Modo</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_Off" xml:space="preserve">
+    <value>Desativado</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_On" xml:space="preserve">
+    <value>Ativado</value>
+  </data>
+  <data name="Settings_MouseMode_Choice_WhenNoDigitizer" xml:space="preserve">
+    <value>Quando não há caneta nem tela sensível ao toque</value>
+  </data>
+  <data name="Settings_MouseMode_Description" xml:space="preserve">
+    <value>Desativado reserva o botão esquerdo para mover e redimensionar contêineres. Ativado faz o botão desenhar com a ferramenta atual e coloca Borracha e Panorâmica na barra de ferramentas; nesse caso, Ctrl com o botão esquerdo move um contêiner. Quando não há caneta nem tela sensível ao toque só desenha numa máquina em que o Windows não informa nenhuma das duas.</value>
+  </data>
+  <data name="Settings_MouseMode_Keywords" xml:space="preserve">
+    <value>mouse&#10;rato&#10;desenhar&#10;desenho&#10;ponteiro&#10;sem caneta&#10;digitalizador&#10;botão esquerdo&#10;ctrl</value>
+  </data>
+  <data name="Settings_MouseMode_Summary" xml:space="preserve">
+    <value>O que o botão esquerdo do mouse faz</value>
+  </data>
+  <data name="Settings_MouseMode_Title" xml:space="preserve">
+    <value>Desenho com mouse</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Description" xml:space="preserve">
+    <value>Interrompe a captura enquanto outro aplicativo está em primeiro plano e mantém visível o último quadro. Os LiveViews que você pausou manualmente continuam pausados. As caixas de diálogo do Whiteboard não contam como troca de aplicativo.</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Keywords" xml:space="preserve">
+    <value>liveview&#10;live view&#10;captura&#10;pausar&#10;retomar&#10;foco&#10;segundo plano&#10;GPU</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Summary" xml:space="preserve">
+    <value>Retomar os LiveViews que estavam ativos quando você voltar</value>
+  </data>
+  <data name="Settings_PauseLiveViewsWhenUnfocused_Title" xml:space="preserve">
+    <value>Pausar quando o Whiteboard perde o foco</value>
+  </data>
+  <data name="Settings_PenButton_Choice_Laser" xml:space="preserve">
+    <value>Laser</value>
+  </data>
+  <data name="Settings_PenButton_Choice_StraightLine" xml:space="preserve">
+    <value>Linha reta</value>
+  </data>
+  <data name="Settings_PenButton_Description" xml:space="preserve">
+    <value>Mantenha o botão lateral pressionado para Laser, ou pressione-o antes de começar um traço para Linha reta. Soltá-lo encerra a ação; pressioná-lo no meio de um traço não inicia a Linha reta. A extremidade traseira e o botão superior sempre apagam.</value>
+  </data>
+  <data name="Settings_PenButton_Keywords" xml:space="preserve">
+    <value>caneta&#10;botão lateral&#10;botão&#10;laser&#10;reta&#10;linha&#10;shift&#10;stylus&#10;borracha&#10;wacom&#10;cintiq</value>
+  </data>
+  <data name="Settings_PenButton_Summary" xml:space="preserve">
+    <value>O que acontece ao manter o botão lateral pressionado</value>
+  </data>
+  <data name="Settings_PenButton_Title" xml:space="preserve">
+    <value>Botão da caneta</value>
+  </data>
+  <data name="Settings_PreferencesWindow_ClearSearch" xml:space="preserve">
+    <value>Limpar a pesquisa</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Empty" xml:space="preserve">
+    <value>Nenhuma configuração corresponde.</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MonitorDisconnected" xml:space="preserve">
+    <value>{0} (não conectado)</value>
+  </data>
+  <data name="Settings_PreferencesWindow_More" xml:space="preserve">
+    <value>Mais sobre {0}</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveDown" xml:space="preserve">
+    <value>Mover para baixo</value>
+  </data>
+  <data name="Settings_PreferencesWindow_MoveUp" xml:space="preserve">
+    <value>Mover para cima</value>
+  </data>
+  <data name="Settings_PreferencesWindow_PrimaryMonitor" xml:space="preserve">
+    <value>Monitor principal</value>
+  </data>
+  <data name="Settings_PreferencesWindow_SearchPlaceholder" xml:space="preserve">
+    <value>Pesquisar configurações</value>
+  </data>
+  <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
+    <value>Preferências</value>
+  </data>
+  <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
+    <value>Wacom / Cintiq, se houver</value>
+  </data>
+  <data name="Settings_PropertyBar_Keywords" xml:space="preserve">
+    <value>propriedade&#10;barra&#10;cor&#10;espessura&#10;preenchimento&#10;fonte&#10;tipo de letra&#10;menu&#10;personalizado</value>
+  </data>
+  <data name="Settings_PropertyBar_Summary" xml:space="preserve">
+    <value>A barra acima de uma seleção: cor, espessura, preenchimento e fonte</value>
+  </data>
+  <data name="Settings_PropertyBar_Title" xml:space="preserve">
+    <value>Barra de propriedades</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Description" xml:space="preserve">
+    <value>Volta ao quadro que estava aberto da última vez que o aplicativo foi fechado, com o zoom e a posição em que você o deixou; desativado, cada início traz um quadro em branco. Um contêiner LiveView volta com o último quadro capturado e precisa de Reconectar.</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Keywords" xml:space="preserve">
+    <value>sessão&#10;restaurar&#10;reabrir&#10;salvamento automático&#10;recuperar&#10;falha&#10;travamento&#10;inicialização&#10;último</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Summary" xml:space="preserve">
+    <value>Voltar ao que estava aberto quando você fechou da última vez</value>
+  </data>
+  <data name="Settings_RestoreLastSession_Title" xml:space="preserve">
+    <value>Reabrir o último quadro</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_Off" xml:space="preserve">
+    <value>Desativado</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Choice_On" xml:space="preserve">
+    <value>Ativado</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Description" xml:space="preserve">
+    <value>Desativado: a Borracha só fica na barra de ferramentas quando o desenho com o dedo ou com o mouse a coloca lá, porque a extremidade traseira da caneta já apaga. Ativado: ela fica lá também para a caneta, que é a única forma de chegar à Borracha com uma caneta sem extremidade traseira. Ela entra na linha de ferramentas nos layouts compactos e fica sob a paleta em Paleta dupla. Panorâmica não é afetada e só fica na barra de ferramentas quando outra configuração a coloca lá.</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Keywords" xml:space="preserve">
+    <value>borracha&#10;barra de ferramentas&#10;botão&#10;caneta&#10;apagar&#10;sem borracha</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Summary" xml:space="preserve">
+    <value>Mantê-la na barra de ferramentas para uma caneta sem borracha</value>
+  </data>
+  <data name="Settings_ShowEraserButton_Title" xml:space="preserve">
+    <value>Sempre mostrar a Borracha</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Description" xml:space="preserve">
+    <value>Colar tenta os formatos de cima para baixo e usa o primeiro que aceitar o texto. Texto sem formatação aceita qualquer texto e fica por último, para que código e Markdown sejam reconhecidos antes. Coloque-o primeiro para manter todas as colagens sem formatação. As extensões de arquivo reconhecidas (.dax, .sql, .kql, .txt) mantêm a linguagem. As linguagens que você escolhe manualmente num contêiner não estão nesta lista.</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Keywords" xml:space="preserve">
+    <value>trecho&#10;snippet&#10;linguagem&#10;dax&#10;sql&#10;kql&#10;colar&#10;formato&#10;texto&#10;ordem</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Summary" xml:space="preserve">
+    <value>Qual formato é tentado primeiro para o texto colado</value>
+  </data>
+  <data name="Settings_SnippetFormatOrder_Title" xml:space="preserve">
+    <value>Ordem dos formatos de trecho</value>
+  </data>
+  <data name="Settings_StartFullScreen_Description" xml:space="preserve">
+    <value>Ocupa o monitor atual e oculta o título e as guias na próxima vez que o aplicativo for iniciado. F11 continua alternando nesta sessão. Ctrl+F11 oculta os elementos da interface sem ocupar o monitor.</value>
+  </data>
+  <data name="Settings_StartFullScreen_Keywords" xml:space="preserve">
+    <value>tela inteira&#10;ecrã inteiro&#10;ecrã completo&#10;tela cheia&#10;f11&#10;maximizar</value>
+  </data>
+  <data name="Settings_StartFullScreen_Summary" xml:space="preserve">
+    <value>Ocupar o monitor e ocultar a interface ao iniciar</value>
+  </data>
+  <data name="Settings_StartFullScreen_Title" xml:space="preserve">
+    <value>Iniciar em tela inteira</value>
+  </data>
+  <data name="Settings_StartupMonitor_Keywords" xml:space="preserve">
+    <value>monitor&#10;tela&#10;ecrã&#10;vídeo&#10;cintiq&#10;wacom</value>
+  </data>
+  <data name="Settings_StartupMonitor_Summary" xml:space="preserve">
+    <value>Qual monitor a janela usa ao iniciar</value>
+  </data>
+  <data name="Settings_StartupMonitor_Title" xml:space="preserve">
+    <value>Abrir em</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Description" xml:space="preserve">
+    <value>Com Desenho com mouse desativado, escolher uma ferramenta da barra de ferramentas com o mouse oferece ativá-lo. A pergunta é feita uma vez por sessão, e não volta depois que a oferta é recusada de vez.</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Keywords" xml:space="preserve">
+    <value>mouse&#10;rato&#10;oferta&#10;oferecer&#10;aviso&#10;caixa de diálogo&#10;barra de ferramentas&#10;sugerir&#10;perguntar</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Summary" xml:space="preserve">
+    <value>Perguntar uma vez por sessão enquanto o desenho com mouse está desativado</value>
+  </data>
+  <data name="Settings_SuggestMouseMode_Title" xml:space="preserve">
+    <value>Oferecer desenho com mouse quando o mouse escolhe uma ferramenta</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_Chevron" xml:space="preserve">
+    <value>Divisa no botão Caneta</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_DualPalette" xml:space="preserve">
+    <value>Paleta dupla</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Choice_SizeRow" xml:space="preserve">
+    <value>Ícones ao lado dos tamanhos</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Description" xml:space="preserve">
+    <value>Paleta dupla mantém visíveis as cores e os tamanhos das duas ferramentas. Os outros layouts usam uma barra compacta e um painel de uma só ferramenta.</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Keywords" xml:space="preserve">
+    <value>barra de ferramentas&#10;layout&#10;disposição&#10;caligrafia&#10;paleta&#10;divisa</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Summary" xml:space="preserve">
+    <value>Como as cores e os tamanhos são organizados</value>
+  </data>
+  <data name="Settings_ToolbarLayout_Title" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomCenter" xml:space="preserve">
+    <value>Inferior central</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomLeft" xml:space="preserve">
+    <value>Inferior esquerda</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_BottomRight" xml:space="preserve">
+    <value>Inferior direita</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopLeft" xml:space="preserve">
+    <value>Superior esquerda</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Choice_TopRight" xml:space="preserve">
+    <value>Superior direita</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Description" xml:space="preserve">
+    <value>Superior direita mantém a barra de ferramentas sob a típica imagem picture-in-picture do apresentador durante a gravação.</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Keywords" xml:space="preserve">
+    <value>barra de ferramentas&#10;posição&#10;posicionamento&#10;canto&#10;pip&#10;picture-in-picture</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Summary" xml:space="preserve">
+    <value>Em qual canto fica a barra de ferramentas</value>
+  </data>
+  <data name="Settings_ToolbarPlacement_Title" xml:space="preserve">
+    <value>Posição</value>
+  </data>
+  <data name="Settings_UiLanguage_Choice_Automatic" xml:space="preserve">
+    <value>Automático (idioma do sistema)</value>
+  </data>
+  <data name="Settings_UiLanguage_Keywords" xml:space="preserve">
+    <value>idioma&#10;língua&#10;localidade&#10;russo&#10;inglês&#10;português&#10;reiniciar&#10;tradução</value>
+  </data>
+  <data name="Settings_UiLanguage_Summary" xml:space="preserve">
+    <value>O novo idioma entra em vigor depois de reiniciar o Whiteboard</value>
+  </data>
+  <data name="Settings_UiLanguage_Title" xml:space="preserve">
+    <value>Idioma da interface</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Description" xml:space="preserve">
+    <value>Avisa na inicialização quando o Windows não informa nem mesa digitalizadora nem tela sensível ao toque, e explica o que o Desenho com mouse oferece em lugar da caneta. Desative se o aviso aparecer numa máquina que tem uma delas.</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Keywords" xml:space="preserve">
+    <value>caneta&#10;toque&#10;tela sensível ao toque&#10;ecrã tátil&#10;digitalizador&#10;mesa digitalizadora&#10;tablet&#10;mouse&#10;rato&#10;aviso&#10;alerta&#10;inicialização</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Summary" xml:space="preserve">
+    <value>Avisar na inicialização quando o Windows não informa nenhum digitalizador</value>
+  </data>
+  <data name="Settings_WarnWhenNoDigitizer_Title" xml:space="preserve">
+    <value>Avisar quando não há com o que desenhar</value>
+  </data>
+  <data name="Shape_Diamond" xml:space="preserve">
+    <value>Losango</value>
+  </data>
+  <data name="Shape_Ellipse" xml:space="preserve">
+    <value>Elipse</value>
+  </data>
+  <data name="Shape_Parallelogram" xml:space="preserve">
+    <value>Paralelogramo</value>
+  </data>
+  <data name="Shape_Pentagon" xml:space="preserve">
+    <value>Pentágono</value>
+  </data>
+  <data name="Shape_Rectangle" xml:space="preserve">
+    <value>Retângulo</value>
+  </data>
+  <data name="Shape_Stadium" xml:space="preserve">
+    <value>Estádio</value>
+  </data>
+  <data name="Shape_Triangle" xml:space="preserve">
+    <value>Triângulo</value>
+  </data>
+  <data name="Export_SmallestTextTooltip" xml:space="preserve">
+    <value>As áreas são cortadas até que o texto fique legível neste tamanho. Uma área que não pode ser cortada é reduzida e marcada.</value>
+  </data>
+  <data name="Export_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Export_SmallestTextHint" xml:space="preserve">
+    <value>Corta até o texto ter este tamanho; senão, reduz e marca.</value>
+  </data>
+  <data name="Export_EditableHint" xml:space="preserve">
+    <value>Editável: imagens e texto como objetos, tinta por cima.</value>
+  </data>
+  <data name="Export_GapHint" xml:space="preserve">
+    <value>Um espaço vazio desta largura, com zoom 1, separa áreas.</value>
+  </data>
+  <data name="Export_GapTooltip" xml:space="preserve">
+    <value>Um espaço vazio desta largura, em pixels de tela com zoom 1, separa duas áreas.</value>
+  </data>
+  <data name="Export_Title" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="Export_ExportButton" xml:space="preserve">
+    <value>Exportar…</value>
+  </data>
+  <data name="Export_FooterOption" xml:space="preserve">
+    <value>Rodapé: nome do quadro, data, página</value>
+  </data>
+  <data name="Export_FormatLabel" xml:space="preserve">
+    <value>Formato</value>
+  </data>
+  <data name="Export_GapLabel" xml:space="preserve">
+    <value>Espaço entre áreas</value>
+  </data>
+  <data name="Export_OrderLabel" xml:space="preserve">
+    <value>Ordem</value>
+  </data>
+  <data name="Export_OverviewInitialLabel" xml:space="preserve">
+    <value>Slide de visão geral primeiro</value>
+  </data>
+  <data name="Export_PageContentLabel" xml:space="preserve">
+    <value>Conteúdo da página</value>
+  </data>
+  <data name="Export_PageSizeLabel" xml:space="preserve">
+    <value>Tamanho da página</value>
+  </data>
+  <data name="Export_SlideContentTooltip" xml:space="preserve">
+    <value>Imagem é exata. Editável coloca imagens e contêineres de texto no slide como objetos, com a tinta como uma única imagem por cima.</value>
+  </data>
+  <data name="Export_PageContentTooltip" xml:space="preserve">
+    <value>Imagem é exata. Vetorial desenha a tinta como caminhos e o texto como texto selecionável, nítido em qualquer zoom.</value>
+  </data>
+  <data name="Export_PreparingPreviewStatus" xml:space="preserve">
+    <value>Preparando a visualização</value>
+  </data>
+  <data name="Export_SlideContentLabel" xml:space="preserve">
+    <value>Conteúdo do slide</value>
+  </data>
+  <data name="Export_SlideSizeLabel" xml:space="preserve">
+    <value>Tamanho do slide</value>
+  </data>
+  <data name="Export_SlidesInitialLabel" xml:space="preserve">
+    <value>Slides</value>
+  </data>
+  <data name="Export_SmallestTextInitialLabel" xml:space="preserve">
+    <value>Menor texto num slide</value>
+  </data>
+  <data name="Export_NotesOption" xml:space="preserve">
+    <value>Contêineres de texto nas anotações</value>
+  </data>
+  <data name="Export_VectorHint" xml:space="preserve">
+    <value>Vetorial: tinta como caminhos, texto selecionável, nítido em qualquer zoom.</value>
+  </data>
+  <data name="FormattingRequest_Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="FormattingRequest_VoteOnGitHub" xml:space="preserve">
+    <value>Votar no GitHub</value>
+  </data>
+  <data name="FormattingRequest_BrowserFailed" xml:space="preserve">
+    <value>O Windows não conseguiu abrir um navegador. Copie o endereço:</value>
+  </data>
+  <data name="FrameTitle_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="FrameTitle_Title" xml:space="preserve">
+    <value>Título da moldura</value>
+  </data>
+  <data name="FrameTitle_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="FrameTitle_Hint" xml:space="preserve">
+    <value>O título do slide, na guia dele e no slide exportado.</value>
+  </data>
+  <data name="MainWindow_BoardCanvasName" xml:space="preserve">
+    <value>Tela do quadro</value>
+  </data>
+  <data name="Toolbar_CalligraphyTooltip" xml:space="preserve">
+    <value>Caligrafia</value>
+  </data>
+  <data name="InsertPalette_GripTooltip" xml:space="preserve">
+    <value>Arraste para mover a paleta</value>
+  </data>
+  <data name="Toolbar_Eraser" xml:space="preserve">
+    <value>Borracha</value>
+  </data>
+  <data name="LiveView_FreezeButton" xml:space="preserve">
+    <value>Congelar o LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceName" xml:space="preserve">
+    <value>Ir para a janela de origem do LiveView</value>
+  </data>
+  <data name="LiveView_GoToSourceButton" xml:space="preserve">
+    <value>Ir para a janela de origem</value>
+  </data>
+  <data name="Toolbar_Highlighter" xml:space="preserve">
+    <value>Marca-texto</value>
+  </data>
+  <data name="Toolbar_InsertName" xml:space="preserve">
+    <value>Inserir</value>
+  </data>
+  <data name="Toolbar_InsertTooltip" xml:space="preserve">
+    <value>Inserir uma forma</value>
+  </data>
+  <data name="Toolbar_LaserPointer" xml:space="preserve">
+    <value>Ponteiro laser</value>
+  </data>
+  <data name="Toolbar_Pan" xml:space="preserve">
+    <value>Panorâmica</value>
+  </data>
+  <data name="Toolbar_PanTooltip" xml:space="preserve">
+    <value>Panorâmica (H). Mantenha Espaço pressionado, ou arraste com o botão direito ou do meio, para deslocar com qualquer ferramenta</value>
+  </data>
+  <data name="Toolbar_PenTooltip" xml:space="preserve">
+    <value>Caneta</value>
+  </data>
+  <data name="InsertPalette_CloseTooltip" xml:space="preserve">
+    <value>Devolver estas ferramentas à linha Inserir</value>
+  </data>
+  <data name="Toolbar_AreaToolTooltip" xml:space="preserve">
+    <value>Retângulo ou laço</value>
+  </data>
+  <data name="LiveView_ResumeButton" xml:space="preserve">
+    <value>Retomar o LiveView</value>
+  </data>
+  <data name="Toolbar_SelectToolName" xml:space="preserve">
+    <value>Selecionar</value>
+  </data>
+  <data name="Toolbar_SelectToolTooltip" xml:space="preserve">
+    <value>Selecionar. Mantenha pressionado ou toque novamente para Laço</value>
+  </data>
+  <data name="TextContainer_SnippetTypeTooltip" xml:space="preserve">
+    <value>Tipo de trecho</value>
+  </data>
+  <data name="MissingFiles_Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="MissingFiles_CopyPaths" xml:space="preserve">
+    <value>Copiar caminhos</value>
+  </data>
+  <data name="MissingFiles_Title" xml:space="preserve">
+    <value>Não foi possível importar alguns arquivos</value>
+  </data>
+  <data name="MissingFiles_Intro" xml:space="preserve">
+    <value>Estes arquivos estavam ausentes ou ilegíveis e foram ignorados.</value>
+  </data>
+  <data name="MouseModeOffer_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="MouseModeOffer_DoNotShowAgain" xml:space="preserve">
+    <value>Não mostrar novamente</value>
+  </data>
+  <data name="MouseModeOffer_Title" xml:space="preserve">
+    <value>Desenhar com o mouse?</value>
+  </data>
+  <data name="MouseModeOffer_EnableButton" xml:space="preserve">
+    <value>Ativar o modo mouse</value>
+  </data>
+  <data name="MouseModeOffer_Intro" xml:space="preserve">
+    <value>O SQLBI Whiteboard foi feito para caneta e tela sensível ao toque. Se preferir usar um mouse, o Desenho com mouse pode ser ativado em Preferências.</value>
+  </data>
+  <data name="MouseModeOffer_Details" xml:space="preserve">
+    <value>O botão esquerdo passa a usar a ferramenta selecionada, e Ctrl com o botão esquerdo move e redimensiona um contêiner. Para deslocar a visualização, arraste com o botão direito ou do meio, mantenha Espaço pressionado e arraste, ou pressione H para a ferramenta Panorâmica. O mouse não informa pressão, então a tinta é desenhada com largura uniforme. Nada muda para a caneta.</value>
+  </data>
+  <data name="NoDigitizer_PressureNote" xml:space="preserve">
+    <value>O mouse não informa pressão, então a linha é desenhada com largura uniforme — Caligrafia é a única ferramenta que ainda varia, porque a largura dela vem da velocidade. Uma caneta adicionaria pressão, a borracha traseira, a rejeição da palma da mão e o indicador de foco que mostra o que um toque faria.</value>
+  </data>
+  <data name="NoDigitizer_Continue" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="NoDigitizer_DoNotShowAgain" xml:space="preserve">
+    <value>Não mostrar novamente</value>
+  </data>
+  <data name="NoDigitizer_Title" xml:space="preserve">
+    <value>Nenhuma caneta ou tela sensível ao toque encontrada</value>
+  </data>
+  <data name="NoDigitizer_Intro" xml:space="preserve">
+    <value>O SQLBI Whiteboard foi feito para desenhar com caneta ou com o dedo. O Windows não informa nenhuma mesa digitalizadora nem tela sensível ao toque neste computador.</value>
+  </data>
+  <data name="PowerPointImport_FrameEachSlide" xml:space="preserve">
+    <value>Uma moldura ao redor de cada slide</value>
+  </data>
+  <data name="PowerPointImport_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="PowerPointImport_ResolutionTooltip" xml:space="preserve">
+    <value>Alterar quantos pixels de largura tem um slide importado como PNG</value>
+  </data>
+  <data name="PowerPointImport_ImportButton" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="PowerPointImport_Title" xml:space="preserve">
+    <value>Importar do PowerPoint</value>
+  </data>
+  <data name="PowerPointImport_IncludeHidden" xml:space="preserve">
+    <value>Incluir slides ocultos</value>
+  </data>
+  <data name="PowerPointImport_LayoutLabel" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="PowerPointImport_ResolutionLabel" xml:space="preserve">
+    <value>Resolução PNG:</value>
+  </data>
+  <data name="PowerPointImport_PicturesLabel" xml:space="preserve">
+    <value>Imagens</value>
+  </data>
+  <data name="Chrome_About" xml:space="preserve">
+    <value>Sobre</value>
+  </data>
+  <data name="Chrome_AboutTooltip" xml:space="preserve">
+    <value>Sobre o SQLBI Whiteboard</value>
+  </data>
+  <data name="Chrome_FrameTooltip" xml:space="preserve">
+    <value>Adicionar uma moldura: um slide desenhado no quadro, que Exportar usa como está</value>
+  </data>
+  <data name="Chrome_ImportTooltip" xml:space="preserve">
+    <value>Adicionar a este quadro uma apresentação do PowerPoint, uma imagem ou uma receita .wimport</value>
+  </data>
+  <data name="Chrome_LiveViewTooltip" xml:space="preserve">
+    <value>Adicionar LiveView</value>
+  </data>
+  <data name="Chrome_ArrowConnector" xml:space="preserve">
+    <value>Seta</value>
+  </data>
+  <data name="Chrome_BlockArrow" xml:space="preserve">
+    <value>Seta</value>
+  </data>
+  <data name="Chrome_BringForward" xml:space="preserve">
+    <value>Avançar</value>
+  </data>
+  <data name="Chrome_BringToFrontTooltip" xml:space="preserve">
+    <value>Trazer o contêiner selecionado para a frente</value>
+  </data>
+  <data name="Chrome_BringForwardTooltip" xml:space="preserve">
+    <value>Avançar a seleção um nível</value>
+  </data>
+  <data name="Chrome_BringToFront" xml:space="preserve">
+    <value>Trazer para frente</value>
+  </data>
+  <data name="Chrome_CanvasOnly" xml:space="preserve">
+    <value>Só a tela</value>
+  </data>
+  <data name="Chrome_ClearStrokes" xml:space="preserve">
+    <value>Limpar traços</value>
+  </data>
+  <data name="Chrome_TextTooltip" xml:space="preserve">
+    <value>Clique no quadro para digitar um rótulo</value>
+  </data>
+  <data name="Chrome_Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Chrome_CopyTooltip" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Chrome_CurvedArrow" xml:space="preserve">
+    <value>Curva</value>
+  </data>
+  <data name="Chrome_Design" xml:space="preserve">
+    <value>Design</value>
+  </data>
+  <data name="Chrome_Diamond" xml:space="preserve">
+    <value>Losango</value>
+  </data>
+  <data name="Chrome_Disconnect" xml:space="preserve">
+    <value>Desconectar</value>
+  </data>
+  <data name="Chrome_DisconnectTooltip" xml:space="preserve">
+    <value>Desconectar o LiveView selecionado. O último quadro permanece; Reconectar restaura o feed ao vivo.</value>
+  </data>
+  <data name="Chrome_UpdateDownload" xml:space="preserve">
+    <value>Baixar</value>
+  </data>
+  <data name="Chrome_RectangleTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um retângulo</value>
+  </data>
+  <data name="Chrome_TriangleTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um triângulo</value>
+  </data>
+  <data name="Chrome_StadiumTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um estádio</value>
+  </data>
+  <data name="Chrome_PentagonTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um pentágono</value>
+  </data>
+  <data name="Chrome_ParallelogramTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um paralelogramo</value>
+  </data>
+  <data name="Chrome_DiamondTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um losango</value>
+  </data>
+  <data name="Chrome_RoundedRectangleTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar um retângulo arredondado</value>
+  </data>
+  <data name="Chrome_LineTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar uma linha</value>
+  </data>
+  <data name="Chrome_CurvedArrowTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar uma seta curva</value>
+  </data>
+  <data name="Chrome_BlockArrowTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar uma seta larga</value>
+  </data>
+  <data name="Chrome_EllipseTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar uma elipse</value>
+  </data>
+  <data name="Chrome_ArrowTooltip" xml:space="preserve">
+    <value>Arraste no quadro para desenhar uma seta</value>
+  </data>
+  <data name="Chrome_EditTab" xml:space="preserve">
+    <value>_Editar</value>
+  </data>
+  <data name="Chrome_Ellipse" xml:space="preserve">
+    <value>Elipse</value>
+  </data>
+  <data name="Chrome_Export" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="Chrome_ExportTooltip" xml:space="preserve">
+    <value>Exportar para PowerPoint ou PDF</value>
+  </data>
+  <data name="Chrome_FileTab" xml:space="preserve">
+    <value>_Arquivo</value>
+  </data>
+  <data name="Chrome_Frame" xml:space="preserve">
+    <value>Moldura</value>
+  </data>
+  <data name="Chrome_Freeze" xml:space="preserve">
+    <value>Congelar</value>
+  </data>
+  <data name="Chrome_FreezeOrResumeTooltip" xml:space="preserve">
+    <value>Congelar ou retomar o LiveView selecionado</value>
+  </data>
+  <data name="Chrome_FullScreen" xml:space="preserve">
+    <value>Tela inteira</value>
+  </data>
+  <data name="Chrome_FullScreenTooltip" xml:space="preserve">
+    <value>Tela inteira</value>
+  </data>
+  <data name="Chrome_Grid" xml:space="preserve">
+    <value>Grade</value>
+  </data>
+  <data name="Chrome_HelpTab" xml:space="preserve">
+    <value>A_juda</value>
+  </data>
+  <data name="Chrome_FramesTooltip" xml:space="preserve">
+    <value>Ocultar as molduras e seus títulos</value>
+  </data>
+  <data name="Chrome_CanvasOnlyTooltip" xml:space="preserve">
+    <value>Ocultar o título e as guias, mantendo o tamanho desta janela</value>
+  </data>
+  <data name="Chrome_Import" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="Chrome_InsertTab" xml:space="preserve">
+    <value>_Inserir</value>
+  </data>
+  <data name="Chrome_PaletteTooltip" xml:space="preserve">
+    <value>Manter estas ferramentas numa paleta que pode ser movida</value>
+  </data>
+  <data name="Chrome_Line" xml:space="preserve">
+    <value>Linha</value>
+  </data>
+  <data name="Chrome_LiveView" xml:space="preserve">
+    <value>LiveView</value>
+  </data>
+  <data name="Chrome_New" xml:space="preserve">
+    <value>Novo</value>
+  </data>
+  <data name="Chrome_UpdateNotNow" xml:space="preserve">
+    <value>Agora não</value>
+  </data>
+  <data name="Chrome_Open" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="Chrome_OpenTooltip" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="Chrome_Palette" xml:space="preserve">
+    <value>Paleta</value>
+  </data>
+  <data name="Chrome_Parallelogram" xml:space="preserve">
+    <value>Paralelogramo</value>
+  </data>
+  <data name="Chrome_Paste" xml:space="preserve">
+    <value>Colar</value>
+  </data>
+  <data name="Chrome_PasteTooltip" xml:space="preserve">
+    <value>Colar</value>
+  </data>
+  <data name="Chrome_Pentagon" xml:space="preserve">
+    <value>Pentágono</value>
+  </data>
+  <data name="Chrome_Preferences" xml:space="preserve">
+    <value>Preferências</value>
+  </data>
+  <data name="Chrome_Reconnect" xml:space="preserve">
+    <value>Reconectar</value>
+  </data>
+  <data name="Chrome_ReconnectTooltip" xml:space="preserve">
+    <value>Reconectar o LiveView selecionado</value>
+  </data>
+  <data name="Chrome_Rectangle" xml:space="preserve">
+    <value>Retângulo</value>
+  </data>
+  <data name="Chrome_Redo" xml:space="preserve">
+    <value>Refazer</value>
+  </data>
+  <data name="Chrome_RedoTooltip" xml:space="preserve">
+    <value>Refazer</value>
+  </data>
+  <data name="Chrome_ClearStrokesTooltip" xml:space="preserve">
+    <value>Remover todos os traços de tinta do quadro</value>
+  </data>
+  <data name="Chrome_RoundedRectangle" xml:space="preserve">
+    <value>Arredondado</value>
+  </data>
+  <data name="Chrome_Save" xml:space="preserve">
+    <value>Salvar</value>
+  </data>
+  <data name="Chrome_SaveAs" xml:space="preserve">
+    <value>Salvar como</value>
+  </data>
+  <data name="Chrome_SaveAsTooltip" xml:space="preserve">
+    <value>Salvar como</value>
+  </data>
+  <data name="Chrome_SaveTooltip" xml:space="preserve">
+    <value>Salvar</value>
+  </data>
+  <data name="Chrome_SendBackward" xml:space="preserve">
+    <value>Recuar</value>
+  </data>
+  <data name="Chrome_SendToBackTooltip" xml:space="preserve">
+    <value>Enviar o contêiner selecionado para trás</value>
+  </data>
+  <data name="Chrome_SendBackwardTooltip" xml:space="preserve">
+    <value>Recuar a seleção um nível</value>
+  </data>
+  <data name="Chrome_SendToBack" xml:space="preserve">
+    <value>Enviar para trás</value>
+  </data>
+  <data name="Chrome_GridTooltip" xml:space="preserve">
+    <value>Mostrar uma grade suave atrás do quadro</value>
+  </data>
+  <data name="Chrome_ShowFrames" xml:space="preserve">
+    <value>Mostrar molduras</value>
+  </data>
+  <data name="Chrome_Stadium" xml:space="preserve">
+    <value>Estádio</value>
+  </data>
+  <data name="Chrome_Text" xml:space="preserve">
+    <value>Texto</value>
+  </data>
+  <data name="Chrome_Triangle" xml:space="preserve">
+    <value>Triângulo</value>
+  </data>
+  <data name="Chrome_DesignTooltip" xml:space="preserve">
+    <value>Ativar as ferramentas de design</value>
+  </data>
+  <data name="Chrome_Undo" xml:space="preserve">
+    <value>Desfazer</value>
+  </data>
+  <data name="Chrome_UndoTooltip" xml:space="preserve">
+    <value>Desfazer</value>
+  </data>
+  <data name="Chrome_ViewTab" xml:space="preserve">
+    <value>E_xibir</value>
+  </data>
+  <data name="Toolbar_PenOrCalligraphyTooltip" xml:space="preserve">
+    <value>Caneta ou caligrafia</value>
+  </data>
+  <data name="UnsavedChanges_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="UnsavedChanges_Discard" xml:space="preserve">
+    <value>Descartar alterações</value>
+  </data>
+  <data name="UnsavedChanges_Keep" xml:space="preserve">
+    <value>Manter para a próxima vez</value>
+  </data>
+  <data name="UnsavedChanges_KeepDetail" xml:space="preserve">
+    <value>Não mexer no arquivo. Este quadro volta na próxima vez que você iniciar.</value>
+  </data>
+  <data name="UnsavedChanges_Save" xml:space="preserve">
+    <value>Salvar</value>
+  </data>
+  <data name="UnsavedChanges_DiscardDetail" xml:space="preserve">
+    <value>Descartá-las e manter o arquivo como foi salvo pela última vez.</value>
+  </data>
+  <data name="UnsavedChanges_Title" xml:space="preserve">
+    <value>Alterações não salvas</value>
+  </data>
+  <data name="Updates_Available" xml:space="preserve">
+    <value>O SQLBI Whiteboard {0} está disponível.</value>
+  </data>
+  <data name="Shortcut_Tooltip" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="Key_Ctrl" xml:space="preserve">
+    <value>Ctrl</value>
+  </data>
+  <data name="Key_Shift" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="Key_Alt" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="Key_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Key_Esc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Pattern_LabelValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="Pattern_StepPercent" xml:space="preserve">
+    <value>{0}: {1}%</value>
+  </data>
+  <data name="Pattern_ValueUnit" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+</root>

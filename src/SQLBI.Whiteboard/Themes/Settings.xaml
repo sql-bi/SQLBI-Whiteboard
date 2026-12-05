@@ -124,6 +124,13 @@
 
     <Style x:Key="SettingsCategoryButton"
            TargetType="ToggleButton">
+        <Setter Property="ContentTemplate">
+            <Setter.Value>
+                <DataTemplate>
+                    <TextBlock Text="{Binding}" TextWrapping="Wrap" />
+                </DataTemplate>
+            </Setter.Value>
+        </Setter>
         <Setter Property="MinHeight"
                 Value="32" />
         <Setter Property="Padding"
@@ -420,7 +427,7 @@
             <TextBlock x:Name="Label"
                        VerticalAlignment="Center"
                        Text="{Binding Title}"
-                       TextTrimming="CharacterEllipsis" />
+                       TextWrapping="Wrap" />
             <Border x:Name="Rule"
                     Height="1"
                     VerticalAlignment="Center"

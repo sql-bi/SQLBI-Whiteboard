@@ -1,3 +1,4 @@
+using System.Globalization;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Import;
 
@@ -88,6 +89,20 @@ internal static class ImportLayoutSmokeTests
 
         Assert(ImportLayout.Place([], origin, autoWrap: false).Count == 0,
             "An empty explicit-row import should remain empty.");
+
+        var oldUICulture = CultureInfo.CurrentUICulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("ru-RU");
+            var recipe = ImportDocument.Parse(
+                "## \nПояснение\n\n## \n![Подпись](figure.svg)\n\n## Text\n![Existing caption](old.svg)");
+            Assert(recipe.Items.Select(item => item.Title).SequenceEqual(["Текст", "Подпись", "Existing caption"]),
+                "The UI language changes the default title and preserves captions and the recipe's image handling.");
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = oldUICulture;
+        }
     }
 
     private static void Assert(bool condition, string message)

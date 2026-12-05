@@ -1,5 +1,6 @@
 using System.Text.RegularExpressions;
 using SQLBI.Whiteboard.Core.Model;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Import;
 
@@ -210,11 +211,6 @@ public sealed class ImportDocument
                 Flush();
                 started = true;
                 title = line[3..].Trim();
-                if (title.Length == 0)
-                {
-                    title = "Text";
-                }
-
                 continue;
             }
 
@@ -230,17 +226,18 @@ public sealed class ImportDocument
 
     private static ImportItem? Recognize(Section section, ImportCatalog catalog)
     {
+        var title = section.Title.Length == 0 ? UiStrings.Get("Board_Text") : section.Title;
         if (ImagePattern.Match(section.Body) is { Success: true } image)
         {
             var path = NormalizeLinkTarget(image.Groups["path"].Value);
-            var title = section.Title == "Text"
+            var imageTitle = section.Title is "" or "Text"
                 ? NullIfEmpty(image.Groups["alt"].Value) ??
                   Path.GetFileNameWithoutExtension(path) ??
-                  "Image"
-                : section.Title;
+                  UiStrings.Get("Board_ImageFallbackTitle")
+                : title;
             return new ImportItem
             {
-                Title = title,
+                Title = imageTitle,
                 Kind = ImportItemKind.Image,
                 SourcePath = path,
                 StartNewRow = section.StartNewRow,
@@ -252,7 +249,7 @@ public sealed class ImportDocument
         {
             return new ImportItem
             {
-                Title = section.Title,
+                Title = title,
                 Kind = ImportItemKind.Text,
                 LanguageId = fencedLanguage.Id,
                 Text = fenceBody,
@@ -268,7 +265,7 @@ public sealed class ImportDocument
             {
                 return new ImportItem
                 {
-                    Title = section.Title,
+                    Title = title,
                     Kind = ImportItemKind.Image,
                     SourcePath = path,
                     StartNewRow = section.StartNewRow,
@@ -279,7 +276,7 @@ public sealed class ImportDocument
             {
                 return new ImportItem
                 {
-                    Title = section.Title,
+                    Title = title,
                     Kind = ImportItemKind.Text,
                     LanguageId = language.Id,
                     SourcePath = path,
@@ -295,7 +292,7 @@ public sealed class ImportDocument
 
         return new ImportItem
         {
-            Title = section.Title,
+            Title = title,
             Kind = ImportItemKind.Text,
             LanguageId = TextLanguageIds.Plain,
             Text = section.Body.Trim(),

@@ -66,7 +66,17 @@ need not be publication quality.
 **Adding a first-party project?** Add its assembly to the signing step in
 `.azure/pipelines/build-whiteboard.yaml`. The installer harvests new files automatically, so
 an unsigned assembly would ship beside a signed executable unnoticed. This has happened once
-already.
+already. Interface language satellites are found by the signing step, so a new language
+needs no edit there.
+
+**Text people see goes in the resources.** Every string the interface shows is a key in
+`src/SQLBI.Whiteboard.Core/Localization/Strings.resx`, read with `UiStrings.Get`, `Format`,
+or `FormatCount` in code and `{loc:Text Key}` in XAML. Add the English text only: the other
+languages show it in English until it is translated, and the smoke tests report it as
+missing. Name the key after its role, such as `Chrome_OpenTooltip`, not after its words, and
+add a `<comment>` when a translator cannot tell what the string labels or what a `{0}` is.
+Exception messages and logs stay English literals in the code; an error the person is meant
+to act on adds `WithUserMessage`. Decision 35 explains the rest.
 
 **Bumping the version means writing the release notes.** A pull request that changes
 `VersionPrefix` in `Directory.Build.props` must add a matching `## <version> - <date>`
@@ -96,9 +106,9 @@ internal notes, not here.
 
 ## Writing for people
 
-Four places carry text read by people who did not write the code: the Preferences rows in
-`src/SQLBI.Whiteboard/SettingsCatalog.cs`, `README.md`, the site under `site/*.html`, and
-`CHANGELOG.md`. Internal documentation under `docs/` is where reasoning, alternatives, and
+Four places carry text read by people who did not write the code: the interface strings in
+`src/SQLBI.Whiteboard.Core/Localization/Strings.resx`, which include the Preferences rows,
+`README.md`, the site under `site/*.html`, and `CHANGELOG.md`. Internal documentation under `docs/` is where reasoning, alternatives, and
 mechanism belong, at whatever length they need. The four are short, and the same rules
 apply to all of them.
 

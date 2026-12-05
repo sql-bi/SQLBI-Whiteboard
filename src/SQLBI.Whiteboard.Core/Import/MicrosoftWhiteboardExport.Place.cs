@@ -2,6 +2,7 @@ using System.Text;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
+using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Import;
 
@@ -61,7 +62,7 @@ public sealed partial class MicrosoftWhiteboardExport
                         Guid.NewGuid(),
                         zIndex,
                         new RectD(container.TopLeft.X, container.TopLeft.Y, container.Width, Math.Max(1, height)),
-                        container.Title,
+                        DisplayTitle(container.Title),
                         container.Markdown,
                         LanguageId: TextLanguageIds.Markdown);
                     break;
@@ -112,6 +113,15 @@ public sealed partial class MicrosoftWhiteboardExport
             assets,
             sourceBounds.Translate(offset));
     }
+
+    private static string DisplayTitle(string title) => title switch
+    {
+        CommentTitle => UiStrings.Get("MicrosoftImport_Comment"),
+        ListTitle => UiStrings.Get("MicrosoftImport_List"),
+        WorkItemTitle => UiStrings.Get("MicrosoftImport_WorkItem"),
+        "Link" => UiStrings.Get("MicrosoftImport_Link"),
+        _ => title,
+    };
 
     /// <summary>
     /// A comment in Microsoft Whiteboard is a small pin, and a container in its place
