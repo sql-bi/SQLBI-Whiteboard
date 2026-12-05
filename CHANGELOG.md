@@ -24,7 +24,7 @@ The interface is available in Italian, Spanish, Portuguese, German, French, Dutc
 Czech, Turkish, Ukrainian, Russian, Japanese, Chinese (Simplified), and Korean, as well as
 English. Whiteboard follows the Windows display language, and
 **Preferences → General → Interface language** chooses another one from the next start.
-The translations were made by machine and may have not yet been reviewed by native speakers.
+The translations were made by machine and may not have been reviewed yet by native speakers.
 Corrections are welcome as [GitHub issues](https://github.com/sql-bi/SQLBI-Whiteboard/issues).
 
 ## 1.7.9 - 4 December 2026
