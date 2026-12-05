@@ -20,6 +20,15 @@ internal static class LocalizationSmokeTests
         var resources = new ResourceManager("SQLBI.Whiteboard.Core.Localization.Strings", typeof(UiStrings).Assembly);
         var english = ReadResourceSet(resources, CultureInfo.InvariantCulture);
         var languages = UiStrings.Languages.Where(language => language.Name != "en").ToArray();
+        // A counted string is a set of keys, one per plural form, and English has _One and
+        // _Other. A translation supplies the forms its own plural rule reaches.
+        var counted = english.Keys.Where(key => key.EndsWith("_Other", StringComparison.Ordinal))
+            .Select(key => key[..^"_Other".Length]).ToHashSet(StringComparer.Ordinal);
+        var englishForms = PluralRules.CategoriesFor(CultureInfo.GetCultureInfo("en"));
+        foreach (var key in counted.Where(key => englishForms.Any(form => !english.ContainsKey($"{key}_{form}"))))
+        {
+            throw new InvalidOperationException($"Counted string '{key}' needs {string.Join(" and ", englishForms.Select(form => $"_{form}"))} in English.");
+        }
         if (languages.Length == 0)
         {
             throw new InvalidOperationException("The build recorded no interface language besides English.");
@@ -29,26 +38,34 @@ internal static class LocalizationSmokeTests
         foreach (var language in languages)
         {
             var translated = ReadResourceSet(resources, language);
-            failures.AddRange(translated.Keys.Except(english.Keys, StringComparer.Ordinal)
+            failures.AddRange(translated.Keys.Where(key => EnglishFor(key, english, counted) is null)
                 .Select(key => $"{language.Name}: '{key}' is not an English resource."));
 
-            foreach (var (key, value) in translated.Where(item => english.ContainsKey(item.Key)))
+            foreach (var (key, value) in translated)
             {
+                if (EnglishFor(key, english, counted) is not { } source)
+                {
+                    continue;
+                }
+
                 if (string.IsNullOrWhiteSpace(value))
                 {
                     failures.Add($"{language.Name}: '{key}' is empty.");
                 }
-                else if (!FormatArguments(english[key]).SequenceEqual(FormatArguments(value)))
+                else if (!FormatArguments(source).SequenceEqual(FormatArguments(value)))
                 {
                     failures.Add($"{language.Name}: '{key}' has different format arguments than English.");
                 }
-                else if (!SameFileFilter(english[key], value))
+                else if (!SameFileFilter(source, value))
                 {
                     failures.Add($"{language.Name}: file filter '{key}' changed its patterns or lost a description.");
                 }
             }
 
-            var missing = english.Keys.Where(key => !translated.ContainsKey(key)).Order(StringComparer.Ordinal).ToArray();
+            var forms = PluralRules.CategoriesFor(language);
+            var missing = english.Keys.Where(key => CountedBase(key, counted) is null && !translated.ContainsKey(key))
+                .Concat(counted.Where(key => forms.Any(form => !translated.ContainsKey($"{key}_{form}"))))
+                .Order(StringComparer.Ordinal).ToArray();
             Console.WriteLine(missing.Length == 0
                 ? $"Localization: {language.Name} has all {english.Count} strings."
                 : $"Localization: {language.Name} shows {missing.Length} of {english.Count} strings in English: {string.Join(", ", missing.Take(10))}{(missing.Length > 10 ? ", ..." : "")}");
@@ -68,7 +85,48 @@ internal static class LocalizationSmokeTests
             AssertResource("About_Close", language.Name, ReadResourceSet(resources, language)["About_Close"]);
         }
 
+        CheckPluralRules();
         Console.WriteLine($"Localization smoke tests passed ({english.Count} strings, {languages.Length} languages besides English).");
+    }
+
+    private static void CheckPluralRules()
+    {
+        // Spot checks against the CLDR charts, including the teens that trip up rules
+        // written from the last digit alone.
+        var cases = new (string Language, int Count, PluralCategory Expected)[]
+        {
+            ("en", 0, PluralCategory.Other), ("en", 1, PluralCategory.One), ("en", 2, PluralCategory.Other),
+            ("it", 1, PluralCategory.One), ("de", 21, PluralCategory.Other),
+            ("fr", 0, PluralCategory.One), ("fr", 2, PluralCategory.Other), ("pt", 0, PluralCategory.One),
+            ("ja", 1, PluralCategory.Other), ("zh-Hans", 1, PluralCategory.Other),
+            ("ru", 1, PluralCategory.One), ("ru", 3, PluralCategory.Few), ("ru", 11, PluralCategory.Many),
+            ("ru", 12, PluralCategory.Many), ("ru", 21, PluralCategory.One), ("ru", 22, PluralCategory.Few), ("ru", 0, PluralCategory.Many),
+            ("uk", 1, PluralCategory.One), ("uk", 4, PluralCategory.Few), ("uk", 14, PluralCategory.Many), ("uk", 101, PluralCategory.One),
+            ("pl", 1, PluralCategory.One), ("pl", 21, PluralCategory.Many), ("pl", 22, PluralCategory.Few), ("pl", 13, PluralCategory.Many),
+            ("cs", 1, PluralCategory.One), ("cs", 3, PluralCategory.Few), ("cs", 5, PluralCategory.Other),
+        };
+        foreach (var (language, count, expected) in cases)
+        {
+            var actual = PluralRules.Select(CultureInfo.GetCultureInfo(language), count);
+            if (actual != expected)
+            {
+                throw new InvalidOperationException($"Plural rule for {language} gives {actual} for {count}, not {expected}.");
+            }
+        }
+    }
+
+    /// <summary>The English text a translated key is checked against, or null when there is none.</summary>
+    private static string? EnglishFor(string key, Dictionary<string, string> english, HashSet<string> counted) =>
+        english.TryGetValue(key, out var text) ? text
+        : CountedBase(key, counted) is { } counter ? english[$"{counter}_Other"]
+        : null;
+
+    private static string? CountedBase(string key, HashSet<string> counted)
+    {
+        var separator = key.LastIndexOf('_');
+        return separator > 0 && Enum.TryParse<PluralCategory>(key[(separator + 1)..], out _) && counted.Contains(key[..separator])
+            ? key[..separator]
+            : null;
     }
 
     private static Dictionary<string, string> ReadResourceSet(ResourceManager resources, CultureInfo culture) =>

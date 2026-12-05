@@ -687,10 +687,7 @@
   <data name="Export_OverviewSlideFirst" xml:space="preserve">
     <value>Overview slide first</value>
   </data>
-  <data name="Export_PageCount_Few" xml:space="preserve">
-    <value>{0} pages</value>
-  </data>
-  <data name="Export_PageCount_Many" xml:space="preserve">
+  <data name="Export_PageCount_Other" xml:space="preserve">
     <value>{0} pages</value>
   </data>
   <data name="Export_PageCount_One" xml:space="preserve">
@@ -705,10 +702,7 @@
   <data name="Export_ScaledArea" xml:space="preserve">
     <value>area {0} at {1}%</value>
   </data>
-  <data name="Export_SlideCount_Few" xml:space="preserve">
-    <value>{0} slides</value>
-  </data>
-  <data name="Export_SlideCount_Many" xml:space="preserve">
+  <data name="Export_SlideCount_Other" xml:space="preserve">
     <value>{0} slides</value>
   </data>
   <data name="Export_SlideCount_One" xml:space="preserve">
@@ -732,13 +726,13 @@
   <data name="Import_HiddenSlideHint" xml:space="preserve">
     <value>{0} in this deck</value>
   </data>
-  <data name="Import_MissingFonts_Many" xml:space="preserve">
+  <data name="Import_MissingFonts_Other" xml:space="preserve">
     <value>{0} slides use a picture because their fonts are not on this PC.</value>
   </data>
   <data name="Import_MissingFonts_One" xml:space="preserve">
     <value>{0} slide uses a picture because its fonts are not on this PC.</value>
   </data>
-  <data name="Import_MissingVector_Many" xml:space="preserve">
+  <data name="Import_MissingVector_Other" xml:space="preserve">
     <value>{0} slides use a picture because PowerPoint did not provide their SVG.</value>
   </data>
   <data name="Import_MissingVector_One" xml:space="preserve">
@@ -747,19 +741,13 @@
   <data name="Import_NoHiddenSlides" xml:space="preserve">
     <value>This deck has none</value>
   </data>
-  <data name="Import_SectionCount_Few" xml:space="preserve">
-    <value>{0} sections</value>
-  </data>
-  <data name="Import_SectionCount_Many" xml:space="preserve">
+  <data name="Import_SectionCount_Other" xml:space="preserve">
     <value>{0} sections</value>
   </data>
   <data name="Import_SectionCount_One" xml:space="preserve">
     <value>{0} section</value>
   </data>
-  <data name="Import_SlideCount_Few" xml:space="preserve">
-    <value>{0} slides</value>
-  </data>
-  <data name="Import_SlideCount_Many" xml:space="preserve">
+  <data name="Import_SlideCount_Other" xml:space="preserve">
     <value>{0} slides</value>
   </data>
   <data name="Import_SlideCount_One" xml:space="preserve">

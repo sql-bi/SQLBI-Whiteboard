@@ -144,7 +144,7 @@ public partial class PowerPointImportWindow : Window
         var hidden = info.Slides.Count(slide => slide.Hidden);
         var facts = new List<string>
         {
-            LocalizedCount.Format(info.Slides.Count, "Import_SlideCount_One", "Import_SlideCount_Few", "Import_SlideCount_Many"),
+            UiStrings.FormatCount("Import_SlideCount", info.Slides.Count),
         };
         if (hidden > 0)
         {
@@ -153,8 +153,7 @@ public partial class PowerPointImportWindow : Window
 
         if (info.Sections.Count > 1)
         {
-            facts.Add(LocalizedCount.Format(info.Sections.Count,
-                "Import_SectionCount_One", "Import_SectionCount_Few", "Import_SectionCount_Many"));
+            facts.Add(UiStrings.FormatCount("Import_SectionCount", info.Sections.Count));
         }
 
         OpeningProgress.Visibility = Visibility.Collapsed;
@@ -164,8 +163,7 @@ public partial class PowerPointImportWindow : Window
         // It is disabled when the deck has no hidden slides.
         HiddenSwitch.IsEnabled = hidden > 0;
         HiddenHint.Text = hidden > 0
-            ? UiStrings.Format("Import_HiddenSlideHint", LocalizedCount.Format(hidden,
-                "Import_SlideCount_One", "Import_SlideCount_Few", "Import_SlideCount_Many"))
+            ? UiStrings.Format("Import_HiddenSlideHint", UiStrings.FormatCount("Import_SlideCount", hidden))
             : UiStrings.Get("Import_NoHiddenSlides");
         Options.IsEnabled = true;
         ImportButton.IsEnabled = info.Slides.Count > 0;
@@ -273,12 +271,12 @@ public partial class PowerPointImportWindow : Window
         var capture = pictures.Count(picture => picture.Fallback == SlideFallback.Capture);
         if (fonts > 0)
         {
-            notes.Add(UiStrings.Format(fonts == 1 ? "Import_MissingFonts_One" : "Import_MissingFonts_Many", fonts));
+            notes.Add(UiStrings.FormatCount("Import_MissingFonts", fonts));
         }
 
         if (capture > 0)
         {
-            notes.Add(UiStrings.Format(capture == 1 ? "Import_MissingVector_One" : "Import_MissingVector_Many", capture));
+            notes.Add(UiStrings.FormatCount("Import_MissingVector", capture));
         }
 
         if (!restored)

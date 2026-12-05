@@ -31,4 +31,17 @@ public static class UiStrings
 
     public static string Format(string key, params object?[] values) =>
         string.Format(CultureInfo.CurrentCulture, Get(key), values);
+
+    /// <summary>
+    /// A counted string: <paramref name="key"/>_One, _Few, _Many and so on, chosen by the
+    /// interface language's plural rule, with {0} as the count. English has _One and
+    /// _Other, and _Other is used for any form a translation does not supply.
+    /// </summary>
+    public static string FormatCount(string key, long count)
+    {
+        var culture = CultureInfo.CurrentUICulture;
+        var text = Resources.GetString($"{key}_{PluralRules.Select(culture, count)}", culture)
+            ?? Get($"{key}_Other", culture);
+        return string.Format(CultureInfo.CurrentCulture, text, count);
+    }
 }

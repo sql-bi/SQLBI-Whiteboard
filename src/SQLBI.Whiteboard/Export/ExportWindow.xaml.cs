@@ -235,8 +235,8 @@ public partial class ExportWindow : Window
         var includesOverview = BoardExporter.HasOverview(_settings, _areas);
         var count = _areas.Count + (includesOverview ? 1 : 0);
         var summary = pdf
-            ? LocalizedCount.Format(count, "Export_PageCount_One", "Export_PageCount_Few", "Export_PageCount_Many")
-            : LocalizedCount.Format(count, "Export_SlideCount_One", "Export_SlideCount_Few", "Export_SlideCount_Many");
+            ? UiStrings.FormatCount("Export_PageCount", count)
+            : UiStrings.FormatCount("Export_SlideCount", count);
         Summary.Text = includesOverview ? UiStrings.Format("Export_SummaryWithOverview", summary) : summary;
 
         var scaled = _areas.Where(area => area.IsScaledDown).ToArray();

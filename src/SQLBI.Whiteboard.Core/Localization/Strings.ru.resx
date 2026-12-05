@@ -732,11 +732,17 @@
   <data name="Import_HiddenSlideHint" xml:space="preserve">
     <value>Скрыто в презентации: {0}</value>
   </data>
+  <data name="Import_MissingFonts_Few" xml:space="preserve">
+    <value>Импортировано в виде изображений: {0}. На компьютере нет нужных шрифтов.</value>
+  </data>
   <data name="Import_MissingFonts_Many" xml:space="preserve">
     <value>Импортировано в виде изображений: {0}. На компьютере нет нужных шрифтов.</value>
   </data>
   <data name="Import_MissingFonts_One" xml:space="preserve">
     <value>Импортирован {0} слайд в виде изображения. На компьютере нет нужных шрифтов.</value>
+  </data>
+  <data name="Import_MissingVector_Few" xml:space="preserve">
+    <value>Импортировано в виде изображений: {0}. PowerPoint не предоставил файлы SVG.</value>
   </data>
   <data name="Import_MissingVector_Many" xml:space="preserve">
     <value>Импортировано в виде изображений: {0}. PowerPoint не предоставил файлы SVG.</value>

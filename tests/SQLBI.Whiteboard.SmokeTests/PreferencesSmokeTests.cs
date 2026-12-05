@@ -137,9 +137,9 @@ internal static class PreferencesSmokeTests
 
     private static void CheckRussianPageCounts()
     {
-        foreach (var (count, form) in new[] { (1, "One"), (2, "Few"), (5, "Many"), (11, "Many"), (21, "One"), (22, "Few") })
+        foreach (var (count, form) in new[] { (0, "Many"), (1, "One"), (2, "Few"), (5, "Many"), (11, "Many"), (12, "Many"), (21, "One"), (22, "Few"), (111, "Many") })
         {
-            Assert(LocalizedCount.Format(count, "Export_PageCount_One", "Export_PageCount_Few", "Export_PageCount_Many") ==
+            Assert(UiStrings.FormatCount("Export_PageCount", count) ==
                 UiStrings.Format($"Export_PageCount_{form}", count), $"Unexpected Russian page count form for {count}.");
         }
     }
