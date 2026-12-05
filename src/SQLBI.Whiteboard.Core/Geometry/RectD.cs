@@ -1,5 +1,3 @@
-using SQLBI.Whiteboard.Localization;
-
 namespace SQLBI.Whiteboard.Core.Geometry;
 
 public readonly record struct RectD(double X, double Y, double Width, double Height)
@@ -33,7 +31,7 @@ public readonly record struct RectD(double X, double Y, double Width, double Hei
         {
             throw new ArgumentOutOfRangeException(
                 nameof(widthToHeightRatio),
-                UiStrings.Get("Geometry_InvalidAspectRatio"));
+                "Aspect ratio must be a finite positive number.");
         }
 
         var area = Math.Max(1, Width) * Math.Max(1, Height);

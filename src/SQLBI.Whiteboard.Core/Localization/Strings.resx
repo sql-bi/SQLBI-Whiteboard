@@ -27,36 +27,6 @@
   <data name="About_Version" xml:space="preserve">
     <value>Version {0}</value>
   </data>
-  <data name="Board_DuplicateObjectId" xml:space="preserve">
-    <value>An object with id {0} already exists.</value>
-  </data>
-  <data name="Board_DuplicateReplacementIds" xml:space="preserve">
-    <value>Replacement object ids must be unique.</value>
-  </data>
-  <data name="Board_ObjectNotFound" xml:space="preserve">
-    <value>Object {0} was not found.</value>
-  </data>
-  <data name="Board_ReplacementObjectsNotFound" xml:space="preserve">
-    <value>One or more replacement objects were not found.</value>
-  </data>
-  <data name="Board_StrokeNeedsPoint" xml:space="preserve">
-    <value>A stroke needs at least one point.</value>
-  </data>
-  <data name="Code_BoardArchive_InvalidBoardObjectType0" xml:space="preserve">
-    <value>Invalid board object type '{0}'.</value>
-  </data>
-  <data name="Code_BoardArchive_MissingBoardAsset0" xml:space="preserve">
-    <value>Missing board asset {0}.</value>
-  </data>
-  <data name="Code_BoardArchive_TheBoardDoesNotContainScene" xml:space="preserve">
-    <value>The board does not contain scene.json.</value>
-  </data>
-  <data name="Code_BoardArchive_UnsupportedBoardFormatVersion0" xml:space="preserve">
-    <value>Unsupported board format version {0}.</value>
-  </data>
-  <data name="Code_BoardArchive_UnsupportedBoardObjectType0" xml:space="preserve">
-    <value>Unsupported board object type {0}.</value>
-  </data>
   <data name="Code_BoardExporter_Area0" xml:space="preserve">
     <value>Area {0}</value>
   </data>
@@ -411,9 +381,6 @@
   <data name="Code_MicrosoftWhiteboardExport_TemplateItems" xml:space="preserve">
     <value>Template items</value>
   </data>
-  <data name="Code_MicrosoftWhiteboardExport_ThePageDoesNotContainA" xml:space="preserve">
-    <value>The page does not contain a Microsoft Whiteboard canvas.</value>
-  </data>
   <data name="Code_MicrosoftWhiteboardExport_WorkItem" xml:space="preserve">
     <value>Work item</value>
   </data>
@@ -428,12 +395,6 @@
   </data>
   <data name="Code_PdfDocumentWriter_Board" xml:space="preserve">
     <value>Board</value>
-  </data>
-  <data name="Code_PdfDocumentWriter_Page0HasNoPixelSize" xml:space="preserve">
-    <value>Page '{0}' has no pixel size.</value>
-  </data>
-  <data name="Code_PdfDocumentWriter_UnsupportedSlideElement0" xml:space="preserve">
-    <value>Unsupported slide element {0}.</value>
   </data>
   <data name="Code_PowerPointDeck_ConnectingToPowerpoint" xml:space="preserve">
     <value>Connecting to PowerPoint</value>
@@ -588,9 +549,6 @@
   <data name="Code_PropertyBar_Underline" xml:space="preserve">
     <value>Underline</value>
   </data>
-  <data name="Code_SelectionDuplicator_0CannotBeDuplicated" xml:space="preserve">
-    <value>{0} cannot be duplicated.</value>
-  </data>
   <data name="Code_SessionChrome_Freeze" xml:space="preserve">
     <value>Freeze</value>
   </data>
@@ -720,9 +678,6 @@
   <data name="Export_WholeBoardOnOnePage" xml:space="preserve">
     <value>Whole board on one page</value>
   </data>
-  <data name="Geometry_InvalidAspectRatio" xml:space="preserve">
-    <value>Aspect ratio must be a finite positive number.</value>
-  </data>
   <data name="Import_HiddenSlideHint" xml:space="preserve">
     <value>{0} in this deck</value>
   </data>
@@ -779,9 +734,6 @@
   </data>
   <data name="InkColor_Yellow" xml:space="preserve">
     <value>Yellow</value>
-  </data>
-  <data name="LiveView_NoWindowHandle" xml:space="preserve">
-    <value>Whiteboard has no window handle.</value>
   </data>
   <data name="Mermaid_MissingRuntime" xml:space="preserve">
     <value>Mermaid diagrams need the Microsoft Edge WebView2 Runtime, which is not installed on this PC. Install it and restart Whiteboard. The FAQ at whiteboard.sqlbi.com links to the download.</value>
@@ -1265,9 +1217,6 @@
   </data>
   <data name="Settings_PreferencesWindow_Title" xml:space="preserve">
     <value>Preferences</value>
-  </data>
-  <data name="Settings_PreferencesWindow_UnknownRange" xml:space="preserve">
-    <value>Unknown range setting.</value>
   </data>
   <data name="Settings_PreferencesWindow_WacomMonitor" xml:space="preserve">
     <value>Wacom / Cintiq if present</value>

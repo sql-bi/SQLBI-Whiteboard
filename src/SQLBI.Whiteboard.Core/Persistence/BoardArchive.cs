@@ -4,7 +4,6 @@ using System.Text.Json;
 using SQLBI.Whiteboard.Core.Geometry;
 using SQLBI.Whiteboard.Core.Model;
 using SQLBI.Whiteboard.Core.Settings;
-using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Persistence;
 
@@ -95,7 +94,7 @@ public static class BoardArchive
 
         using var archive = new ZipArchive(source, ZipArchiveMode.Read, leaveOpen: true);
         var sceneEntry = archive.GetEntry(SceneEntryName)
-            ?? throw new InvalidDataException(UiStrings.Get("Code_BoardArchive_TheBoardDoesNotContainScene"));
+            ?? throw new InvalidDataException("The board does not contain scene.json.");
 
         SceneDto? scene;
         await using (var sceneStream = sceneEntry.Open())
@@ -108,7 +107,7 @@ public static class BoardArchive
 
         if (scene is null || scene.Version is < 1 or > CurrentVersion)
         {
-            throw new InvalidDataException(UiStrings.Format("Code_BoardArchive_UnsupportedBoardFormatVersion0", scene?.Version));
+            throw new InvalidDataException($"Unsupported board format version {scene?.Version}.");
         }
 
         var document = new BoardDocument();
@@ -117,7 +116,7 @@ public static class BoardArchive
         foreach (var assetDto in scene.Assets)
         {
             var assetEntry = archive.GetEntry(assetDto.EntryName)
-                ?? throw new InvalidDataException(UiStrings.Format("Code_BoardArchive_MissingBoardAsset0", assetDto.Id));
+                ?? throw new InvalidDataException($"Missing board asset {assetDto.Id}.");
 
             await using var assetStream = assetEntry.Open();
             using var memory = new MemoryStream();
@@ -302,7 +301,7 @@ public static class BoardArchive
             StartAnchor: ToAnchorDto(connector.StartAnchor),
             EndAnchor: ToAnchorDto(connector.EndAnchor),
             AutoRoute: connector.AutoRoute),
-        _ => throw new NotSupportedException(UiStrings.Format("Code_BoardArchive_UnsupportedBoardObjectType0", item.GetType().Name)),
+        _ => throw new NotSupportedException($"Unsupported board object type {item.GetType().Name}."),
     };
 
     private static ConnectorAnchorDto? ToAnchorDto(ConnectorAnchor? anchor) =>
@@ -352,7 +351,7 @@ public static class BoardArchive
         "label" => LabelFromDto(dto),
         "shape" => ShapeFromDto(dto),
         "connector" => ConnectorFromDto(dto, savedIds),
-        _ => throw new InvalidDataException(UiStrings.Format("Code_BoardArchive_InvalidBoardObjectType0", dto.Type)),
+        _ => throw new InvalidDataException($"Invalid board object type '{dto.Type}'."),
     };
 
     /// <summary>

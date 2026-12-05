@@ -49,7 +49,7 @@ internal static class SvgImageCodec
         using var reader = new FileSvgReader(settings);
         using var stream = new MemoryStream(markup, writable: false);
         var drawing = reader.Read(stream)
-            ?? throw new InvalidDataException(UiStrings.Get("Code_SvgImageCodec_TheSvgHasNothingToDraw"));
+            ?? throw new InvalidDataException("The SVG has nothing to draw.").WithUserMessage("Code_SvgImageCodec_TheSvgHasNothingToDraw");
 
         var image = new DrawingImage(drawing);
         if (image.CanFreeze)

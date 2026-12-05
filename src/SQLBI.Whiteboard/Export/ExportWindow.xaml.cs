@@ -364,7 +364,7 @@ public partial class ExportWindow : Window
         }
         catch (Exception exception)
         {
-            MessageBox.Show(this, exception.Message, UiStrings.Get("Code_ExportWindow_CouldNotExport"), MessageBoxButton.OK, MessageBoxImage.Error);
+            MessageBox.Show(this, exception.UserMessage(), UiStrings.Get("Code_ExportWindow_CouldNotExport"), MessageBoxButton.OK, MessageBoxImage.Error);
             SetBusy(false);
             Rebuild();
         }

@@ -1,5 +1,4 @@
 using SQLBI.Whiteboard.Core.Geometry;
-using SQLBI.Whiteboard.Localization;
 
 namespace SQLBI.Whiteboard.Core.Model;
 
@@ -40,7 +39,7 @@ public sealed class BoardDocument
     {
         if (_objects.Any(existing => existing.Id == item.Id))
         {
-            throw new InvalidOperationException(UiStrings.Format("Board_DuplicateObjectId", item.Id));
+            throw new InvalidOperationException($"An object with id {item.Id} already exists.");
         }
 
         _objects.Add(item);
@@ -64,7 +63,7 @@ public sealed class BoardDocument
         var index = _objects.FindIndex(item => item.Id == replacement.Id);
         if (index < 0)
         {
-            throw new KeyNotFoundException(UiStrings.Format("Board_ObjectNotFound", replacement.Id));
+            throw new KeyNotFoundException($"Object {replacement.Id} was not found.");
         }
 
         _objects[index] = replacement;
@@ -82,13 +81,13 @@ public sealed class BoardDocument
 
         if (replacementList.Select(item => item.Id).Distinct().Count() != replacementList.Length)
         {
-            throw new ArgumentException(UiStrings.Get("Board_DuplicateReplacementIds"), nameof(replacements));
+            throw new ArgumentException("Replacement object ids must be unique.", nameof(replacements));
         }
 
         var replacementById = replacementList.ToDictionary(item => item.Id);
         if (replacementById.Keys.Any(id => _objects.All(item => item.Id != id)))
         {
-            throw new KeyNotFoundException(UiStrings.Get("Board_ReplacementObjectsNotFound"));
+            throw new KeyNotFoundException("One or more replacement objects were not found.");
         }
 
         for (var index = 0; index < _objects.Count; index++)

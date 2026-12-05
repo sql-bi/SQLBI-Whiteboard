@@ -961,7 +961,7 @@ public partial class PreferencesWindow : Window
             SettingsCatalog.Ids.LaserHoldSeconds => _settings.Laser.HoldSeconds,
             SettingsCatalog.Ids.ImportHorizontalSpacing => _settings.Import.HorizontalSpacing,
             SettingsCatalog.Ids.ImportVerticalSpacing => _settings.Import.VerticalSpacing,
-            _ => throw new ArgumentException(UiStrings.Get("Settings_PreferencesWindow_UnknownRange"), nameof(setting)),
+            _ => throw new ArgumentException("Unknown range setting.", nameof(setting)),
         };
         var slider = new Slider
         {

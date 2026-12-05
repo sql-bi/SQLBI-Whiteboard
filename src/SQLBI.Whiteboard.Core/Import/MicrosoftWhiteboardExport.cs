@@ -218,7 +218,8 @@ public sealed partial class MicrosoftWhiteboardExport
     {
         using var archive = ZipFile.OpenRead(path);
         var (page, comments) = FindPage(archive) ??
-            throw new InvalidDataException(UiStrings.Format("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(path)));
+            throw new InvalidDataException($"{Path.GetFileName(path)} is not a Microsoft Whiteboard export.")
+                .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(path));
         using var pageReader = new StreamReader(page.Open(), Encoding.UTF8);
         var html = pageReader.ReadToEnd();
         using var commentsReader = new StreamReader(comments.Open(), Encoding.UTF8);
@@ -231,7 +232,7 @@ public sealed partial class MicrosoftWhiteboardExport
         var start = html.IndexOf(CanvasMarker, StringComparison.Ordinal);
         if (start < 0)
         {
-            throw new InvalidDataException(UiStrings.Get("Code_MicrosoftWhiteboardExport_ThePageDoesNotContainA"));
+            throw new InvalidDataException("The page does not contain a Microsoft Whiteboard canvas.");
         }
 
         var threads = ReadCommentThreads(commentsJson);

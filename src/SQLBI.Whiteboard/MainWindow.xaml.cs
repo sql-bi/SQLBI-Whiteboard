@@ -121,7 +121,8 @@ public partial class MainWindow : Window
             {
                 _liveViewJumpActive = false;
                 _returnLiveViewId = null;
-                throw new InvalidOperationException(UiStrings.Get("Code_MainWindow_TheSourceWindowCouldNotBe_2"));
+                throw new InvalidOperationException("The source window could not be activated. It may have closed; reconnect LiveView to choose it again.")
+                    .WithUserMessage("Code_MainWindow_TheSourceWindowCouldNotBe_2");
             }
         }
         catch (Exception exception)
@@ -8004,7 +8005,8 @@ public partial class MainWindow : Window
                 StringComparison.OrdinalIgnoreCase):
                 ShowError(
                     UiStrings.Get("Code_MainWindow_CouldNotImport"),
-                    new InvalidDataException(UiStrings.Format("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(dialog.FileName))));
+                    new InvalidDataException($"{Path.GetFileName(dialog.FileName)} is not a Microsoft Whiteboard export.")
+                        .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(dialog.FileName)));
                 return;
         }
 
@@ -8919,7 +8921,8 @@ public partial class MainWindow : Window
             {
                 ShowError(
                     UiStrings.Get("Code_MainWindow_CouldNotOpen"),
-                    new InvalidDataException(UiStrings.Format("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(filePath))));
+                    new InvalidDataException($"{Path.GetFileName(filePath)} is not a Microsoft Whiteboard export.")
+                        .WithUserMessage("Code_MicrosoftWhiteboardExport_0IsNotAMicrosoftWhiteboard", Path.GetFileName(filePath)));
                 return;
             }
 
@@ -9279,8 +9282,8 @@ public partial class MainWindow : Window
                         {
                             ShowError(
                                 UiStrings.Get("Code_MainWindow_CouldNotDropFile"),
-                                new InvalidOperationException(
-                                    UiStrings.Format("Code_MainWindow_0IsTooLargeToImport", Path.GetFileName(path))));
+                                new InvalidOperationException($"{Path.GetFileName(path)} is too large to import as text.")
+                                    .WithUserMessage("Code_MainWindow_0IsTooLargeToImport", Path.GetFileName(path)));
                             continue;
                         }
 
@@ -10478,7 +10481,7 @@ public partial class MainWindow : Window
     {
         MessageBox.Show(
             this,
-            exception.Message,
+            exception.UserMessage(),
             context,
             MessageBoxButton.OK,
             MessageBoxImage.Error);

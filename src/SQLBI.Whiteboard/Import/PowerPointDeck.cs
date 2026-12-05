@@ -173,9 +173,11 @@ internal sealed class PowerPointDeck : IAsyncDisposable
         _startedPowerPoint = Process.GetProcessesByName("POWERPNT").Length == 0;
         progress?.Report(new OpenProgress(_startedPowerPoint ? UiStrings.Get("Code_PowerPointDeck_StartingPowerpoint") : UiStrings.Get("Code_PowerPointDeck_ConnectingToPowerpoint"), 0, 0));
         var type = Type.GetTypeFromProgID("PowerPoint.Application")
-            ?? throw new InvalidOperationException(NotInstalledMessage);
+            ?? throw new InvalidOperationException("Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.")
+                .WithUserMessage("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
         _application = Activator.CreateInstance(type)
-            ?? throw new InvalidOperationException(NotInstalledMessage);
+            ?? throw new InvalidOperationException("Importing a PowerPoint deck needs PowerPoint from Microsoft 365 on this PC.")
+                .WithUserMessage("Code_PowerPointDeck_ImportingAPowerpointDeckNeedsPowerpoint");
 
         // PowerPoint has no visible window here, so its alerts are turned off and it
         // reports errors instead. The setting is restored on close, because this may be

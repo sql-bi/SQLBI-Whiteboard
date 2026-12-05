@@ -93,7 +93,7 @@ public static class PdfDocumentWriter
             var page = pages[index];
             if (page.PixelWidth <= 0 || page.PixelHeight <= 0)
             {
-                throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_Page0HasNoPixelSize", page.Title), nameof(pages));
+                throw new ArgumentException($"Page '{page.Title}' has no pixel size.", nameof(pages));
             }
 
             var pdfPage = options.FitPageToPicture
@@ -213,7 +213,7 @@ public static class PdfDocumentWriter
                     DrawInk(graphics, ink, mapping);
                     break;
                 default:
-                    throw new ArgumentException(UiStrings.Format("Code_PdfDocumentWriter_UnsupportedSlideElement0", element.GetType().Name), nameof(page));
+                    throw new ArgumentException($"Unsupported slide element {element.GetType().Name}.", nameof(page));
             }
         }
     }

@@ -122,7 +122,7 @@ public partial class PowerPointImportWindow : Window
             Cursor = null;
             OpeningProgress.Visibility = Visibility.Collapsed;
             DeckFacts.Text = UiStrings.Get("Code_PowerPointImportWindow_PowerpointCouldNotOpenIt");
-            Summary.Text = exception.Message;
+            Summary.Text = exception.UserMessage();
             CancelButton.Content = UiStrings.Get("Code_PowerPointImportWindow_Close");
             return;
         }
@@ -253,7 +253,7 @@ public partial class PowerPointImportWindow : Window
         catch (Exception exception)
         {
             clipboard?.Restore();
-            Summary.Text = exception.Message;
+            Summary.Text = exception.UserMessage();
             SetBusy(false, 0);
             return;
         }
