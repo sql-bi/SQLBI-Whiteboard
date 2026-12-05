@@ -343,7 +343,9 @@ rather than about every rebuild of its own.
 
 `.github/workflows/publish-winget.yml` submits a released version to
 microsoft/winget-pkgs when a release is published, and can be re-run by hand for a release
-whose first attempt failed. Pre-releases are skipped, because the Dev channel is a separate product
+whose first attempt failed. The release is published before its installers are attached, so
+the workflow reads it again until both MSIs are uploaded, for up to five minutes; 1.7.9
+failed before it did. Pre-releases are skipped, because the Dev channel is a separate product
 so it can sit beside a released copy (decision 7), and a package manager that installed it
 on `winget install SQLBI.Whiteboard` would defeat that.
 

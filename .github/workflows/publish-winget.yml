@@ -83,37 +83,53 @@ jobs:
           Set-StrictMode -Version Latest
 
           $tag = if ($env:INPUT_TAG) { $env:INPUT_TAG } elseif ($env:EVENT_TAG) { $env:EVENT_TAG } else { '' }
-          if ($tag) {
-              $release = gh release view $tag --json tagName,isPrerelease,assets | ConvertFrom-Json
-          }
-          else {
+          if (-not $tag) {
               # --exclude-pre-releases is what makes "latest" mean the released channel.
               $tag = (gh release list --limit 1 --exclude-pre-releases --json tagName |
                   ConvertFrom-Json).tagName
               if (-not $tag) { throw 'No released version has been published yet.' }
-              $release = gh release view $tag --json tagName,isPrerelease,assets | ConvertFrom-Json
           }
 
-          if ($release.isPrerelease) {
-              throw "$tag is a pre-release. Only the released channel is submitted to winget."
+          # The pipeline publishes the release first and attaches the installers after it,
+          # a few seconds apart, and the release event fires as soon as it is published. For
+          # 1.7.9 this step read the release two seconds before the per-machine MSI arrived
+          # and failed. So the release is read again until both installers are attached and
+          # fully uploaded, for up to five minutes.
+          #
+          # The two installers winget offers, machine scope first so the order matches the
+          # manifest. Anything framework-dependent is a pipeline artifact, not a download.
+          $deadline = (Get-Date).AddMinutes(5)
+          while ($true) {
+              $release = gh release view $tag --json tagName,isPrerelease,assets | ConvertFrom-Json
+              if ($LASTEXITCODE -ne 0) { throw "Could not read the release $tag." }
+
+              if ($release.isPrerelease) {
+                  throw "$tag is a pre-release. Only the released channel is submitted to winget."
+              }
+
+              $uploaded = @($release.assets | Where-Object { $_.state -eq 'uploaded' })
+              $perMachine = $uploaded |
+                  Where-Object { $_.name -like '*.msi' -and $_.name -notlike '*userinstaller*' -and $_.name -notlike '*frameworkdependent*' -and $_.name -notlike '*-dev*' } |
+                  Select-Object -First 1
+              $perUser = $uploaded |
+                  Where-Object { $_.name -like '*userinstaller.msi' -and $_.name -notlike '*frameworkdependent*' -and $_.name -notlike '*-dev*' } |
+                  Select-Object -First 1
+
+              if ($perMachine -and $perUser) { break }
+
+              if ((Get-Date) -ge $deadline) {
+                  if (-not $perMachine) { throw "$tag has no per-machine installer after five minutes." }
+                  throw "$tag has no per-user installer after five minutes."
+              }
+
+              Write-Host "Waiting for the installers of $tag to be attached."
+              Start-Sleep -Seconds 15
           }
 
           $version = $release.tagName -replace '^v', ''
           if ($version -notmatch '^\d+\.\d+\.\d+$') {
               throw "Expected a major.minor.patch tag, but '$($release.tagName)' gives '$version'."
           }
-
-          # The two installers winget offers, machine scope first so the order matches the
-          # manifest. Anything framework-dependent is a pipeline artifact, not a download.
-          $perMachine = $release.assets |
-              Where-Object { $_.name -like '*.msi' -and $_.name -notlike '*userinstaller*' -and $_.name -notlike '*frameworkdependent*' -and $_.name -notlike '*-dev*' } |
-              Select-Object -First 1
-          $perUser = $release.assets |
-              Where-Object { $_.name -like '*userinstaller.msi' -and $_.name -notlike '*frameworkdependent*' -and $_.name -notlike '*-dev*' } |
-              Select-Object -First 1
-
-          if (-not $perMachine) { throw "$tag has no per-machine installer." }
-          if (-not $perUser) { throw "$tag has no per-user installer." }
 
           # wingetcreate reads metadata appended to a URL as <url>|<architecture>|<scope>.
           # Both are given rather than letting it infer: with one trailing field it has to
