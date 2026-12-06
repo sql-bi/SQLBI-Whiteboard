@@ -1048,10 +1048,10 @@ network requests, so a diagram's source does not leave the PC.
 What a person sees in the application is translated: menus, tabs, toolbars, tooltips,
 dialogs, Preferences, status and error messages, accessible names, and the PDF footer.
 Everything behind it stays in English: code, comments, logs, and exception messages, so a
-report from any interface language can be read and searched. The site, the guide,
-`CHANGELOG.md`, and the README stay in English, because they change with every release and
-translating them would multiply the writing each release needs. The MSI setup dialogs stay
-in English, because the MSI language takes part in upgrade detection.
+report from any interface language can be read and searched. The guide and the other
+pages of the site, `CHANGELOG.md`, and the README stay in English, because they change with
+every release and translating them would multiply the writing each release needs. The MSI
+setup dialogs stay in English, because the MSI language takes part in upgrade detection.
 
 - **A language is a resource file.** `Localization/Strings.<culture>.resx` in
   SQLBI.Whiteboard.Core is the whole of a language. The build records the cultures it finds
@@ -1096,6 +1096,16 @@ in English, because the MSI language takes part in upgrade detection.
   languages are out of scope, because they need layout work beyond translation.
 - **Russian is released only together with Ukrainian.** A Russian resource file can exist
   on a branch, but a release that offers Russian also offers Ukrainian.
+- **The landing page is translated, and the rest of the site is not.** The landing page is
+  what someone deciding whether to download reads, and it changes rarely. The site stays on
+  GitHub Pages: `scripts/build-site-languages.ps1` writes `/<language>/index.html` at deploy
+  time from `site/index.html`, where each translated element carries `data-i18n`, and from
+  `site/i18n/<language>.json`. A translation records the hash of the English it was made
+  from and is used only while that matches and its tags are the English tags, so an edit to
+  the English shows in English until it is translated again, as in the application. The
+  English page stays at the root and never redirects: each version lists the others with
+  `hreflang`, the footer names every language in its own words, and the English page offers
+  a visitor whose browser asks for another language its page, once.
 
 ---
 

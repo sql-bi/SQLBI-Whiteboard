@@ -1,0 +1,291 @@
+{
+  "language": "cs",
+  "name": "Čeština",
+  "offer": "Tato stránka je k dispozici v češtině.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Přejít na obsah"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Průvodce"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Klávesové zkratky"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Stáhnout"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Zdarma a open source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Tabule pro <span class=\"accent\">výuku</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Nativní plátno pro Windows 11 pro pero, dotyk a živé zachytávání aplikací. Vytvořeno pro výuku DAX, SQL, datového modelování a čehokoli dalšího, co lidem vysvětlujete."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Stáhnout pro Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Přečíst průvodce <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, automatické aktualizace"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, jeden příkaz"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Instalace pro uživatele, bez oprávnění správce"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Přenosný ZIP, bez instalace"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Všechny verze"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Exportovali jste tabuli z Microsoft Whiteboard?</strong> Otevřete zde soubor ZIP i s jejím rukopisem, poznámkami, tvary a textem. <a href=\"export-microsoft-whiteboard.html\">Jak otevřít exportovanou tabuli</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Zachycená matice Power BI, míra DAX a červený rukopis na jedné tabuli."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Padesát sekund na jedné tabuli."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Funkce"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Vše zůstává na jednom plátně"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Rukopis, kód a živá aplikace na jednom místě, takže výklad nikdy nepřeruší přepínání oken, ať nahráváte lekci, nebo stojíte u projektoru."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Především pero"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Tahy citlivé na přítlak s potlačením dotyku dlaně, vyladěné pro pera Wacom a Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Neomezené plátno"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Posouvejte dotykem, přibližujte roztažením prstů a uprostřed výkladu vám nikdy nedojde místo."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Živé zachytávání aplikací"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Vložte na tabuli libovolné okno nebo displej a dál přes něj kreslete."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Tvary, spojnice a text"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Nakreslete na tabuli diagram: tvary obsahují vlastní text a šipky se k tvaru připojí a sledují ho."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Výběr oblasti"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Přetáhněte obdélník nebo laso přes rukopis a objekty, nebo stiskněte Ctrl+A, a pracujte s nimi jako s celkem."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Kontejnery kódu"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Textové bloky se zvýrazněním syntaxe pro patnáct jazyků, vykreslený Markdown a diagramy Mermaid a F6 pro formátování DAX, SQL a KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Přenosné soubory tabulí"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Tabule se ukládají jako soubory <code>.wboard</code>. Průzkumník a <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> zobrazí vložený náhled."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Nativní a vaše"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Aplikace pro Windows, která nepotřebuje účet ani tenanta a nemá datum ukončení podpory."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Dokumentace"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Čtěte dál"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Stránky tohoto webu popisují aplikaci. Seznam klávesových zkratek se vyplatí mít během lekce otevřený."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Tyto stránky jsou v angličtině."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Z Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Otevřete tabuli exportovanou z Microsoft Whiteboard jako ZIP, i s jejím rukopisem, poznámkami, tvary a textem."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Průvodce"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Rukopis, kontejnery, LiveView, DAX, SQL a KQL a soubory tabulí. Jak živá lekce skutečně probíhá."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Klávesové zkratky"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Všechny příkazy klávesnice, pera, myši a dotyku na jedné stránce s filtrem. <kbd>F6</kbd> formátuje, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> je laserové ukazovátko, <kbd>F11</kbd> je celá obrazovka."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Časté dotazy"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Verze Windows, pera, účty, verze Dev oproti vydané a jak nahlásit problém."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Porovnání"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Co tato aplikace je, co není a jak se má k Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Formát importu"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Sestavte tabuli z Markdownu: generujte recepty <code>.wimport</code> ve vlastních nástrojích."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Přispívání"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Jak se změna dostane do produktu: pull requesty, kdo smí slučovat a co sloučení publikuje."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Rozšíření VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Náhled souborů <code>.wboard</code> bez opuštění editoru."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Zdrojový kód"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Hlášení problémů, verze a celá historie."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Vytvořeno pro Windows 11. Vyžaduje 64bitový Windows 10 verze 2004 nebo novější."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Časté dotazy"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Porovnání"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Z Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Co je nového"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Formát importu"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Přispívání"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Ochrana soukromí"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Nativní tabule pro Windows 11 pro výuku DAX, SQL a datového modelování, s perem, dotykem a živým zachytáváním aplikací. Otevírá tabule exportované z Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Nativní tabule pro Windows 11 pro výuku DAX, SQL a datového modelování, s perem, dotykem a živým zachytáváním aplikací. Otevírá tabule exportované z Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard ve skutečném okně: zachycená matice Power BI se značkami zvýrazňovače, míra DAX a červené poznámky perem."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Upoutávka na produkt"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard za padesát sekund"
+    }
+  }
+}

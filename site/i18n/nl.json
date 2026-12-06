@@ -1,0 +1,291 @@
+{
+  "language": "nl",
+  "name": "Nederlands",
+  "offer": "Deze pagina is beschikbaar in het Nederlands.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Naar inhoud gaan"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Handleiding"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Sneltoetsen"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Downloaden"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Gratis en open source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Het whiteboard voor <span class=\"accent\">lesgeven</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Een systeemeigen Windows 11-canvas voor pen, aanraking en live vastleggen van toepassingen. Gemaakt voor lessen in DAX, SQL, datamodellering en alles wat je verder aan anderen uitlegt."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Downloaden voor Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Lees de handleiding <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, wordt automatisch bijgewerkt"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, één opdracht"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Installatie per gebruiker, zonder beheerdersrechten"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Draagbare ZIP, zonder installatie"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Alle releases"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Een bord uit Microsoft Whiteboard geëxporteerd?</strong> Open de ZIP hier, met inkt, notities, vormen en tekst. <a href=\"export-microsoft-whiteboard.html\">Een geëxporteerd bord openen</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Een vastgelegde Power BI-matrix, een DAX-measure en rode inkt op één bord."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Vijftig seconden op één bord."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Functies"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Alles blijft op één canvas"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Inkt, code en een live toepassing op dezelfde plek, zodat de uitleg nooit stilvalt om van venster te wisselen, of je nu een les opneemt of bij een projector staat."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Inkt voor de pen"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Drukgevoelige streken met handpalmherkenning, afgestemd op Wacom- en Surface-pennen."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Onbegrensd canvas"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Verschuif met aanraking, knijp om te zoomen en kom midden in een uitleg nooit ruimte tekort."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Live vastleggen van toepassingen"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Sluit elk venster of beeldscherm in op het bord en blijf eroverheen tekenen."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Vormen, verbindingslijnen en tekst"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Teken een diagram op het bord: vormen bevatten hun eigen tekst, en pijlen koppelen aan een vorm en volgen die."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Selecteren per gebied"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Trek een rechthoek of een lasso over inkt en objecten, of druk op Ctrl+A, en bewerk ze als geheel."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Codecontainers"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Tekstblokken met markering voor vijftien talen, weergave van Markdown en Mermaid-diagrammen, en F6 om DAX, SQL en KQL op te maken."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Draagbare bordbestanden"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Borden worden opgeslagen als <code>.wboard</code>-bestanden. Verkenner en <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> tonen de ingesloten voorbeeldweergave."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Systeemeigen en van jou"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Een Windows-toepassing zonder account of tenant en zonder einddatum."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Documentatie"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Lees verder"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "De pagina's op deze site behandelen de toepassing. De lijst met sneltoetsen houd je het best open tijdens een sessie."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Deze pagina's zijn in het Engels."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Vanuit Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Open een bord dat als ZIP uit Microsoft Whiteboard is geëxporteerd, met inkt, notities, vormen en tekst."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Handleiding"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Inkt, containers, LiveView, DAX, SQL en KQL, en bordbestanden. Zo verloopt een live sessie in de praktijk."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Sneltoetsen"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Elke toets-, pen-, muis- en aanraakopdracht op één filterbare pagina. <kbd>F6</kbd> maakt op, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> is de laser, <kbd>F11</kbd> is volledig scherm."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows-versies, pennen, accounts, Dev tegenover uitgebrachte versies, en hoe je een probleem meldt."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Vergelijken"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Wat het is, wat het niet is en hoe het zich verhoudt tot Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Importformaat"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Bouw een bord op uit Markdown: genereer <code>.wimport</code>-recepten met je eigen tools."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Bijdragen"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Hoe een wijziging in het product komt: pull requests, wie mag mergen en wat een merge publiceert."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code-extensie"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Bekijk <code>.wboard</code>-bestanden zonder de editor te verlaten."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Broncode"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issues, releases en de volledige geschiedenis."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Gemaakt voor Windows 11. Vereist Windows 10 versie 2004 of hoger, 64-bits."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Vergelijken"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Vanuit Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Wat is er nieuw"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Importformaat"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Bijdragen"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Privacy"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Een systeemeigen Windows 11-whiteboard voor lessen in DAX, SQL en datamodellering, met pen, aanraking en live vastleggen van toepassingen. Het opent borden die uit Microsoft Whiteboard zijn geëxporteerd."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Een systeemeigen Windows 11-whiteboard voor lessen in DAX, SQL en datamodellering, met pen, aanraking en live vastleggen van toepassingen. Het opent borden die uit Microsoft Whiteboard zijn geëxporteerd."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard in zijn echte venster: een vastgelegde Power BI-matrix met markeerstiftstrepen, een DAX-measure en aantekeningen in rode pen."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Productteaser"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, vijftig seconden"
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "language": "it",
+  "name": "Italiano",
+  "offer": "Questa pagina è disponibile in italiano.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Vai al contenuto"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Guida"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Scelte rapide"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Scarica"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Gratuito e open source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "La lavagna per <span class=\"accent\">insegnare</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Un'area di disegno nativa per Windows 11, per penna, tocco e acquisizione delle applicazioni in tempo reale. Pensata per insegnare DAX, SQL, la modellazione dei dati e qualsiasi altra cosa tu debba spiegare."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Scarica per Windows"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Leggi la guida <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, aggiornamenti automatici"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, un solo comando"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Installazione per utente, senza diritti di amministratore"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "ZIP portabile, senza installazione"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Tutte le versioni"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Hai esportato una lavagna da Microsoft Whiteboard?</strong> Apri qui il file ZIP, con tratti, note, forme e testo. <a href=\"export-microsoft-whiteboard.html\">Come aprire una lavagna esportata</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Una matrice di Power BI acquisita, una misura DAX e annotazioni in rosso sulla stessa lavagna."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Cinquanta secondi su una sola lavagna."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Funzionalità"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Tutto sulla stessa area di disegno"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Tratti, codice e un'applicazione in tempo reale nello stesso posto: la spiegazione non si interrompe per cambiare finestra, che tu stia registrando una lezione o parlando davanti a un proiettore."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "La penna al primo posto"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Tratti sensibili alla pressione con riconoscimento del palmo, ottimizzati per le penne Wacom e Surface."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Area di disegno illimitata"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Sposta la visuale con un dito, fai zoom con due dita e non resti mai senza spazio a metà spiegazione."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Acquisizione delle applicazioni in tempo reale"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Inserisci sulla lavagna qualsiasi finestra o schermo e continua a disegnarci sopra."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Forme, connettori e testo"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Disegna un diagramma sulla lavagna: le forme contengono il proprio testo e le frecce si agganciano a una forma e la seguono."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Selezione per area"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Traccia un rettangolo o un lazo su tratti e oggetti, oppure premi Ctrl+A, e lavora su tutto insieme."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Contenitori di codice"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Blocchi di testo con evidenziazione della sintassi per quindici linguaggi, rendering di Markdown e dei diagrammi Mermaid, e F6 per formattare DAX, SQL e KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "File di lavagna portabili"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Le lavagne si salvano come file <code>.wboard</code>. Esplora file e <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> ne mostrano l'anteprima incorporata."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Nativa e tua"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Un'applicazione Windows che non richiede account né tenant e non ha una data di dismissione."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Documentazione"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Per saperne di più"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Le pagine di questo sito descrivono l'applicazione. L'elenco delle scelte rapide è quello da tenere aperto durante una sessione."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Queste pagine sono in inglese."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Da Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Apri una lavagna esportata da Microsoft Whiteboard come ZIP, con tratti, note, forme e testo."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Guida"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Tratti, contenitori, LiveView, DAX, SQL e KQL, file delle lavagne. Come si svolge davvero una sessione dal vivo."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Scelte rapide"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Tutti i comandi da tastiera, penna, mouse e tocco in un'unica pagina filtrabile. <kbd>F6</kbd> formatta, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> attiva il laser, <kbd>F11</kbd> passa a schermo intero."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "Domande frequenti"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Versioni di Windows, penne, account, differenze tra Dev e versioni pubblicate, e come segnalare un problema."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Confronto"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Che cos'è, che cosa non è e come si colloca accanto a Microsoft Whiteboard."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Formato di importazione"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Crea una lavagna da Markdown: genera file <code>.wimport</code> con i tuoi strumenti."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Come contribuire"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Come una modifica arriva nel prodotto: pull request, chi può eseguire il merge e cosa pubblica un merge."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "Estensione per VS Code"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Anteprima dei file <code>.wboard</code> senza uscire dall'editor."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Codice sorgente"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Segnalazioni, versioni e la cronologia completa."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Progettato per Windows 11. Richiede Windows 10 versione 2004 o successiva, a 64 bit."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "Domande frequenti"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Confronto"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Da Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Novità"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Formato di importazione"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Come contribuire"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Privacy"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Una lavagna nativa per Windows 11 per insegnare DAX, SQL e modellazione dei dati, con penna, tocco e acquisizione delle applicazioni in tempo reale. Apre le lavagne esportate da Microsoft Whiteboard."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Una lavagna nativa per Windows 11 per insegnare DAX, SQL e modellazione dei dati, con penna, tocco e acquisizione delle applicazioni in tempo reale. Apre le lavagne esportate da Microsoft Whiteboard."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard nella sua finestra reale: una matrice di Power BI acquisita con segni dell'evidenziatore, una misura DAX e annotazioni a penna in rosso."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Video di presentazione"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard in cinquanta secondi"
+    }
+  }
+}

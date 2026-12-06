@@ -1,0 +1,291 @@
+{
+  "language": "de",
+  "name": "Deutsch",
+  "offer": "Diese Seite ist auf Deutsch verfügbar.",
+  "strings": {
+    "nav.skip": {
+      "source": "ac576a66d456",
+      "text": "Zum Inhalt springen"
+    },
+    "nav.guide": {
+      "source": "8dd65d0952ed",
+      "text": "Leitfaden"
+    },
+    "nav.shortcuts": {
+      "source": "46e978d0c193",
+      "text": "Kurzbefehle"
+    },
+    "nav.download": {
+      "source": "d6eafe823591",
+      "text": "Download"
+    },
+    "hero.pill": {
+      "source": "a4083b961215",
+      "text": "<span class=\"dot\"></span> Kostenlos und Open Source &middot; Windows"
+    },
+    "hero.title": {
+      "source": "6c179b88c58f",
+      "text": "Das Whiteboard für den <span class=\"accent\">Unterricht</span>"
+    },
+    "hero.tagline": {
+      "source": "c63bdf16a03b",
+      "text": "Eine native Windows 11-Zeichenfläche für Stift, Touch und Live-Aufnahme von Anwendungen. Gemacht für den Unterricht in DAX, SQL, Datenmodellierung und allem anderen, was Sie anderen erklären."
+    },
+    "hero.download": {
+      "source": "62eaf8ed6a90",
+      "text": "Für Windows herunterladen"
+    },
+    "hero.readGuide": {
+      "source": "cc0f14f09959",
+      "text": "Leitfaden lesen <span class=\"arrow\">&rarr;</span>"
+    },
+    "hero.store": {
+      "source": "64a7db426180",
+      "text": "Microsoft Store, automatische Updates"
+    },
+    "hero.winget": {
+      "source": "68ed2fa4a54a",
+      "text": "winget, ein Befehl"
+    },
+    "hero.userInstaller": {
+      "source": "0fcbde140279",
+      "text": "Installation pro Benutzer, ohne Administratorrechte"
+    },
+    "hero.portable": {
+      "source": "5df86f70a270",
+      "text": "Portable ZIP-Datei, ohne Installation"
+    },
+    "hero.allReleases": {
+      "source": "3b8c94fdc381",
+      "text": "Alle Versionen"
+    },
+    "hero.msWhiteboard": {
+      "source": "7506a7d3bb83",
+      "text": "<strong>Ein Board aus Microsoft Whiteboard exportiert?</strong> Öffnen Sie die ZIP-Datei hier, mit Freihandzeichnungen, Notizen, Formen und Text. <a href=\"export-microsoft-whiteboard.html\">So öffnen Sie ein exportiertes Board</a>"
+    },
+    "hero.caption": {
+      "source": "546251dce1bf",
+      "text": "Eine aufgenommene Power BI-Matrix, ein DAX-Measure und rote Stiftstriche auf einem Board."
+    },
+    "teaser.caption": {
+      "source": "7321be9706b9",
+      "text": "Fünfzig Sekunden auf einem Board."
+    },
+    "features.eyebrow": {
+      "source": "5697d03daef4",
+      "text": "Funktionen"
+    },
+    "features.title": {
+      "source": "35185742dfde",
+      "text": "Alles bleibt auf einer Zeichenfläche"
+    },
+    "features.lede": {
+      "source": "8cd9119c8880",
+      "text": "Freihand, Code und eine laufende Anwendung am selben Ort, damit die Erklärung nie für einen Fensterwechsel unterbrochen wird, ob Sie eine Lektion aufzeichnen oder vor einem Projektor stehen."
+    },
+    "features.pen.title": {
+      "source": "a7cfed887c70",
+      "text": "Für den Stift gemacht"
+    },
+    "features.pen.text": {
+      "source": "4ee8272e58d2",
+      "text": "Druckempfindliche Striche mit Handballenerkennung, abgestimmt auf Wacom- und Surface-Stifte."
+    },
+    "features.canvas.title": {
+      "source": "21305bcb10f4",
+      "text": "Unbegrenzte Zeichenfläche"
+    },
+    "features.canvas.text": {
+      "source": "27b6586bae62",
+      "text": "Mit Touch schwenken, mit zwei Fingern zoomen und mitten in der Erklärung nie an den Rand stoßen."
+    },
+    "features.capture.title": {
+      "source": "719f3f4c3cea",
+      "text": "Live-Aufnahme von Anwendungen"
+    },
+    "features.capture.text": {
+      "source": "a52d9664fa15",
+      "text": "Betten Sie ein beliebiges Fenster oder einen Bildschirm in das Board ein, und zeichnen Sie weiter darüber."
+    },
+    "features.diagram.title": {
+      "source": "bb94f900968a",
+      "text": "Formen, Verbinder und Text"
+    },
+    "features.diagram.text": {
+      "source": "b0b64a56712f",
+      "text": "Zeichnen Sie ein Diagramm auf das Board: Formen enthalten ihren eigenen Text, und Pfeile docken an eine Form an und folgen ihr."
+    },
+    "features.select.title": {
+      "source": "83bd2568c7de",
+      "text": "Bereich auswählen"
+    },
+    "features.select.text": {
+      "source": "ec3078d973d5",
+      "text": "Ziehen Sie ein Rechteck oder ein Lasso über Striche und Objekte, oder drücken Sie Strg+A, und bearbeiten Sie alles gemeinsam."
+    },
+    "features.code.title": {
+      "source": "f9d8890c1409",
+      "text": "Code-Container"
+    },
+    "features.code.text": {
+      "source": "ea1449cfbd52",
+      "text": "Textblöcke mit Hervorhebung für fünfzehn Sprachen, gerendertes Markdown und Mermaid-Diagramme sowie F6 zum Formatieren von DAX, SQL und KQL."
+    },
+    "features.files.title": {
+      "source": "c6afae90f6d1",
+      "text": "Portable Board-Dateien"
+    },
+    "features.files.text": {
+      "source": "5961fe87cbc8",
+      "text": "Boards werden als <code>.wboard</code>-Dateien gespeichert. Der Explorer und <a class=\"nowrap\" href=\"https://marketplace.visualstudio.com/items?itemName=sqlbi.sqlbi-whiteboard\"><svg class=\"ico-inline\" viewBox=\"0 0 24 24\" fill=\"#0098FF\" aria-hidden=\"true\"><path d=\"M23.15 2.587 18.21.21a1.494 1.494 0 0 0-1.705.29l-9.46 8.63-4.12-3.128a.999.999 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12 .326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a.999.999 0 0 0 1.276.057l4.12-3.128 9.46 8.63a1.492 1.492 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352zm-5.146 14.861L10.826 12l7.178-5.448z\"/></svg>VS Code</a> zeigen die eingebettete Vorschau."
+    },
+    "features.native.title": {
+      "source": "d4206d952563",
+      "text": "Nativ und in Ihrer Hand"
+    },
+    "features.native.text": {
+      "source": "9a52dffbff87",
+      "text": "Eine Windows-Anwendung ohne Konto, ohne Tenant und ohne Ablaufdatum."
+    },
+    "docs.eyebrow": {
+      "source": "c205924de0fe",
+      "text": "Dokumentation"
+    },
+    "docs.title": {
+      "source": "d80f7041674e",
+      "text": "Weiterlesen"
+    },
+    "docs.lede": {
+      "source": "f4121b497d79",
+      "text": "Die Seiten dieser Website beschreiben die Anwendung. Die Liste der Kurzbefehle lassen Sie am besten während einer Sitzung geöffnet."
+    },
+    "docs.englishNote": {
+      "source": "3cc083757e85",
+      "text": "Diese Seiten sind auf Englisch."
+    },
+    "docs.msWhiteboard.title": {
+      "source": "164961659c88",
+      "text": "Von Microsoft Whiteboard"
+    },
+    "docs.msWhiteboard.desc": {
+      "source": "a83d11ec3d63",
+      "text": "Öffnen Sie ein aus Microsoft Whiteboard als ZIP-Datei exportiertes Board, mit Freihandzeichnungen, Notizen, Formen und Text."
+    },
+    "docs.guide.title": {
+      "source": "8dd65d0952ed",
+      "text": "Leitfaden"
+    },
+    "docs.guide.desc": {
+      "source": "396253b4c778",
+      "text": "Freihand, Container, LiveView, DAX, SQL und KQL sowie Board-Dateien. So läuft eine Live-Sitzung tatsächlich ab."
+    },
+    "docs.shortcuts.title": {
+      "source": "46e978d0c193",
+      "text": "Kurzbefehle"
+    },
+    "docs.shortcuts.desc": {
+      "source": "e2a1ae5f6e89",
+      "text": "Alle Tasten-, Stift-, Maus- und Touch-Befehle auf einer filterbaren Seite. <kbd>F6</kbd> formatiert, <kbd>Alt</kbd><span class=\"plus\">+</span><kbd>L</kbd> ist der Laserpointer, <kbd>F11</kbd> ist der Vollbildmodus."
+    },
+    "docs.faq.title": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "docs.faq.desc": {
+      "source": "c93d259e6767",
+      "text": "Windows-Versionen, Stifte, Konten, Dev- und veröffentlichte Versionen und wie Sie ein Problem melden."
+    },
+    "docs.compare.title": {
+      "source": "e888155d8c7d",
+      "text": "Vergleich"
+    },
+    "docs.compare.desc": {
+      "source": "a36cee3b5b5d",
+      "text": "Was es ist, was es nicht ist und wie es sich zu Microsoft Whiteboard verhält."
+    },
+    "docs.wimport.title": {
+      "source": "ee837f2f8796",
+      "text": "Importformat"
+    },
+    "docs.wimport.desc": {
+      "source": "d82b37262a5d",
+      "text": "Ein Board aus Markdown erstellen: Erzeugen Sie <code>.wimport</code>-Rezepte mit Ihren eigenen Tools."
+    },
+    "docs.contribute.title": {
+      "source": "97b0c61b99f6",
+      "text": "Mitwirken"
+    },
+    "docs.contribute.desc": {
+      "source": "23ea48bfbeec",
+      "text": "Wie eine Änderung ins Produkt gelangt: Pull Requests, wer mergen darf und was ein Merge veröffentlicht."
+    },
+    "docs.vscode.title": {
+      "source": "efdcba3264da",
+      "text": "VS Code-Erweiterung"
+    },
+    "docs.vscode.desc": {
+      "source": "26f87f248818",
+      "text": "Vorschau von <code>.wboard</code>-Dateien, ohne den Editor zu verlassen."
+    },
+    "docs.github.title": {
+      "source": "bf046c7395cb",
+      "text": "Quellcode"
+    },
+    "docs.github.desc": {
+      "source": "ed68de39a073",
+      "text": "Issues, Releases und die vollständige Historie."
+    },
+    "footer.requirements": {
+      "source": "0705e50dfbc0",
+      "text": "Für Windows 11 entwickelt. Erfordert Windows 10 Version 2004 oder höher, 64 Bit."
+    },
+    "footer.faq": {
+      "source": "dbc468a14b60",
+      "text": "FAQ"
+    },
+    "footer.compare": {
+      "source": "e888155d8c7d",
+      "text": "Vergleich"
+    },
+    "footer.msWhiteboard": {
+      "source": "164961659c88",
+      "text": "Von Microsoft Whiteboard"
+    },
+    "footer.changelog": {
+      "source": "206f113f15a4",
+      "text": "Neuigkeiten"
+    },
+    "footer.wimport": {
+      "source": "ee837f2f8796",
+      "text": "Importformat"
+    },
+    "footer.contribute": {
+      "source": "97b0c61b99f6",
+      "text": "Mitwirken"
+    },
+    "footer.privacy": {
+      "source": "54a57c3147c4",
+      "text": "Datenschutz"
+    },
+    "meta.description": {
+      "source": "5aafe5fd7521",
+      "text": "Ein natives Windows 11-Whiteboard für den Unterricht in DAX, SQL und Datenmodellierung, mit Stift, Touch und Live-Aufnahme von Anwendungen. Es öffnet aus Microsoft Whiteboard exportierte Boards."
+    },
+    "meta.ogDescription": {
+      "source": "5aafe5fd7521",
+      "text": "Ein natives Windows 11-Whiteboard für den Unterricht in DAX, SQL und Datenmodellierung, mit Stift, Touch und Live-Aufnahme von Anwendungen. Es öffnet aus Microsoft Whiteboard exportierte Boards."
+    },
+    "hero.imageAlt": {
+      "source": "35343d4647e0",
+      "text": "SQLBI Whiteboard in seinem echten Fenster: eine aufgenommene Power BI-Matrix mit Textmarker-Markierungen, ein DAX-Measure und Anmerkungen mit rotem Stift."
+    },
+    "teaser.label": {
+      "source": "07598090f8cd",
+      "text": "Produkt-Teaser"
+    },
+    "teaser.videoTitle": {
+      "source": "ed8272b03a33",
+      "text": "SQLBI Whiteboard, fünfzig Sekunden"
+    }
+  }
+}

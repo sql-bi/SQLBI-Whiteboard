@@ -161,6 +161,9 @@ jobs:
       - name: Write the release notes into the page
         shell: pwsh
         run: ./scripts/release-notes.ps1 -Mode Html
+      - name: Write the landing page in every language
+        shell: pwsh
+        run: ./scripts/build-site-languages.ps1
 
       - uses: actions/configure-pages@v6
 
